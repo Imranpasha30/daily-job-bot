@@ -1,8 +1,8 @@
 {
- "generated": "2026-11-27T12:53:58.561Z",
+ "generated": "2026-11-28T12:05:30.365Z",
  "usdInr": 88,
  "counts": {
-  "pool": 3294,
+  "pool": 3303,
   "passed": 93,
   "dubai": 0,
   "india": 16
@@ -404,30 +404,12 @@
    "source": "Greenhouse",
    "board": "twilio",
    "region": "Remote - United Kingdom",
-   "posted": "2026-11-26",
+   "posted": "2026-11-27",
    "tags": [
     "NP2IT6582-1"
    ],
    "snippet": "div class= content-intro p strong Who we are nbsp; /strong /p p At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to a class= c-link href= https://customers.twilio.com/ target= _blank data",
    "full": "div class= content-intro p strong Who we are nbsp; /strong /p p At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to a class= c-link href= https://customers.twilio.com/ target= _blank data-stringify-link= https://customers.twilio.com/ data-sk= tooltip_parent nbsp;hundreds of thousands of businesses nbsp; /a and empower millions of developers worldwide to craft personalized customer experiences. /p p Our dedication to a class= c-link href= https://www.twilio.com/en-us/blog/open-work target= _blank data-stringify-link= https://www.twilio.com/en-us/blog/open-work data-sk= tooltip_parent remote-first work /a , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands. br span style= color: rgb(255, 255, 255); . /span /p p strong Hiring and how we work /strong /p p We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions! nbsp; /p p Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings. br span style= color: rgb(255, 255, 255); . /span strong /strong /p /div p strong See yourself at Twilio /strong /p p Join the team as Twilio’s next strong Security Engineer, Incident Response /strong /p p strong About the job /strong /p p The Security Incident Response Team (SIRT) is looking for a Security Engineer who is passionate about solving Twilio’s mission of security and reliability by working across the organization to lead the technical response to security events and incidents across Twilio’s global infrastructure, services and applications by effectively conducting triage, containment, remediation and driving post-incident betterments. nbsp; You will work within a team that partners with R amp;D Engineering and R amp;D Business teams to develop scalable processes and technical solutions. nbsp; /p p You will be a valued member of a team of deeply technical Security Engineers to focus on creating bespoke and standard Security response processes, enhancing our capabilities for threat mitigation and incident response, and then automating as much as you possibly can (and more)! You will help us to grow our global, scaled team and program. /p p strong Responsibilities /strong /p p In this role, you’ll: /p ul li Lead and support the response to all security events and incidents across Twilio’s complex global infrastructure, services and applications. /li li Be responsible for documentation of incidents and projects you work on and craft best practices as runbooks and standard operating procedures to share knowledge ac",
-   "salaryText": "",
-   "lpa": null,
-   "inIndia": false,
-   "inDubai": false,
-   "globalRemote": true,
-   "score": 90
-  },
-  {
-   "title": "Security Analyst ",
-   "company": "Stripe",
-   "url": "https://stripe.com/jobs/search?gh_jid=8142302",
-   "source": "Greenhouse",
-   "board": "stripe",
-   "region": "US Remote",
-   "posted": "2026-11-25",
-   "tags": [],
-   "snippet": "h1 strong Who we are /strong /h1 h3 strong About Stripe /strong /h3 p Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow th",
-   "full": "h1 strong Who we are /strong /h1 h3 strong About Stripe /strong /h3 p Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career. /p h3 strong About the team /strong /h3 p The Security Incident Response team works to analyze, investigate, and respond to threats before they impact Stripe’s business or users. From external attacks to insider threats, our goal is to respond with speed and precision, remediate, and support the incident postmortem process. The team is distributed, working across North America, Europe, and Asia, and will regularly coordinate with stakeholders in different time zones. /p h2 strong What you’ll do /strong /h2 p You will be leveraging your security incident response experience to analyze and respond to security notifications, events, and inquiries. You will be performing initial triage of potential security incidents through log and data analysis to determine whether or not activity is a substantiated or valid threat, assessing severity and potential impact, taking pre-approved remediation measures to contain a threat, and escalating findings to investigators for further review and analysis. You will use your knowledge of cyber threats and the results of your analysis to coordinate with partner teams to improve threat detection through tuning and creation of new use cases, to improve capabilities through enriching existing data and creation of new data feeds, and to improve triage accuracy, consistency and timeliness through automation. This role plays a critical part in threat detection and response, ultimately reducing the likelihood of security breaches and protecting sensitive company information. /p h3 strong Responsibilities /strong /h3 ul li Analyze and investigate activity on company devices and cloud infrastructure that could represent a security threat /li li Work cross-functionally with the Security teams to develop solutions for analyzing security events at scale and protecting Stripe networks, systems, and data /li li Interpret disparate data sources to report on trends and support investigative requests /li li Collect requirements for enhancements to detection models and response systems /li li Leverage existing systems and data to perform analyses and promote process improvements nbsp; /li li Provide actionable insights to help identify, prevent, detect, and respond to anomalous or potentially malicious user activity /li li Collaborate effectively with teammates, lead projects, mentor others, and develop and champion quality operational standards across the team /li /ul h2 strong ",
    "salaryText": "",
    "lpa": null,
    "inIndia": false,
@@ -457,6 +439,24 @@
    "inIndia": false,
    "inDubai": false,
    "globalRemote": false,
+   "score": 90
+  },
+  {
+   "title": "Security Analyst ",
+   "company": "Stripe",
+   "url": "https://stripe.com/jobs/search?gh_jid=8142302",
+   "source": "Greenhouse",
+   "board": "stripe",
+   "region": "US Remote",
+   "posted": "2026-11-25",
+   "tags": [],
+   "snippet": "h1 strong Who we are /strong /h1 h3 strong About Stripe /strong /h3 p Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow th",
+   "full": "h1 strong Who we are /strong /h1 h3 strong About Stripe /strong /h3 p Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career. /p h3 strong About the team /strong /h3 p The Security Incident Response team works to analyze, investigate, and respond to threats before they impact Stripe’s business or users. From external attacks to insider threats, our goal is to respond with speed and precision, remediate, and support the incident postmortem process. The team is distributed, working across North America, Europe, and Asia, and will regularly coordinate with stakeholders in different time zones. /p h2 strong What you’ll do /strong /h2 p You will be leveraging your security incident response experience to analyze and respond to security notifications, events, and inquiries. You will be performing initial triage of potential security incidents through log and data analysis to determine whether or not activity is a substantiated or valid threat, assessing severity and potential impact, taking pre-approved remediation measures to contain a threat, and escalating findings to investigators for further review and analysis. You will use your knowledge of cyber threats and the results of your analysis to coordinate with partner teams to improve threat detection through tuning and creation of new use cases, to improve capabilities through enriching existing data and creation of new data feeds, and to improve triage accuracy, consistency and timeliness through automation. This role plays a critical part in threat detection and response, ultimately reducing the likelihood of security breaches and protecting sensitive company information. /p h3 strong Responsibilities /strong /h3 ul li Analyze and investigate activity on company devices and cloud infrastructure that could represent a security threat /li li Work cross-functionally with the Security teams to develop solutions for analyzing security events at scale and protecting Stripe networks, systems, and data /li li Interpret disparate data sources to report on trends and support investigative requests /li li Collect requirements for enhancements to detection models and response systems /li li Leverage existing systems and data to perform analyses and promote process improvements nbsp; /li li Provide actionable insights to help identify, prevent, detect, and respond to anomalous or potentially malicious user activity /li li Collaborate effectively with teammates, lead projects, mentor others, and develop and champion quality operational standards across the team /li /ul h2 strong ",
+   "salaryText": "",
+   "lpa": null,
+   "inIndia": false,
+   "inDubai": false,
+   "globalRemote": true,
    "score": 90
   },
   {
@@ -711,6 +711,24 @@
    "inIndia": false,
    "inDubai": false,
    "globalRemote": false,
+   "score": 75
+  },
+  {
+   "title": "Software Engineer, Vulnerability Management",
+   "company": "Stripe",
+   "url": "https://stripe.com/jobs/search?gh_jid=8089353",
+   "source": "Greenhouse",
+   "board": "stripe",
+   "region": "US - Remote",
+   "posted": "2026-11-19",
+   "tags": [],
+   "snippet": "h2 Who we are /h2 h3 About Stripe /h3 p Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate ne",
+   "full": "h2 Who we are /h2 h3 About Stripe /h3 p Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career. /p h3 About the team /h3 p In this role, you would join Stripe s Vulnerability Management team, whose mission is to Surface vulnerabilities at scale across Stripe. Our vision is to create a culture of continuous excellence in managing vulnerabilities. We want to enhance customer trust by giving users context about threats and vulnerabilities affecting Stripe s systems. We aim to be a key partner in Stripe s risk management by providing visibility into vulnerabilities across Stripe s products and services. /p h2 What you’ll do /h2 p As a Software Engineer focused on Vulnerability Management at Stripe, you will use your software engineering expertise to find and prioritize vulnerabilities in our systems. Working closely with engineers across the company, you will drive the timely remediation of discovered vulnerabilities, playing a key role in Stripe s overall security and risk strategy. /p p In addition, you will continuously improve Stripe s security defenses by enhancing our vulnerability management processes and selecting effective scanning tools to uncover weaknesses. /p p Your core responsibilities as a Vulnerability Management Software Engineer will involve building data- and agent-backed systems to surface vulnerabilities across Stripe. In addition, you will coordinate fixes to prevent exploits that could impact Stripe or our users and serve as an advisor on security risks. All of this requires collaborating cross-functionally to advocate for practices that strengthen the safety of Stripe s systems and data. /p h3 Who you are /h3 p We’re looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement. /p h3 Responsibilities /h3 ul li Identify vulnerabilities using automated tools and triage them appropriately /li li Collaborate with other teams to drive remediation of vulnerabilities /li li Contribute to our overall security and risk management strategy /li li Continuously improve our security posture, processes, and tools /li /ul h3 Minimum requirements /h3 ul li 2+ years of industry software engineering experience (does not include internships or co-ops) /li li Software engineering experience within the security domain /li li Empathy, strong communication skills and a deep respect for the power of collaboration /li li Excellent problem-solving skills and attention to detai",
+   "salaryText": "",
+   "lpa": null,
+   "inIndia": false,
+   "inDubai": false,
+   "globalRemote": true,
    "score": 75
   },
   {
@@ -1254,6 +1272,29 @@
    "score": 60
   },
   {
+   "title": "SOC Analyst",
+   "company": "Onwelo",
+   "url": "https://himalayas.app/companies/onwelo/jobs/soc-analyst?utm_source=api",
+   "source": "Himalayas",
+   "board": "",
+   "region": "Poland",
+   "posted": "2026-11-28",
+   "tags": [
+    "SOC-Analyst",
+    "Security-Operations-Center-Analyst",
+    "Cybersecurity-Analyst",
+    "IT-Security-Analyst"
+   ],
+   "snippet": "Poznaj Onwelo Onwelo jest partnerem technologicznym, który dostarcza kompleksowe usługi, od strategii i architektury, przez wdrożenia, po utrzymanie, w obszarach transformacji cyfrowej, danych i automatyzacji.",
+   "full": "Poznaj Onwelo Onwelo jest partnerem technologicznym, który dostarcza kompleksowe usługi, od strategii i architektury, przez wdrożenia, po utrzymanie, w obszarach transformacji cyfrowej, danych i automatyzacji.",
+   "salaryText": "",
+   "lpa": null,
+   "inIndia": false,
+   "inDubai": false,
+   "globalRemote": false,
+   "score": 55
+  },
+  {
    "title": "AppSec Engineer",
    "company": "Fever",
    "url": "https://jobicy.com/jobs/164496-appsec-engineer-2",
@@ -1266,31 +1307,6 @@
    ],
    "snippet": "Hey there! We’re Fever, the world’s leading tech platform for culture and live entertainment. Our mission? To democratize access to culture and entertainment. With our proprietary cutting-edge technology and data-driven approach, we’re revolutionizing the way ",
    "full": "Hey there! We’re Fever, the world’s leading tech platform for culture and live entertainment. Our mission? To democratize access to culture and entertainment. With our proprietary cutting-edge technology and data-driven approach, we’re revolutionizing the way people engage with live entertainment. Every month, our plat",
-   "salaryText": "",
-   "lpa": null,
-   "inIndia": false,
-   "inDubai": false,
-   "globalRemote": false,
-   "score": 55
-  },
-  {
-   "title": "Security Incident Response Engineer",
-   "company": "Stripe",
-   "url": "https://himalayas.app/companies/stripe/jobs/security-incident-response-engineer-2362892921?utm_source=api",
-   "source": "Himalayas",
-   "board": "",
-   "region": "United States",
-   "posted": "2026-11-27",
-   "tags": [
-    "Security-Incident-Response",
-    "Security-Analytics",
-    "Threat-Detection",
-    "Detection-Engineering",
-    "Cybersecurity",
-    "Incident-Response-Engineer"
-   ],
-   "snippet": "About Stripe Stripe is a financial infrastructure platform for businesses.",
-   "full": "About Stripe Stripe is a financial infrastructure platform for businesses.",
    "salaryText": "",
    "lpa": null,
    "inIndia": false,
