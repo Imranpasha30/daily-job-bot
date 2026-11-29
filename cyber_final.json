@@ -1,9 +1,9 @@
 {
- "generated": "2026-11-28T12:05:30.365Z",
+ "generated": "2026-11-29T12:18:32.999Z",
  "usdInr": 88,
  "counts": {
-  "pool": 3303,
-  "passed": 93,
+  "pool": 3297,
+  "passed": 94,
   "dubai": 0,
   "india": 16
  },
@@ -418,6 +418,24 @@
    "score": 90
   },
   {
+   "title": "Security Analyst ",
+   "company": "Stripe",
+   "url": "https://stripe.com/jobs/search?gh_jid=8142302",
+   "source": "Greenhouse",
+   "board": "stripe",
+   "region": "US Remote",
+   "posted": "2026-11-25",
+   "tags": [],
+   "snippet": "h1 strong Who we are /strong /h1 h3 strong About Stripe /strong /h3 p Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow th",
+   "full": "h1 strong Who we are /strong /h1 h3 strong About Stripe /strong /h3 p Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career. /p h3 strong About the team /strong /h3 p The Security Incident Response team works to analyze, investigate, and respond to threats before they impact Stripe’s business or users. From external attacks to insider threats, our goal is to respond with speed and precision, remediate, and support the incident postmortem process. The team is distributed, working across North America, Europe, and Asia, and will regularly coordinate with stakeholders in different time zones. /p h2 strong What you’ll do /strong /h2 p You will be leveraging your security incident response experience to analyze and respond to security notifications, events, and inquiries. You will be performing initial triage of potential security incidents through log and data analysis to determine whether or not activity is a substantiated or valid threat, assessing severity and potential impact, taking pre-approved remediation measures to contain a threat, and escalating findings to investigators for further review and analysis. You will use your knowledge of cyber threats and the results of your analysis to coordinate with partner teams to improve threat detection through tuning and creation of new use cases, to improve capabilities through enriching existing data and creation of new data feeds, and to improve triage accuracy, consistency and timeliness through automation. This role plays a critical part in threat detection and response, ultimately reducing the likelihood of security breaches and protecting sensitive company information. /p h3 strong Responsibilities /strong /h3 ul li Analyze and investigate activity on company devices and cloud infrastructure that could represent a security threat /li li Work cross-functionally with the Security teams to develop solutions for analyzing security events at scale and protecting Stripe networks, systems, and data /li li Interpret disparate data sources to report on trends and support investigative requests /li li Collect requirements for enhancements to detection models and response systems /li li Leverage existing systems and data to perform analyses and promote process improvements nbsp; /li li Provide actionable insights to help identify, prevent, detect, and respond to anomalous or potentially malicious user activity /li li Collaborate effectively with teammates, lead projects, mentor others, and develop and champion quality operational standards across the team /li /ul h2 strong ",
+   "salaryText": "",
+   "lpa": null,
+   "inIndia": false,
+   "inDubai": false,
+   "globalRemote": true,
+   "score": 90
+  },
+  {
    "title": "Security Engineer Intern",
    "company": "Coinbase",
    "url": "https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869",
@@ -439,24 +457,6 @@
    "inIndia": false,
    "inDubai": false,
    "globalRemote": false,
-   "score": 90
-  },
-  {
-   "title": "Security Analyst ",
-   "company": "Stripe",
-   "url": "https://stripe.com/jobs/search?gh_jid=8142302",
-   "source": "Greenhouse",
-   "board": "stripe",
-   "region": "US Remote",
-   "posted": "2026-11-25",
-   "tags": [],
-   "snippet": "h1 strong Who we are /strong /h1 h3 strong About Stripe /strong /h3 p Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow th",
-   "full": "h1 strong Who we are /strong /h1 h3 strong About Stripe /strong /h3 p Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career. /p h3 strong About the team /strong /h3 p The Security Incident Response team works to analyze, investigate, and respond to threats before they impact Stripe’s business or users. From external attacks to insider threats, our goal is to respond with speed and precision, remediate, and support the incident postmortem process. The team is distributed, working across North America, Europe, and Asia, and will regularly coordinate with stakeholders in different time zones. /p h2 strong What you’ll do /strong /h2 p You will be leveraging your security incident response experience to analyze and respond to security notifications, events, and inquiries. You will be performing initial triage of potential security incidents through log and data analysis to determine whether or not activity is a substantiated or valid threat, assessing severity and potential impact, taking pre-approved remediation measures to contain a threat, and escalating findings to investigators for further review and analysis. You will use your knowledge of cyber threats and the results of your analysis to coordinate with partner teams to improve threat detection through tuning and creation of new use cases, to improve capabilities through enriching existing data and creation of new data feeds, and to improve triage accuracy, consistency and timeliness through automation. This role plays a critical part in threat detection and response, ultimately reducing the likelihood of security breaches and protecting sensitive company information. /p h3 strong Responsibilities /strong /h3 ul li Analyze and investigate activity on company devices and cloud infrastructure that could represent a security threat /li li Work cross-functionally with the Security teams to develop solutions for analyzing security events at scale and protecting Stripe networks, systems, and data /li li Interpret disparate data sources to report on trends and support investigative requests /li li Collect requirements for enhancements to detection models and response systems /li li Leverage existing systems and data to perform analyses and promote process improvements nbsp; /li li Provide actionable insights to help identify, prevent, detect, and respond to anomalous or potentially malicious user activity /li li Collaborate effectively with teammates, lead projects, mentor others, and develop and champion quality operational standards across the team /li /ul h2 strong ",
-   "salaryText": "",
-   "lpa": null,
-   "inIndia": false,
-   "inDubai": false,
-   "globalRemote": true,
    "score": 90
   },
   {
@@ -1272,21 +1272,23 @@
    "score": 60
   },
   {
-   "title": "SOC Analyst",
-   "company": "Onwelo",
-   "url": "https://himalayas.app/companies/onwelo/jobs/soc-analyst?utm_source=api",
+   "title": "Threat Hunter/Purple Team Operator",
+   "company": "SIXGEN",
+   "url": "https://himalayas.app/companies/sixgen/jobs/threat-hunter-purple-team-operator?utm_source=api",
    "source": "Himalayas",
    "board": "",
-   "region": "Poland",
-   "posted": "2026-11-28",
+   "region": "United States",
+   "posted": "2026-11-29",
    "tags": [
+    "Threat-Hunter",
+    "Purple-Team-Operator",
+    "Detection-Engineer",
     "SOC-Analyst",
-    "Security-Operations-Center-Analyst",
     "Cybersecurity-Analyst",
-    "IT-Security-Analyst"
+    "Threat-Hunt-Analyst"
    ],
-   "snippet": "Poznaj Onwelo Onwelo jest partnerem technologicznym, który dostarcza kompleksowe usługi, od strategii i architektury, przez wdrożenia, po utrzymanie, w obszarach transformacji cyfrowej, danych i automatyzacji.",
-   "full": "Poznaj Onwelo Onwelo jest partnerem technologicznym, który dostarcza kompleksowe usługi, od strategii i architektury, przez wdrożenia, po utrzymanie, w obszarach transformacji cyfrowej, danych i automatyzacji.",
+   "snippet": "Threat Hunter / Purple Team Operator SIXGEN's mission is to deliver agile, mission-ready cybersecurity solutions that empower government and critical infrastructure organizations to stay ahead of advanced cyber threats.",
+   "full": "Threat Hunter / Purple Team Operator SIXGEN's mission is to deliver agile, mission-ready cybersecurity solutions that empower government and critical infrastructure organizations to stay ahead of advanced cyber threats.",
    "salaryText": "",
    "lpa": null,
    "inIndia": false,
@@ -1517,6 +1519,26 @@
    "inDubai": false,
    "globalRemote": false,
    "score": 55
+  },
+  {
+   "title": "Threat Intelligence Analyst, Crypto (Transnational Crime Organizations)",
+   "company": "TRM Labs",
+   "url": "https://remoteOK.com/remote-jobs/remote-threat-intelligence-analyst-crypto-transnational-crime-organizations-trm-labs-1138233",
+   "source": "RemoteOK",
+   "board": "",
+   "region": "US Only",
+   "posted": "2026-11-28",
+   "tags": [
+    "programming"
+   ],
+   "snippet": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures o",
+   "full": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide",
+   "salaryText": "USD 86k–168k",
+   "lpa": 148.1,
+   "inIndia": false,
+   "inDubai": false,
+   "globalRemote": false,
+   "score": 50
   },
   {
    "title": "Software Engineer, Application Security (all levels)",
