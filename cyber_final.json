@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-05T12:22:00.551Z",
+ "generated": "2026-12-06T12:19:34.035Z",
  "usdInr": 88,
  "counts": {
-  "pool": 3223,
-  "passed": 98,
+  "pool": 3213,
+  "passed": 100,
   "dubai": 0,
   "india": 18
  },
@@ -1348,6 +1348,30 @@
    "score": 60
   },
   {
+   "title": "Analista de Segurança da Informação II - Foco em AppSec",
+   "company": "Central Ailos",
+   "url": "https://himalayas.app/companies/central-ailos/jobs/analista-de-seguranca-da-informacao-ii-foco-em-appsec?utm_source=api",
+   "source": "Himalayas",
+   "board": "",
+   "region": "Brazil",
+   "posted": "2026-12-06",
+   "tags": [
+    "Information-Security-Analyst",
+    "Application-Security-Analyst",
+    "AppSec-Engineer",
+    "DevSecOps-Engineer",
+    "Cybersecurity-Analyst"
+   ],
+   "snippet": "Se você quer colocar seu talento em expansão, embarque com a gente nessa jornada de oportunidades, desenvolvimento e muita cooperação para mover você em direção a um universo a ser explorado!",
+   "full": "Se você quer colocar seu talento em expansão, embarque com a gente nessa jornada de oportunidades, desenvolvimento e muita cooperação para mover você em direção a um universo a ser explorado!",
+   "salaryText": "",
+   "lpa": null,
+   "inIndia": false,
+   "inDubai": false,
+   "globalRemote": false,
+   "score": 55
+  },
+  {
    "title": "Incident Response Engineer, SIRT",
    "company": "Cloudflare",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8399197?gh_jid=8399197",
@@ -1609,6 +1633,26 @@
    "inDubai": false,
    "globalRemote": false,
    "score": 55
+  },
+  {
+   "title": "Threat Intelligence Analyst, Asset Tracer",
+   "company": "TRM Labs",
+   "url": "https://remoteOK.com/remote-jobs/remote-threat-intelligence-analyst-asset-tracer-trm-labs-1138602",
+   "source": "RemoteOK",
+   "board": "",
+   "region": "US Only",
+   "posted": "2026-12-05",
+   "tags": [
+    "programming"
+   ],
+   "snippet": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures o",
+   "full": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide",
+   "salaryText": "USD 99k–168k",
+   "lpa": 147.8,
+   "inIndia": false,
+   "inDubai": false,
+   "globalRemote": false,
+   "score": 50
   },
   {
    "title": "Vulnerability Management Engineer",
