@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-06T12:19:34.035Z",
+ "generated": "2026-12-07T13:58:22.504Z",
  "usdInr": 88,
  "counts": {
-  "pool": 3213,
-  "passed": 100,
+  "pool": 3207,
+  "passed": 96,
   "dubai": 0,
-  "india": 18
+  "india": 17
  },
  "jobs": [
   {
@@ -153,28 +153,6 @@
    "inDubai": false,
    "globalRemote": false,
    "score": 130
-  },
-  {
-   "title": "Platform & Security Engineer",
-   "company": "atlys",
-   "url": "https://jobs.ashbyhq.com/atlys/4e7f3547-17a4-44cc-a41c-cf64ea7e58c5",
-   "source": "Ashby",
-   "board": "atlys",
-   "region": "Delhi HQ",
-   "posted": "2026-10-21",
-   "tags": [
-    "Engineering ",
-    "Engineering ",
-    "FullTime"
-   ],
-   "snippet": "ABOUT ATLYS Our mission is to enable every person on Earth to travel freely. Travel should feel exciting. Instead, too much of it is still defined by paperwork, uncertainty, and processes that were never designed for travellers. Atlys is changing that. We're b",
-   "full": "ABOUT ATLYS Our mission is to enable every person on Earth to travel freely. Travel should feel exciting. Instead, too much of it is still defined by paperwork, uncertainty, and processes that were never designed for travellers. Atlys is changing that. We're building an AI-first platform that removes friction and uncertainty from travel. To date, we've processed visas for 1M+ travellers across 127 countries. But we're still early. We’re now building AI-native products too, including agents that act on behalf of travellers. THE ROLE We're looking for a Platform & Security Engineer to own the foundations that keep Atlys fast, reliable and secure. Not someone who simply keeps servers running or closes tickets from a scanner. We're looking for someone who treats infrastructure and security as products: who designs systems that are secure by default, automates away toil, and gives every engineer a paved road to ship safely. Few companies handle data as sensitive as ours. Passports, financial documents, photographs and identity records flow every day between travellers, partners and government systems across 127 countries. You'll own the cloud infrastructure, security posture and reliability of the platform that processes it, and make sure it scales as we grow. You’ll be the second engineer on our Infra & Security team. That means real ownership from week one: you’ll take over large parts of our infrastructure and security roadmap, not a narrow slice of it. We don’t expect you to have done all of this before. We care far more about strong fundamentals and the ability to figure things out. You’ll have AI tools at your disposal and the room to learn whatever you haven’t touched yet. THE JOB - Own our cloud infrastructure. Run and improve our Kubernetes platform on GCP (with some workloads on AWS). Make deployments repeatable and fast with multi-stage CI/CD, container promotion and GitOps. - Make the platform observable and reliable. Bring logs, metrics and traces into one place, set up alerting that people trust, and take part in on-call and incident response. Keep an eye on cloud cost and catch anomalies early. - Run our data layer. Own database performance optimizations, backups and access automation, along with caching and our messaging infrastructure. - Lock down access. Enforce least-privilege IAM across cloud, Kubernetes and GitHub. Run zero-trust access to internal services, SSO, and clean offboarding. - Protect sensitive data. Design and harden access controls and audit logging for PII such as passports, financial documents and identity records. - Build security into how we ship. Add SAST, DAST, dependency and container scanning, and SBOMs to CI/CD. Run vulnerability management and coordinate pentests. Find and validate application security issues (authorization, authentication, business logic, injection), drive fixes with service owners, and fix directly where it makes sense. - Secure our AI products. Threat-model and harden AI agents and assist",
-   "salaryText": "",
-   "lpa": null,
-   "inIndia": true,
-   "inDubai": false,
-   "globalRemote": false,
-   "score": 120
   },
   {
    "title": "Threat Research Engineer",
@@ -762,6 +740,24 @@
    "score": 75
   },
   {
+   "title": "Software Engineer, Vulnerability Management",
+   "company": "Stripe",
+   "url": "https://stripe.com/jobs/search?gh_jid=8089353",
+   "source": "Greenhouse",
+   "board": "stripe",
+   "region": "US - Remote",
+   "posted": "2026-11-19",
+   "tags": [],
+   "snippet": "h2 Who we are /h2 h3 About Stripe /h3 p Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate ne",
+   "full": "h2 Who we are /h2 h3 About Stripe /h3 p Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career. /p h3 About the team /h3 p In this role, you would join Stripe s Vulnerability Management team, whose mission is to Surface vulnerabilities at scale across Stripe. Our vision is to create a culture of continuous excellence in managing vulnerabilities. We want to enhance customer trust by giving users context about threats and vulnerabilities affecting Stripe s systems. We aim to be a key partner in Stripe s risk management by providing visibility into vulnerabilities across Stripe s products and services. /p h2 What you’ll do /h2 p As a Software Engineer focused on Vulnerability Management at Stripe, you will use your software engineering expertise to find and prioritize vulnerabilities in our systems. Working closely with engineers across the company, you will drive the timely remediation of discovered vulnerabilities, playing a key role in Stripe s overall security and risk strategy. /p p In addition, you will continuously improve Stripe s security defenses by enhancing our vulnerability management processes and selecting effective scanning tools to uncover weaknesses. /p p Your core responsibilities as a Vulnerability Management Software Engineer will involve building data- and agent-backed systems to surface vulnerabilities across Stripe. In addition, you will coordinate fixes to prevent exploits that could impact Stripe or our users and serve as an advisor on security risks. All of this requires collaborating cross-functionally to advocate for practices that strengthen the safety of Stripe s systems and data. /p h3 Who you are /h3 p We’re looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement. /p h3 Responsibilities /h3 ul li Identify vulnerabilities using automated tools and triage them appropriately /li li Collaborate with other teams to drive remediation of vulnerabilities /li li Contribute to our overall security and risk management strategy /li li Continuously improve our security posture, processes, and tools /li /ul h3 Minimum requirements /h3 ul li 2+ years of industry software engineering experience (does not include internships or co-ops) /li li Software engineering experience within the security domain /li li Empathy, strong communication skills and a deep respect for the power of collaboration /li li Excellent problem-solving skills and attention to detai",
+   "salaryText": "",
+   "lpa": null,
+   "inIndia": false,
+   "inDubai": false,
+   "globalRemote": true,
+   "score": 75
+  },
+  {
    "title": "Application Security Engineer",
    "company": "langchain",
    "url": "https://jobs.ashbyhq.com/langchain/5095871a-9af2-4521-8c63-ff0d852f7354",
@@ -876,26 +872,6 @@
    ],
    "snippet": "div class= content-intro p Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies def",
    "full": "div class= content-intro p Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of technology - hyperscalers, AI labs, the AI hardware supply chain, data platform providers, and the broader AI ecosystem. /p p This type of work—work that changes the world—is what the tech industry was founded on. So, if you re ready to seize the endless opportunities and leave your mark, come join us. /p /div p data-pm-slice= 1 3 [] strong THE ROLE /strong /p p data-pm-slice= 1 3 [] As a Product Security Engineer within Everpure s Global Information Security Office (GISO), you embed directly within engineering delivery teams to turn security into a catalyst for speed and product quality. Operating out of our Prague engineering hub on the PSEA team, you partner with Business Unit engineers, architects, and delivery leads to operationalize scalable DevSecOps practices across the software development lifecycle. You bridge the gap between security assurance and rapid delivery—ensuring every product and SaaS release ships with verified security posture while empowering developers with frictionless automation and tooling. /p p strong WHAT YOU LL DO /strong /p ul li p Own pre-release security assurance for major product and SaaS launches—validating SIT/UAT security outputs, Software Bills of Materials (SBOMs) in Lineaje, and CVE remediation against SLAs so no unmitigated critical or high risks reach customers. /p /li li p Operationalize Everpure s DevSecOps 6-Point Plan alongside your aligned Business Unit or Platform Engineering team, driving STRIDE threat modeling, automated CI/CD code scanning, CIS configuration hardening, and developer security enablement. /p /li li p Scale and integrate enterprise security tooling—including GitHub Advanced Security (CodeQL, Dependabot), Semgrep, Snyk, BlackDuck, and ArmorCode—to reduce vulnerability debt, streamline exception governance, and support third-party penetration testing remediation. /p /li li p Partner with engineering and delivery leads to eliminate security bottlenecks, enforce the Secure SDLC Standard (including coverage for AI-generated code), and maintain readiness for global certifications and regulations such as the EU Cyber Resilience Act (CRA), ISO 27001, SOC 2 Type 2, Common Criteria, and FIPS 140-3. /p /li /ul p strong WHAT YOU BRING /strong /p ul li p Demonstrated capability in application security, security engineering, or DevSecOps, including conducting STRIDE threat models, applying Secure SDLC standards, and reviewing software and cloud architectures for security gaps. /p /li li p Hands-on proficiency with modern AppSec tooling and workflows—such as SAST, DAST, SCA, secret scanning (e.g., CodeQL, Semgrep, Snyk, BlackDuck, ArmorCode), SBOM platforms like Lineaje, and Git-based CI/CD pipelines. /p /li li p Practi",
-   "salaryText": "",
-   "lpa": null,
-   "inIndia": false,
-   "inDubai": false,
-   "globalRemote": false,
-   "score": 65
-  },
-  {
-   "title": "Security Engineer",
-   "company": "Everpure",
-   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8420466",
-   "source": "Greenhouse",
-   "board": "purestorage",
-   "region": "Prague, Czech Republic",
-   "posted": "2026-12-04",
-   "tags": [
-    "14200 Global Information Security Office"
-   ],
-   "snippet": "div class= content-intro p Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies def",
-   "full": "div class= content-intro p Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of technology - hyperscalers, AI labs, the AI hardware supply chain, data platform providers, and the broader AI ecosystem. /p p This type of work—work that changes the world—is what the tech industry was founded on. So, if you re ready to seize the endless opportunities and leave your mark, come join us. /p /div p data-pm-slice= 1 3 [] strong THE ROLE /strong /p p data-pm-slice= 1 3 [] As a Senior Product Security Engineer on Everpure s Global Information Security Office (GISO) PSEA team, you embed directly within engineering delivery to turn security into a driver of product quality and release velocity. Based in our Prague engineering hub, you own security solutions end to end—from architectural design through deployment—serving as the dedicated security partner and technical release gatekeeper for a Business Unit or Platform Engineering. You collaborate across engineers, architects, and executives to translate complex technical risk and security telemetry into decisive, scalable action across the software development lifecycle. /p p strong WHAT YOU LL DO /strong /p ul li p Own pre-release security assurance for major product and SaaS launches—validating SIT/UAT security outputs, Lineaje Software Bills of Materials (SBOMs), and CVE remediation against SLAs so customers never receive unmitigated critical or high risks. /p /li li p Drive day-to-day execution and maturity of Everpure s DevSecOps 6-Point Plan across your aligned Business Unit or Platform Engineering team, leading STRIDE threat modeling, automated CI/CD code scanning, CIS configuration and infrastructure hardening, developer security training, and SIEM release readiness. /p /li li p Operate and scale enterprise AppSec tooling—including GitHub Advanced Security (CodeQL, Dependabot), Semgrep, Snyk, BlackDuck, ArmorCode, and Mythos—while transforming Splunk logs and security telemetry into data-driven insights that reduce vulnerability debt and guide third-party penetration testing remediation. /p /li li p Partner with engineering leaders, architects, and executives to eliminate delivery friction, enforce the Secure SDLC Standard (including coverage for AI-generated code), and maintain readiness for global regulations and certifications including the EU Cyber Resilience Act (CRA), ISO 27001, SOC 2 Type 2, Common Criteria, and FIPS 140-3. /p /li /ul p strong WHAT YOU BRING /strong /p ul li p Proven capability designing, deploying, and owning end-to-end security solutions across application security, cloud, infrastructure, and network domains—grounded in Secure SDLC standards, STRIDE threat modeling, and architectural security reviews. /p /li li p Deep hands-on proficiency with DevSecOps and AppSec tooling (SAST,",
    "salaryText": "",
    "lpa": null,
    "inIndia": false,
@@ -1026,28 +1002,6 @@
    "score": 65
   },
   {
-   "title": "Security Operations Responder",
-   "company": "Careers at Tide",
-   "url": "https://job-boards.greenhouse.io/tide/jobs/8204666003",
-   "source": "Greenhouse",
-   "board": "tide",
-   "region": "United Kingdom",
-   "posted": "2026-12-01",
-   "tags": [
-    "GL",
-    "Tide Platform Limited",
-    "Permanent"
-   ],
-   "snippet": "div class= content-intro h3 strong A /strong strong BOUT TIDE /strong /h3 p At Tide, we help SMEs save time and money in the running of their businesses by not only offering business accounts and related finance and admin services, but also a comprehensive set",
-   "full": "div class= content-intro h3 strong A /strong strong BOUT TIDE /strong /h3 p At Tide, we help SMEs save time and money in the running of their businesses by not only offering business accounts and related finance and admin services, but also a comprehensive set of highly usable and connected administrative solutions, from invoicing to accounting. /p p Tide is transforming the small business banking market and now supports nearly 1 million SME members in the UK (16% market share) also live and growing in Germany and France. /p p Using advanced technology, all solutions are designed with SMEs in mind. With quick onboarding, low fees and innovative features, we thrive on making data driven decisions to serve our mission: to help SMEs save time and money so they can get back to doing what they love. /p p strong Tide facts: /strong /p ul li Tide is available for UK, German and French SMEs /li li Nearly 1 million members in the UK, with numbers growing in Germany and France nbsp; /li li Over $300 million raised in funding /li li We have offices in Central London, with a member support and technology centre in Sofia, Bulgaria, technology centres in Serbia, Romania, Lithuania and Hyderabad and offices in Gurugram, New Delhi, Berlin, Paris and Luxembourg /li /ul /div h3 ABOUT THE ROLE /h3 p The Tide Security Engineering team is made up of three core areas: Product Security, Identity, Threat Detection amp; Response /p p strong Product Security /strong consists of application and cloud security experts. Their mission is to protect the products we build, covering everything from secure design reviews to threat modelling and penetration testing, ensuring security is embedded from the ground up. /p p strong Threat Detection amp; Response /strong (this role!) focuses on protecting the company by building a robust detection and automation platform. We’re proactive in our defence, constantly hacking ourselves to improve our security posture and staying ahead of emerging threats. Our goal is to make Tide resilient against the ever-evolving threat landscape. /p p strong Identity /strong is responsible for managing Tide s staff identity platform, ensuring that access to systems and infrastructure is secure, seamless, and aligned with modern security practices. The team uses strategies like zero trust, multi-factor authentication, and granular role-based access controls to safeguard our internal operations. /p p While each area has its own focus, collaboration is key - it s why we share the same Slack channel and hold our standups together as one cohesive team, ensuring alignment and seamless communication across all security functions. /p p As a Security Operations Responder, you’ll help defend Tide day to day by investigating threats through our security data lake and SOAR platform. You’ll work alongside experienced responders and our Detection Engineering team, learning how to investigate effectively, when to escalate, and how to turn repetitive work into automatio",
-   "salaryText": "",
-   "lpa": null,
-   "inIndia": false,
-   "inDubai": false,
-   "globalRemote": false,
-   "score": 65
-  },
-  {
    "title": "Federal SOC Leader",
    "company": "Zscaler",
    "url": "https://job-boards.greenhouse.io/zscaler/jobs/5202105007",
@@ -1126,6 +1080,26 @@
    ],
    "snippet": "At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You don’t just use tools; you possess an innate curiosit",
    "full": "At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You don’t just use tools; you possess an innate curiosity, treating AI as a high-trust collaborator that is core to how you solve problems and accelerate your impact. We look for low-ego individuals who thrive in dynamic and fast-moving environments and move with an experimental mindset — who rapidly test emerging capabilities to discover simpler, more powerful ways to deliver results. At Snowflake, your role isn't just to execute a function, but to help redefine the future of how work gets done. We are hiring a Security Incident Response Engineer to join our Incident Response team. You will help redefine how incidents are handled at scale, pairing autonomous AI agents with human judgment so that we can detect, investigate, and contain threats faster across a rapidly growing cloud and AI footprint. AS A SECURITY INCIDENT RESPONSE ENGINEER AT SNOWFLAKE, YOU WILL: - Join a high-impact team of security experts to scale security at one of the fastest-growing software companies ever - Spearhead an agentic approach to Incident Response by deploying, guiding, and refining autonomous AI agents that execute initial triage, context gathering, and rapid investigation alongside human Incident Commanders - Handle escalations, lead security investigations, and act as Incident Commander for critical incidents - Build scripts, automation pipelines, and agentic workflows that continuously enhance Snowflake's incident response capabilities - Partner closely with our Threat Detection, Automation, Product Security, Legal, HR, Cloud, and Data teams - Improve detections, threat signatures, and guardrails for both traditional and AI-driven attack vectors - Participate in a periodic on-call rotation, which may involve non-traditional working hours OUR IDEAL SECURITY INCIDENT RESPONSE ENGINEER WILL HAVE: - 3+ years of relevant experience in incident response or security operations preferred - Experience in incident response, security investigations, and running incidents as the Incident Commander - Advanced experience using security stack capabilities (EDR, SIEM, SOAR, DLP) across endpoints, identity providers, SaaS, and cloud workloads - Deep familiarity with AI/LLM tooling, security copilots, and AI-driven telemetry to accelerate investigations, threat triage, and post-incident reporting - Knowledge of securing frontier AI infrastructure, including model training and serving pipelines and AI agent permissions - Proven ability to detect and respond to modern AI-driven attacks - Proficiency in Python to build automated orchestration pipelines, reduce manual incident response toil, and programmatically enrich security alerts - Expert-level understanding of cloud security architectures (AWS, GCP, or Azure) and container runtime isolation (Docker, Kubernetes) - Ability to t",
+   "salaryText": "",
+   "lpa": null,
+   "inIndia": false,
+   "inDubai": false,
+   "globalRemote": false,
+   "score": 65
+  },
+  {
+   "title": "Security Engineer",
+   "company": "Everpure",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8191920",
+   "source": "Greenhouse",
+   "board": "purestorage",
+   "region": "Prague, Czech Republic",
+   "posted": "2026-11-24",
+   "tags": [
+    "14200 Global Information Security Office"
+   ],
+   "snippet": "div class= content-intro p Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies def",
+   "full": "div class= content-intro p Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of technology - hyperscalers, AI labs, the AI hardware supply chain, data platform providers, and the broader AI ecosystem. /p p This type of work—work that changes the world—is what the tech industry was founded on. So, if you re ready to seize the endless opportunities and leave your mark, come join us. /p /div p strong THE ROLE /strong /p p As a Security Engineer for Application Security within the Global Information Security Office (GISO), your mission is to embed seamless, scalable security practices directly into the software development lifecycle at Everpure. In this highly collaborative role, you will partner closely with global development, platform, and security teams to design standardized controls that empower our engineers. By building intelligent automation and tooling integrations, you will ensure our engineering pipelines consistently operate with both uncompromising security and exceptional speed. /p p strong WHAT YOU LL DO /strong /p ul li Implement and integrate critical application security controls (such as SAST, DAST, SCA, and secrets scanning) within CI/CD pipelines and Git-based workflows to proactively secure Everpure s software supply chain. /li li Develop and maintain scalable automation scripts to streamline complex security checks, significantly improving tooling efficiency and driving consistent security adoption across engineering platforms. /li li Exercise independent judgment in analyzing moderately difficult security issues, guiding development teams to effectively identify, troubleshoot, and remediate vulnerabilities in modern application environments. /li li Drive the standardization of secure coding best practices and track key AppSec metrics to actively elevate the overall maturity of our global secure development operations. /li /ul p strong WHAT YOU BRING /strong /p ul li A strong foundation in application security concepts (including the OWASP Top 10), web applications, APIs, and modern secure development practices. /li li Proficiency in scripting or programming (such as Python) to build automation, coupled with hands-on expertise in navigating CI/CD pipelines and Git-based workflows. /li li Demonstrated problem-solving capabilities to tackle moderately complex technical challenges independently, alongside a drive to continuously learn and optimize DevSecOps tooling. /li li Exceptional communication and collaboration skills to effectively partner with diverse engineering teams, integrate feedback, and champion secure design principles in a fast-paced environment. /li li We are primarily an in-office environment and therefore, you will be expected to work from the Prague office in compliance with Everpure’s policies, unless you are o",
    "salaryText": "",
    "lpa": null,
    "inIndia": false,
@@ -1348,30 +1322,6 @@
    "score": 60
   },
   {
-   "title": "Analista de Segurança da Informação II - Foco em AppSec",
-   "company": "Central Ailos",
-   "url": "https://himalayas.app/companies/central-ailos/jobs/analista-de-seguranca-da-informacao-ii-foco-em-appsec?utm_source=api",
-   "source": "Himalayas",
-   "board": "",
-   "region": "Brazil",
-   "posted": "2026-12-06",
-   "tags": [
-    "Information-Security-Analyst",
-    "Application-Security-Analyst",
-    "AppSec-Engineer",
-    "DevSecOps-Engineer",
-    "Cybersecurity-Analyst"
-   ],
-   "snippet": "Se você quer colocar seu talento em expansão, embarque com a gente nessa jornada de oportunidades, desenvolvimento e muita cooperação para mover você em direção a um universo a ser explorado!",
-   "full": "Se você quer colocar seu talento em expansão, embarque com a gente nessa jornada de oportunidades, desenvolvimento e muita cooperação para mover você em direção a um universo a ser explorado!",
-   "salaryText": "",
-   "lpa": null,
-   "inIndia": false,
-   "inDubai": false,
-   "globalRemote": false,
-   "score": 55
-  },
-  {
    "title": "Incident Response Engineer, SIRT",
    "company": "Cloudflare",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8399197?gh_jid=8399197",
@@ -1447,26 +1397,6 @@
    ],
    "snippet": "The Platform team creates the technology that enables Spotify to learn quickly and scale easily, enabling rapid growth in our users and our business around the globe. Spanning many disciplines, we work to make the business work; creating the infrastructure, to",
    "full": "The Platform team creates the technology that enables Spotify to learn quickly and scale easily, enabling rapid growth in our users and our business around the globe. Spanning many disciplines, we work to make the business work; creating the infrastructure, tooling, frameworks, and capabilities needed to welcome a billion customers. Our Security team protects Spotify’s enterprise and production environments and the security of our 700+ million users. We’re looking for an experienced engineer to help us shape the future of incident response at Spotify. You’ll investigate security incidents, collaborate with system owners and specialists, and help coordinate responses as new information emerges. What you learn from incidents will shape what you build next, from improving response tools and workflows to using data to understand recurring incidents, identify gaps, and prioritize improvements.",
-   "salaryText": "",
-   "lpa": null,
-   "inIndia": false,
-   "inDubai": false,
-   "globalRemote": false,
-   "score": 55
-  },
-  {
-   "title": "Digital Forensics and Incident Response (DFIR) Analyst | NDA",
-   "company": "GT",
-   "url": "https://jobicy.com/jobs/164910-digital-forensics-and-incident-response-dfir-analyst-nda",
-   "source": "Jobicy",
-   "board": "",
-   "region": "Poland",
-   "posted": "2026-11-30",
-   "tags": [
-    "Cybersecurity"
-   ],
-   "snippet": "GT was founded in 2019 by a former Apple, Nest, and Google executive. GT’s mission is to connect the world’s best talent with product careers offered by high-growth companies in the UK, USA, Canada, Germany, and the Netherlands. On behalf of our client, a glob",
-   "full": "GT was founded in 2019 by a former Apple, Nest, and Google executive. GT’s mission is to connect the world’s best talent with product careers offered by high-growth companies in the UK, USA, Canada, Germany, and the Netherlands. On behalf of our client, a global cybersecurity company, GT is looking for an experienced D",
    "salaryText": "",
    "lpa": null,
    "inIndia": false,
@@ -1733,24 +1663,6 @@
    "full": "At Render, we’re building the modern cloud platform for developers creating AI-native, full-stack, multi-service applications. Our mission is to eliminate the tradeoff between the power of hyperscalers and the simplicity of developer-friendly platforms—so teams can ship fast, scale reliably, and focus on their product, not infrastructure. Unlike complex hyperscalers or ephemeral edge/serverless solutions, Render offers a developer-first experience with persistent compute, dynamic autoscaling, built-in orchestration, and observability, allowing teams to launch, scale, and manage real-world applications without writing infrastructure code or managing servers. Whether you're building LLM-powered applications, scalable SaaS products, or async processing pipelines, Render empowers teams to move fast and scale confidently from MVP to millions of users. Our platform is trusted by over 7 million developers worldwide and continues to grow rapidly. In February 2026, we raised an additional $100M in Series C financing, bringing our total funding to $260M, to accelerate our vision of making cloud infrastructure both powerful and intuitive—designed for the speed of modern AI development. We’re a diverse and talented team that values craft, velocity, and user experience. If you’re excited to help shape the future of the intelligent cloud and empower developers everywhere, we’d love to hear from you. APPLYING TO RENDER We're seeking candidates who possess high integrity, humility, and an insatiable drive to learn. Through reasoned discussions and continuous feedback, we strive to improve both individually and collectively. We foster an environment of mutual trust and respect, empowering effective debate to achieve the best outcomes for our customers and team. We especially encourage members of underrepresented groups in the tech community to apply and understand that not all successful candidates will meet each requirement listed. Our interview process is unique to each role, and we value the candidate experience just as much as our customer experience. We hope your conversations with us reflect a thoughtful process that is illuminative, enjoyable, and respectful of your time. ABOUT THE ROLE Render hosts applications for millions of developers, from solo builders to enterprises with strict security requirements. Our Application Security team keeps our product, and the internal apps we run, safe. It also builds the security features our customers use to keep their apps safe. We are an engineering team. We build patterns and guardrails so product teams move faster and safer, rather than adding review gates. This is not a role where you will run a scanner and file tickets. You'll build production features that ship to customers, and partner with other teams to build solutions for sign-in, secrets management and how AI agents access resources on Render. WHAT YOU'LL DO Keep Render's Applications Secure at Scale - Own code and dependency scanning and tune it to be hi",
    "salaryText": "$170K – $290K • Offers Equity",
    "lpa": 255.2,
-   "inIndia": false,
-   "inDubai": false,
-   "globalRemote": false,
-   "score": 50
-  },
-  {
-   "title": "Software Engineer, Vulnerability Management",
-   "company": "Stripe",
-   "url": "https://stripe.com/jobs/search?gh_jid=8384567",
-   "source": "Greenhouse",
-   "board": "stripe",
-   "region": "na",
-   "posted": "2026-11-19",
-   "tags": [],
-   "snippet": "h2 strong Who we are /strong /h2 h3 strong About Stripe /strong /h3 p span style= font-weight: 400; Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use ",
-   "full": "h2 strong Who we are /strong /h2 h3 strong About Stripe /strong /h3 p span style= font-weight: 400; Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone s reach while doing the most important work of your career. /span /p h3 strong About the team /strong /h3 p In this role, you would join Stripe s Vulnerability Management team, whose mission is to Surface vulnerabilities at scale across Stripe. By joining our team, you will have an unprecedented opportunity to put the global economy within everyone’s reach, securely. /p p Our vision is to create a culture of continuous excellence in managing vulnerabilities. We want to enhance customer trust by giving users context about threats and vulnerabilities affecting Stripe s systems. We aim to be a key partner in Stripe s risk management by providing visibility into vulnerabilities across Stripe s products and services. /p h2 strong What you’ll do /strong /h2 p You’ll build the systems that identify and prioritize vulnerabilities across Stripe’s codebases, production infrastructure, and employee laptops. These collect software bills of materials (SBOMs) across tens of millions of lines of code, scan hundreds of thousands of hosts for package and kernel versions, and connect that inventory to known vulnerabilities (CVEs). /p p You’ll also build agentic systems to investigate emerging threats. For example, parsing breaking security news, identifying the technologies involved, and determining whether Stripe is affected. /p p Alongside this engineering work, you’ll help teams across Stripe understand their exposure, prioritize fixes, and drive remediation. The role combines building data pipelines and security automation with hands-on vulnerability analysis and security guidance for partner teams. /p p Since our systems interact with the entire Stripe codebase, you ll work in Go, Java, Ruby, and Python. The services we own are written in Go, so most of your hands-on work will be in Go. The typical balance of hands-on work is about 70% coding and 30% reasoning about security issues or providing guidance to partner teams. /p h3 strong Responsibilities /strong /h3 ul li Identify vulnerabilities using automated tools and triage them appropriately /li li Collaborate with other teams to drive remediation of vulnerabilities /li li Contribute to our overall security and risk management strategy /li li Continuously improve our security posture, processes, and tools /li /ul h2 strong Who you are /strong /h2 p span style= font-weight: 400; We re looking for someone who meets the minimum requirements to be considered for the role. If you me",
-   "salaryText": "",
-   "lpa": null,
    "inIndia": false,
    "inDubai": false,
    "globalRemote": false,
