@@ -1,33 +1,13 @@
 {
- "generated": "2026-12-08T14:46:24.628Z",
+ "generated": "2026-12-09T17:08:45.157Z",
  "usdInr": 88,
  "counts": {
-  "pool": 3198,
-  "passed": 93,
+  "pool": 3182,
+  "passed": 90,
   "dubai": 0,
   "india": 16
  },
  "jobs": [
-  {
-   "title": "Security Operations Engineer",
-   "company": "Everpure",
-   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8179433",
-   "source": "Greenhouse",
-   "board": "purestorage",
-   "region": "Bangalore, India",
-   "posted": "2026-12-03",
-   "tags": [
-    "14200 Global Information Security Office"
-   ],
-   "snippet": "div class= content-intro p Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies def",
-   "full": "div class= content-intro p Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of technology - hyperscalers, AI labs, the AI hardware supply chain, data platform providers, and the broader AI ecosystem. /p p This type of work—work that changes the world—is what the tech industry was founded on. So, if you re ready to seize the endless opportunities and leave your mark, come join us. /p /div p strong THE ROLE /strong /p p As a strong nbsp;Security Operations Engineer – Attack Surface Management /strong , you will help engineer, operate, and continuously improve our enterprise Attack Surface and Vulnerability Management capabilities. /p p You will focus on discovering and understanding our attack surface, identifying vulnerabilities and exposures, prioritizing them based on real-world risk, and driving remediation across our global environment. /p p The role spans Attack Surface Management, Vulnerability Management, Zero Trust, Secrets and Credential Security, SSPM, Deception, Detection Engineering and Security Automation. We are looking for engineers with strong ASM/Vulnerability Management fundamentals and deeper expertise in one or more adjacent security domains. /p p strong WHAT YOU’LL DO /strong /p ul li Engineer and improve enterprise Attack Surface and Vulnerability Management across cloud, infrastructure, endpoints, applications, and internet-facing environments. /li li Discover and correlate assets across security platforms and identify unknown, unmanaged, stale, and externally exposed assets. /li li Drive risk-based vulnerability prioritization using asset criticality, exposure, exploitability, known exploitation, threat intelligence, and compensating controls. /li li Establish remediation workflows and SLAs and partner with asset owners to drive measurable risk reduction. /li li Operate and troubleshoot Zscaler ZIA/ZPA, including SSL inspection, access policies, connectivity, and Zero Trust controls. /li li Discover and investigate exposed secrets and credentials across source code, CI/CD, cloud, repositories, and enterprise platforms, and coordinate remediation and credential rotation. /li li Develop and improve SIEM detections to identify exploitation, anomalous activity, credential abuse, and attack-surface-related threats. /li li Support threat hunting and incident investigations using vulnerability, asset, endpoint, and threat intelligence context. /li li Develop automation using Python, PowerShell, REST APIs, and SOAR for asset enrichment, vulnerability triage, remediation tracking, integrations, and reporting. /li li Partner with Cloud, Infrastructure, Network, Product Security, and Engineering teams to investigate exposures and drive remediation. /li li Translate technical findings into clear, actionable risk guidance and reporting f",
-   "salaryText": "",
-   "lpa": null,
-   "inIndia": true,
-   "inDubai": false,
-   "globalRemote": false,
-   "score": 130
-  },
   {
    "title": "Customer Threat Advisor - Intern (Offensive)",
    "company": "CloudSEK",
@@ -131,6 +111,28 @@
    "inDubai": false,
    "globalRemote": false,
    "score": 130
+  },
+  {
+   "title": "Threat Researcher",
+   "company": "Zscaler",
+   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5266827007",
+   "source": "Greenhouse",
+   "board": "zscaler",
+   "region": "Bangalore, IND",
+   "posted": "2026-12-09",
+   "tags": [
+    "Fulltime Employee",
+    "SecOps",
+    "India"
+   ],
+   "snippet": "div class= content-intro p data-pm-slice= 1 1 [] Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattack",
+   "full": "div class= content-intro p data-pm-slice= 1 1 [] Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform. /p p We believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler. /p /div p nbsp; /p p a style= display: block; overflow: hidden; position: relative; href= https://share.synthesia.io/c57d35c1-5686-4e34-bec6-bba734f90ab1 target= _blank br img style= width: 100%; display: block; max-width: 100%; src= https://image.synthesia.io/c57d35c1-5686-4e34-bec6-bba734f90ab1/thumbnail.gif alt= Software Developer /a /p p strong Role /strong nbsp; /p p We are looking for a Software Engineer to join our team. This is a Hybrid role in Bangalore/Mohali/Pune, reporting to the Sr. Manager, Security Research in the Engineering department. We are seeking a motivated Threat Researcher with 1 to 3 years of hands-on experience in Windows malware analysis and threat hunting to join our security research team. /p p strong What you’ll do (Role Expectations) /strong /p ul li Perform fast-paced triage and deep-dive technical analysis of modern Windows malware samples, droppers, and payloads. /li li Conduct thorough static analysis including PE structure inspection, import/export evaluation, entropy measurement, string extraction, packer identification, and preliminary YARA rule crafting. /li li Convert technical findings into high-fidelity detection artifacts, including YARA signatures, etc. /li li Develop hypothesis-driven threat hunting strategies based on observed adversary TTPs. /li li Design, test, and implement AI-assisted automation pipelines (e.g., auto-triage workflows, sandbox report summarizers, automated IOC extractors, and disassembly helper scripts). /li /ul p strong Who You Are (Success Profile) /strong /p ul li You thrive in ambiguity. You re comfortable building the path as you walk it. You thrive in a dynamic environment, seeing ambiguity not as a hindrance, but as the raw material to build something meaningful. /li li You act like an owner. Your passion for the mission fuels your bias for action. You operate with integrity beca",
+   "salaryText": "",
+   "lpa": null,
+   "inIndia": true,
+   "inDubai": false,
+   "globalRemote": false,
+   "score": 105
   },
   {
    "title": "Threat Research Engineer",
@@ -356,6 +358,27 @@
    "inDubai": false,
    "globalRemote": true,
    "score": 110
+  },
+  {
+   "title": "Security Engineer Junior - GRC",
+   "company": "Alan",
+   "url": "https://www.arbeitnow.fr/jobs/companies/alan/security-engineer-junior-grc-anywhere-in-france-89646",
+   "source": "Arbeitnow",
+   "board": "",
+   "region": "Anywhere in France",
+   "posted": "2026-12-09",
+   "tags": [
+    "Corporate",
+    "Full Time"
+   ],
+   "snippet": "Health can’t wait . Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t. Alan exists to end the wait. Health is a universal right, and we believe",
+   "full": "Health can’t wait . Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t. Alan exists to end the wait. Health is a universal right, and we believe this right can only become real when it’s coupled with prev",
+   "salaryText": "",
+   "lpa": null,
+   "inIndia": false,
+   "inDubai": false,
+   "globalRemote": true,
+   "score": 100
   },
   {
    "title": "Application Security Engineer (Part time - Friday to Monday)",
@@ -600,6 +623,24 @@
    "score": 80
   },
   {
+   "title": "AI Security Engineer",
+   "company": "Veracode",
+   "url": "https://www.veracode.com/career/job?gh_jid=8963033002",
+   "source": "Greenhouse",
+   "board": "veracode",
+   "region": "Burlington, MA OR US Remote",
+   "posted": "2026-12-08",
+   "tags": [],
+   "snippet": "div class= content-intro p Looking for an innovative, high-growth, multi-award-winning company in one of the hottest segments of the security market? Look no further than Veracode! nbsp; /p p Veracode is a global leader in Application Risk Management for the A",
+   "full": "div class= content-intro p Looking for an innovative, high-growth, multi-award-winning company in one of the hottest segments of the security market? Look no further than Veracode! nbsp; /p p Veracode is a global leader in Application Risk Management for the AI era. Powered by trillions of lines of code scans and a proprietary AI-generated remediation engine, the Veracode platform is trusted by organizations worldwide to build and maintain secure software from code creation to cloud deployment. /p p em Learn more at /em a href= https://www.veracode.com/ em www.veracode.com /em /a em , on the /em a href= https://www.veracode.com/blog em Veracode blog /em /a em , and on /em a href= https://nam04.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.linkedin.com%2Fcompany%2Fveracode%2F amp;data=05%7C02%7Cjbelmonte%40Veracode.com%7C989fdcd544fe425a07b808dc69096df9%7C3b627b68f21c4ed79fe3698efdedbe21%7C0%7C0%7C638500736454429530%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C0%7C%7C%7C amp;sdata=WIg8EmVTgkrfgliLodV3%2Fgl%2F1IdGyT05d7Y%2FEfXS070%3D amp;reserved=0 em LinkedIn /em /a em and /em a href= https://nam04.safelinks.protection.outlook.com/?url=https%3A%2F%2Ftwitter.com%2FVeracode%3Fref_src%3Dtwsrc%255Egoogle%257Ctwcamp%255Eserp%257Ctwgr%255Eauthor amp;data=05%7C02%7Cjbelmonte%40Veracode.com%7C989fdcd544fe425a07b808dc69096df9%7C3b627b68f21c4ed79fe3698efdedbe21%7C0%7C0%7C638500736454434178%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C0%7C%7C%7C amp;sdata=YUcOAPoWdcug7OmcC1N7CEoeEKUFDAaTvgE4r1rAAe0%3D amp;reserved=0 em Twitter /em /a em . nbsp; /em /p p nbsp; /p /div p style= font-weight: 400; We are looking for an AI Security Engineer to secure the systems, models, and agentic workflows at the center of our AI strategy. This is a hands-on engineering role for someone who understands both modern cybersecurity practice and the unique risks that come with deploying AI and autonomous agents in production. You will work across security, platform, and engineering teams to make sure our AI systems are built, deployed, and operated securely and that the humans overseeing them keep meaningful control and governance throughout. br br This role suits an engineer who has spent at least three years in cybersecurity engineering and now wants to specialize at the fast-moving intersection of AI and security. br br strong What You ll Do: /strong /p ul li Design, implement, and maintain security controls for AI/ML systems across their lifecycle, from model training and deployment to inference and decommissioning. /li li Secure agentic workflows, autonomous and semi-autonomous agents, tool use, and orchestration including guardrails, approval gates, least-privilege access for agent actions, and monitoring of automated decisions. /li li Assess and mitigate AI-specific threats such as prompt injection, model/data exfiltration, training-data poisoning, insecure model supply ",
+   "salaryText": "",
+   "lpa": null,
+   "inIndia": false,
+   "inDubai": false,
+   "globalRemote": true,
+   "score": 75
+  },
+  {
    "title": "Information Security Engineer",
    "company": "Zscaler",
    "url": "https://job-boards.greenhouse.io/zscaler/jobs/5314190007",
@@ -639,24 +680,6 @@
    "inIndia": false,
    "inDubai": false,
    "globalRemote": false,
-   "score": 75
-  },
-  {
-   "title": "AI Security Engineer",
-   "company": "Veracode",
-   "url": "https://www.veracode.com/career/job?gh_jid=8963033002",
-   "source": "Greenhouse",
-   "board": "veracode",
-   "region": "Burlington, MA OR US Remote",
-   "posted": "2026-12-02",
-   "tags": [],
-   "snippet": "div class= content-intro p Looking for an innovative, high-growth, multi-award-winning company in one of the hottest segments of the security market? Look no further than Veracode! nbsp; /p p Veracode is a global leader in Application Risk Management for the A",
-   "full": "div class= content-intro p Looking for an innovative, high-growth, multi-award-winning company in one of the hottest segments of the security market? Look no further than Veracode! nbsp; /p p Veracode is a global leader in Application Risk Management for the AI era. Powered by trillions of lines of code scans and a proprietary AI-generated remediation engine, the Veracode platform is trusted by organizations worldwide to build and maintain secure software from code creation to cloud deployment. /p p em Learn more at /em a href= https://www.veracode.com/ em www.veracode.com /em /a em , on the /em a href= https://www.veracode.com/blog em Veracode blog /em /a em , and on /em a href= https://nam04.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.linkedin.com%2Fcompany%2Fveracode%2F amp;data=05%7C02%7Cjbelmonte%40Veracode.com%7C989fdcd544fe425a07b808dc69096df9%7C3b627b68f21c4ed79fe3698efdedbe21%7C0%7C0%7C638500736454429530%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C0%7C%7C%7C amp;sdata=WIg8EmVTgkrfgliLodV3%2Fgl%2F1IdGyT05d7Y%2FEfXS070%3D amp;reserved=0 em LinkedIn /em /a em and /em a href= https://nam04.safelinks.protection.outlook.com/?url=https%3A%2F%2Ftwitter.com%2FVeracode%3Fref_src%3Dtwsrc%255Egoogle%257Ctwcamp%255Eserp%257Ctwgr%255Eauthor amp;data=05%7C02%7Cjbelmonte%40Veracode.com%7C989fdcd544fe425a07b808dc69096df9%7C3b627b68f21c4ed79fe3698efdedbe21%7C0%7C0%7C638500736454434178%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C0%7C%7C%7C amp;sdata=YUcOAPoWdcug7OmcC1N7CEoeEKUFDAaTvgE4r1rAAe0%3D amp;reserved=0 em Twitter /em /a em . nbsp; /em /p p nbsp; /p /div p style= font-weight: 400; We are looking for an AI Security Engineer to secure the systems, models, and agentic workflows at the center of our AI strategy. This is a hands-on engineering role for someone who understands both modern cybersecurity practice and the unique risks that come with deploying AI and autonomous agents in production. You will work across security, platform, and engineering teams to make sure our AI systems are built, deployed, and operated securely and that the humans overseeing them keep meaningful control and governance throughout. br br This role suits an engineer who has spent at least three years in cybersecurity engineering and now wants to specialize at the fast-moving intersection of AI and security. br br strong What You ll Do: /strong /p ul li Design, implement, and maintain security controls for AI/ML systems across their lifecycle, from model training and deployment to inference and decommissioning. /li li Secure agentic workflows, autonomous and semi-autonomous agents, tool use, and orchestration including guardrails, approval gates, least-privilege access for agent actions, and monitoring of automated decisions. /li li Assess and mitigate AI-specific threats such as prompt injection, model/data exfiltration, training-data poisoning, insecure model supply ",
-   "salaryText": "",
-   "lpa": null,
-   "inIndia": false,
-   "inDubai": false,
-   "globalRemote": true,
    "score": 75
   },
   {
@@ -820,6 +843,49 @@
    "score": 75
   },
   {
+   "title": "Digital Forensics & Incident Response (DFIR) Intake & Triage Engineer",
+   "company": "sophos",
+   "url": "https://jobs.ashbyhq.com/sophos/b65ea67f-28fb-4fb8-a6c0-0a24536a3edb",
+   "source": "Ashby",
+   "board": "sophos",
+   "region": "United Kingdom",
+   "posted": "2026-12-09",
+   "tags": [
+    "Threat Intelligence & Cybersecurity",
+    "Incident Response",
+    "FullTime"
+   ],
+   "snippet": "THE OPPORTUNITY The DFIR Intake & Triage Engineer is a customer-facing individual contributor on the DFIR intake team, responsible for triage, scoping and selling DFIR engagements. The individual in this role is responsible for establishing trust and control w",
+   "full": "THE OPPORTUNITY The DFIR Intake & Triage Engineer is a customer-facing individual contributor on the DFIR intake team, responsible for triage, scoping and selling DFIR engagements. The individual in this role is responsible for establishing trust and control within the first conversation, while the customer is in crisis. Intake is a triage and expectation-setting exercise, and everything else follows from that. This role will have a focus on growing and encouraging adoption of proactive services by collaborating with Sophos sales, sales engineers, channel partners, insurance carriers, brokers and law firms. WHAT YOU'LL DO - Establish trust and control within the first conversation, while the customer is in crisis. Intake is a triage and expectation-setting exercise, and everything else follows from that. Serve as the initial intake point for customer incidents and perform real-time triage of security events, escalating based on severity and impact. - Accurately document incident details and customer concerns, ensuring timely and complete handoffs to investigative teams. - Provide clear, professional, and empathetic communication to customers during high-stress situations. - Coordinate with the customer and delivery teams around the collection and processing of digital evidence as part of an engagement. - Collaborate with DFIR responders to facilitate coordinated response efforts. - Support customers in identifying gaps in security posture and align products and services. - Deliver support to the global sales organization by being a subject matter expert on Sophos DFIR services, answering questions about service offerings, scoping, and solutions. - Maintain an understanding of the current threat landscape, malware, and evolving threat actor tactics to position DFIR services. - Build a comprehensive knowledge base of competitive differentiators, emphasizing the unique advantages of the Sophos services portfolio. - Develop and implement process flow enhancements to improve the DFIR intake process. - Work a flexible schedule, including nights, weekends, and holidays, as part of a global 24/7 rotation. WHAT YOU'LL BRING REQUIRED: - Extensive technical understanding of endpoint security, networking concepts, email and identity solutions. - Strong understanding of security concepts including malware, phishing, ransomware, and business email compromise. - Understanding of threat actor TTPs, threat hunting, and DFIR. - Familiarity with industry-standard security frameworks, such as MITRE ATT&CK. - Knowledge of the security services industry, including competitors, market needs, and trends. - Strong virtual communication, presentation, and interpersonal skills. - Demonstrated ability to build trust and establish rapport with customers, partners, insurance carriers, brokers, and legal counsels. - Empathetic listener with strong customer service orientation. - Ability to be self-motivated and thrive in a team environment. - Excellent capability to prioritize",
+   "salaryText": "",
+   "lpa": null,
+   "inIndia": false,
+   "inDubai": false,
+   "globalRemote": false,
+   "score": 65
+  },
+  {
+   "title": "Workplace & Security Engineer - Final Year Intern",
+   "company": "MakiPeople",
+   "url": "https://www.arbeitnow.fr/jobs/companies/makipeople/workplace-security-engineer-final-year-intern-paris-108805",
+   "source": "Arbeitnow",
+   "board": "",
+   "region": "Paris",
+   "posted": "2026-12-09",
+   "tags": [
+    "Tech",
+    "Full Time"
+   ],
+   "snippet": "As a Workplace Security Engineer Intern, you’ll design, automate, and secure the internal systems Maki runs on every day, from laptop provisioning and access management to the controls and processes that keep our people, devices, and data safe. What you’ll be ",
+   "full": "As a Workplace Security Engineer Intern, you’ll design, automate, and secure the internal systems Maki runs on every day, from laptop provisioning and access management to the controls and processes that keep our people, devices, and data safe. What you’ll be working on Building automation that removes manual work from",
+   "salaryText": "",
+   "lpa": null,
+   "inIndia": false,
+   "inDubai": false,
+   "globalRemote": false,
+   "score": 65
+  },
+  {
    "title": "Product Security Engineer",
    "company": "Everpure",
    "url": "https://job-boards.greenhouse.io/purestorage/jobs/8420470",
@@ -878,28 +944,6 @@
    "score": 65
   },
   {
-   "title": "Digital Forensics & Incident Response (DFIR) Intake &Triage Engineer",
-   "company": "sophos",
-   "url": "https://jobs.ashbyhq.com/sophos/eee44fa8-4349-49f9-8796-9012a9a2f116",
-   "source": "Ashby",
-   "board": "sophos",
-   "region": "Canada",
-   "posted": "2026-12-03",
-   "tags": [
-    "Threat Intelligence & Cybersecurity",
-    "Incident Response",
-    "FullTime"
-   ],
-   "snippet": "ROLE SUMMARY The DFIR Intake & Triage Engineer is a customer-facing individual contributor on the DFIR intake team, responsible for triage, scoping and selling DFIR engagements. The individual in this role is responsible for establishing trust and control with",
-   "full": "ROLE SUMMARY The DFIR Intake & Triage Engineer is a customer-facing individual contributor on the DFIR intake team, responsible for triage, scoping and selling DFIR engagements. The individual in this role is responsible for establishing trust and control within the first conversation, while the customer is in crisis. Intake is a triage and expectation-setting exercise, and everything else follows from that. This role will have a focus on growing and encouraging adoption of proactive services by collaborating with Sophos sales, sales engineers, channel partners, insurance carriers, brokers and law firms. WHAT YOU WILL DO - Establish trust and control within the first conversation, while the customer is in crisis. Intake is a triage and expectation-setting exercise, and everything else follows from that. Serve as the initial intake point for customer incidents and perform real-time triage of security events, escalating based on severity and impact. - Accurately document incident details and customer concerns, ensuring timely and complete handoffs to investigative teams. - Provide clear, professional, and empathetic communication to customers during high-stress situations. - Coordinate with the customer and delivery teams around the collection and processing of digital evidence as part of an engagement. - Collaborate with DFIR responders to facilitate coordinated response efforts. - Support customers in identifying gaps in security posture and align products and services. - Deliver support to the global sales organization by being a subject matter expert on Sophos DFIR services, answering questions about service offerings, scoping, and solutions. - Maintain an understanding of the current threat landscape, malware, and evolving threat actor tactics to position DFIR services. - Build a comprehensive knowledge base of competitive differentiators, emphasizing the unique advantages of the Sophos services portfolio. - Develop and implement process flow enhancements to improve the DFIR intake process. - Work a flexible schedule, including nights, weekends, and holidays, as part of a global 24/7 rotation WHAT YOU WILL BRING - Extensive technical understanding of endpoint security, networking concepts, email and identity solutions. - Strong understanding of security concepts including malware, phishing, ransomware, and business email compromise. - Understanding of threat actor TTPs, threat hunting, and DFIR. - Familiarity with industry-standard security frameworks, such as MITRE ATT&CK. - Knowledge of the security services industry, including competitors, market needs, and trends. - Strong virtual communication, presentation, and interpersonal skills. - Demonstrated ability to build trust and establish rapport with customers, partners, insurance carriers, brokers, and legal counsels. - Empathetic listener with strong customer service orientation. - Ability to be self-motivated and thrive in a team environment. - Excellent capability to prioritize multiple ",
-   "salaryText": "CA$98K – CA$164K • Offers Bonus",
-   "lpa": null,
-   "inIndia": false,
-   "inDubai": false,
-   "globalRemote": false,
-   "score": 65
-  },
-  {
    "title": "Penetration Testing Advisor",
    "company": "sophos",
    "url": "https://jobs.ashbyhq.com/sophos/9988a287-ddbf-4784-8e9a-28fcd750dc68",
@@ -922,26 +966,6 @@
    "score": 65
   },
   {
-   "title": "Audit, Security GRC",
-   "company": "Anthropic",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5457137008",
-   "source": "Greenhouse",
-   "board": "anthropic",
-   "region": "San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC",
-   "posted": "2026-12-01",
-   "tags": [
-    "On-Site"
-   ],
-   "snippet": "div class= content-intro h2 strong About Anthropic /strong /h2 p Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing gr",
-   "full": "div class= content-intro h2 strong About Anthropic /strong /h2 p Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. /p /div h2 strong About the team /strong /h2 p Anthropic s Security Governance, Risk, and Compliance (GRC) team is the connective tissue that holds the company accountable to its security commitments. We translate regulatory, customer, and voluntary obligations into controls that teams act on, and give leadership a bird s-eye view of how well we re meeting them. We re building toward a fundamentally different kind of GRC: one that directs Claude, with the right humans in the loop, to challenge and evidence the performance of controls continuously rather than through periodic audits. /p p Within Security GRC, Audit amp; Assurance runs the integrated audit across our frameworks and maintains the Common Control Framework the program hangs off. This role sits in Audit amp; Assurance and helps run that integrated audit program, plan the audits we add next, and assess the frameworks and scope changes we are considering. /p h2 strong About the role /strong /h2 p You ll help run Anthropic s unified audit program: quarterly audits across SOC 2, HIPAA and the ISO 27000 family including ISO 42001, plus the rest of our certifications, working with our audit firms, our GRC Partners, and control owners across the company. You ll plan new audits as we expand to new frameworks, platforms and regions, and run the gap assessments that tell us what each expansion takes before we commit to it. /p p You ll help build the audit operating model and runbook, and drive automation in the program so evidence is collected once and reused across frameworks, requests reach control owners once, and each audit cycle takes less effort than the last. Building with Claude is a normal part of the job, with you deciding where human judgment stays in the loop. /p p This is an individual contributor role for someone with program management experience who writes clearly, stays calm under deadlines, and likes making a busy program simpler. /p h2 strong Key responsibilities /strong /h2 ul li Run the audit program as a program: one integrated plan and calendar across audits and expansions, with milestones, dependencies, risks and decisions tracked, and regular status to GRC leadership and stakeholders /li li Plan and run the quarterly audits, from scoping through report and findings closeout /li li Run audit readiness ahead of each fieldwork window: control owner prep, evidence pre-checks and walkthrough dry runs /li li Scope each audit s boundary with Product and Engineering: which products and deployment paths are in scope, and flag when a launch or new platform changes it /li li Help build the audit operat",
-   "salaryText": "",
-   "lpa": null,
-   "inIndia": false,
-   "inDubai": false,
-   "globalRemote": false,
-   "score": 65
-  },
-  {
    "title": "Controls Specialist, Security GRC ",
    "company": "Anthropic",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5436826008",
@@ -954,6 +978,26 @@
    ],
    "snippet": "div class= content-intro h2 strong About Anthropic /strong /h2 p Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing gr",
    "full": "div class= content-intro h2 strong About Anthropic /strong /h2 p Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. /p /div h2 strong About the team /strong /h2 p Anthropic s Security Governance, Risk, and Compliance (GRC) team is the connective tissue that holds the company accountable to its security commitments. We translate regulatory, customer, and voluntary obligations into controls that teams act on, and give leadership a bird s-eye view of how well we re meeting them. We re building toward a fundamentally different kind of GRC: one that directs Claude, with the right humans in the loop, to challenge and evidence the performance of controls continuously rather than through periodic audits. /p p Within Security GRC, Compliance amp; Audit Programs runs the integrated audit across our frameworks and maintains the Common Control Framework, the single set of controls that the whole program is built on. This role sits in Audit amp; Assurance and owns the framework and the assurance view across every control domain. /p h2 strong About the role /strong /h2 p As part of the Security Audit amp; Controls team, nbsp; you will own the CCF across every control domain, from access and change management to logging, encryption, and people controls: which controls we have, what each one says, how each maps to the frameworks and commitments we hold, and whether each one is actually working. You ll work with control owners and GRC Partners to draft and validate control descriptions and activities that describe reality rather than policy intent, build the monitoring that shows operating effectiveness continuously instead of once a year, and drive what monitoring finds to closure with control owners. /p p Building with Claude is a normal part of the job: drafting and mapping controls, testing evidence, and monitoring control health, with you deciding where human judgment stays in the loop. /p p This is an individual contributor role for someone who works well independently, writes clearly, and gets satisfaction from a control set that is accurate, tested, and trusted by auditors and engineers alike. /p h2 strong Key responsibilities /strong /h2 ul li Own the Common Control Framework: the canonical control set, its mappings to SOC 2, ISO 27001/42001, HIPAA, FedRAMP, and customer commitments, and the change process for adding, retiring, or rewording controls /li li Draft and validate control descriptions and control activities with control owners, so each control states who does what, how often, in which system, and what evidence proves it /li li Design and run continuous monitoring of control efficacy: define the metrics and automated tests that show operating effectiveness, tune out false positi",
+   "salaryText": "",
+   "lpa": null,
+   "inIndia": false,
+   "inDubai": false,
+   "globalRemote": false,
+   "score": 65
+  },
+  {
+   "title": "Security Engineer, Detection & Response",
+   "company": "Anthropic",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/4982193008",
+   "source": "Greenhouse",
+   "board": "anthropic",
+   "region": "San Francisco, CA | New York City, NY | Seattle, WA; Washington, DC",
+   "posted": "2026-12-01",
+   "tags": [
+    "On-Site"
+   ],
+   "snippet": "div class= content-intro h2 strong About Anthropic /strong /h2 p Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing gr",
+   "full": "div class= content-intro h2 strong About Anthropic /strong /h2 p Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. /p /div div h2 About the role /h2 p At Anthropic, we are pioneering new frontiers in AI that have the potential to greatly benefit society. However, developing advanced AI also comes with risks if not properly safeguarded. That s why we are seeking an exceptional Detection and Response engineer that will be on the frontlines to build solutions to monitor for threats, rapidly investigate incidents, and coordinate response efforts with other teams. In this role, you will have the opportunity to shape our security capabilities from the ground up alongside our world-class research and security teams. /p /div h2 Responsibilities: /h2 ul li Lead cybersecurity Incident Response efforts covering diverse domains from external attacks to insider threats involving all layers of Anthropic’s technology stack /li li Develop and deploy novel tooling that may leverage Large Language Models to enhance detection, investigation, and response capabilities nbsp; /li li Create and optimize detections, playbooks, and workflows to quickly identify and respond to potential incidents /li li Review Incident Response metrics and procedures and drive continuous improvement nbsp; /li li Work cross functionally with other security and engineering teams /li li Note: This position will require participation in an on-call rotation /li /ul h2 You may be a good fit if you: /h2 ul li 3+ years of software engineering experience, with security experience a plus and/or /li li 5+ years of detection engineering, incident response, or threat hunting experience /li li A solid understanding of cloud environments and operations /li li Experience working with engineering teams in a SaaS environment /li li Exceptional communication and collaboration skills /li li An ability to lead projects with little guidance /li li The ability to pick up new languages and technologies quickly /li li Experience handling security incidents and investigating anomalies as part of a team /li li Knowledge of EDR, SIEM, SOAR, or related security tools /li /ul h2 Strong candidates may also have experience with: /h2 ul li Experience performing security operations or investigations involving large-scale Kubernetes environments /li li A high level of proficiency in Python and query languages such as SQL /li li Experience analyzing attack behavior and prototyping high quality detections /li li Experience with threat intelligence, malware analysis, infrastructure as code, detection engineering, or forensics /li li Experience contributing to a high growth startup environment /li /ul p strong Deadline to apply: nbsp; /strong None. Application",
    "salaryText": "",
    "lpa": null,
    "inIndia": false,
@@ -1244,30 +1288,6 @@
    "score": 60
   },
   {
-   "title": "AI Operations Monitor – Digital Operations & Incident Response",
-   "company": "Lightly AG",
-   "url": "https://www.arbeitnow.ch/jobs/companies/lightly-ag/ai-operations-monitor-digital-operations-incident-response-zurich-389442",
-   "source": "Arbeitnow",
-   "board": "",
-   "region": "Zürich",
-   "posted": "2026-12-08",
-   "tags": [
-    "Remote",
-    "Applications Administration",
-    "Freelancer / independent contractor",
-    "freelance",
-    "professional / experienced"
-   ],
-   "snippet": "Lightly AG is a Zurich-based AI company and ETH/HSG spin-off, backed by Y Combinator and top-tier investors. Our machine learning and computer vision technology is trusted by global leaders in autonomous driving, medical imaging, and visual inspection. We’re l",
-   "full": "Lightly AG is a Zurich-based AI company and ETH/HSG spin-off, backed by Y Combinator and top-tier investors. Our machine learning and computer vision technology is trusted by global leaders in autonomous driving, medical imaging, and visual inspection. We’re looking for reliable, technically minded freelancers to suppo",
-   "salaryText": "",
-   "lpa": null,
-   "inIndia": false,
-   "inDubai": false,
-   "globalRemote": false,
-   "score": 55
-  },
-  {
    "title": "Incident Response Engineer, SIRT",
    "company": "Cloudflare",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8399197?gh_jid=8399197",
@@ -1330,27 +1350,6 @@
    "score": 55
   },
   {
-   "title": "Security Engineer - Incident Management",
-   "company": "spotify",
-   "url": "https://jobs.lever.co/spotify/7a7d9689-6e59-4d5b-890d-38a6b95a3ee0",
-   "source": "Lever",
-   "board": "spotify",
-   "region": "London",
-   "posted": "2026-12-01",
-   "tags": [
-    "Platform",
-    "Permanent"
-   ],
-   "snippet": "The Platform team creates the technology that enables Spotify to learn quickly and scale easily, enabling rapid growth in our users and our business around the globe. Spanning many disciplines, we work to make the business work; creating the infrastructure, to",
-   "full": "The Platform team creates the technology that enables Spotify to learn quickly and scale easily, enabling rapid growth in our users and our business around the globe. Spanning many disciplines, we work to make the business work; creating the infrastructure, tooling, frameworks, and capabilities needed to welcome a billion customers. Our Security team protects Spotify’s enterprise and production environments and the security of our 700+ million users. We’re looking for an experienced engineer to help us shape the future of incident response at Spotify. You’ll investigate security incidents, collaborate with system owners and specialists, and help coordinate responses as new information emerges. What you learn from incidents will shape what you build next, from improving response tools and workflows to using data to understand recurring incidents, identify gaps, and prioritize improvements.",
-   "salaryText": "",
-   "lpa": null,
-   "inIndia": false,
-   "inDubai": false,
-   "globalRemote": false,
-   "score": 55
-  },
-  {
    "title": "Intermediate Security Engineer, Security Incident Response Team (SIRT)",
    "company": "GitLab",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8950027002",
@@ -1363,30 +1362,6 @@
    ],
    "snippet": "div class= content-intro p GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformati",
    "full": "div class= content-intro p GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. /p p The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. a href= https://www.youtube.com/watch?v=OuZIb5zszQI Co-create the future with us /a as we build technology that transforms how the world develops software. /p p * em Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab. /em /p /div p strong An overview of this role /strong /p p As an Intermediate Security Engineer on GitLab s Security Incident Response Team (SIRT), you will be on the frontline of protecting both GitLab.com and GitLab the company from security threats. This role operates on a compressed 4-day work schedule, with a full-time week s hours condensed into four longer working days. Shifts run either Sunday through Wednesday or Wednesday through Saturday to provide 24/7/365 security coverage. This role also supports our FedRAMP environment and requires U.S. citizenship and residency within the United States. /p p Your primary focus will be detecting and responding to security incidents during your scheduled shifts. You ll work extensively with our incident response automation tools to investigate, analyze, and resolve security events. You ll also use AI to build security tooling and automation, helping to improve our detection and response capabilities. /p p In this role, you ll develop expertise using our security infrastructure to monitor for threats, analyze potential incidents, and coordinate response efforts across teams. This position is ideal for someone who wants to grow their incident response skills while working within GitLab s established security framework. You ll learn to think both tactically and strategically about security, while getting hands-on experience handling real-world incidents. /p p Successful Security Engineers thrive in high-pressure environments, remaining calm while following prepared runbook",
-   "salaryText": "",
-   "lpa": null,
-   "inIndia": false,
-   "inDubai": false,
-   "globalRemote": false,
-   "score": 55
-  },
-  {
-   "title": "Group Product Management, Cloud Security and Shared Capabilities",
-   "company": "Datadog",
-   "url": "https://careers.datadoghq.com/detail/8405975/?gh_jid=8405975",
-   "source": "Greenhouse",
-   "board": "datadog",
-   "region": "Paris, France",
-   "posted": "2026-11-23",
-   "tags": [
-    "Full time",
-    "Product Management",
-    "Engineering - Product Management",
-    "EMEA",
-    "MG"
-   ],
-   "snippet": "p data-renderer-start-pos= 1 data-local-id= e0abab5c230f strong data-renderer-mark= true About Datadog: /strong /p p data-renderer-start-pos= 19 data-local-id= 7c3d37770a6b We re on a mission to build the best platform in the world to defend the enterprise fro",
-   "full": "p data-renderer-start-pos= 1 data-local-id= e0abab5c230f strong data-renderer-mark= true About Datadog: /strong /p p data-renderer-start-pos= 19 data-local-id= 7c3d37770a6b We re on a mission to build the best platform in the world to defend the enterprise from code-to-SOC. Used by thousands of companies globally, Datadog security products uniquely leverage Datadog’s unified security and observability platform so Security, DevOps and SRE can collaborate rapidly and seamlessly to deliver better detection, prioritization and remediation. Our product and engineering culture values pragmatism, honesty, and simplicity to solve hard problems the right way. /p p data-renderer-start-pos= 506 data-local-id= 0461a445f015 nbsp; /p p data-renderer-start-pos= 508 data-local-id= 149b43ca0cab strong data-renderer-mark= true The Opportunity: /strong /p p data-renderer-start-pos= 528 data-local-id= 61e3982b351b In this competitive market, the Group Product Manager (GPM) for Shared Security Platform Capabilities will play a mission-critical role in providing product, strategy and team leadership to grow Datadog’s security market share through differentiation, innovation and compelling customer value enabled through platform capabilities supporting critical security use cases and workflows across the entire Datadog Security product portfolio. /p p data-renderer-start-pos= 967 data-local-id= e38eed30bffe nbsp; /p p data-renderer-start-pos= 969 data-local-id= 4e8dc4085920 strong data-renderer-mark= true You Will: nbsp; /strong /p ul class= ak-ul data-local-id= 1cb3310b1e38 data-indent-level= 1 li p data-renderer-start-pos= 983 data-local-id= 76648ba41a7e Lead and own product strategy and roadmap for shared security platform capabilities supporting the complete Datadog security portfolio, including the autonomous loop foundations, security graph, common data models, span class= acronym-highlight MCP /span , workflows and unified platform UX. /p /li li p data-renderer-start-pos= 1241 data-local-id= f834be46baec Ensure predictable roadmap execution across direct and partner teams to achieve product roadmap and business goals. /p /li li p data-renderer-start-pos= 1360 data-local-id= 583b1bd58310 Manage and grow individual contributor (IC) Product Managers, ensuring they are motivated, delivering high quality work and finding high fulfillment. /p /li li p data-renderer-start-pos= 1513 data-local-id= 08af2174bbc1 Model and contribute to a culture of learning and collaboration across product management and the broader organization /p /li li p data-renderer-start-pos= 1635 data-local-id= b89ac1c2d41e Raise the bar of PM leadership through leadership in strategy development, roadmap planning and execution, span class= acronym-highlight GTM /span and overall product-leader responsibilities. /p /li /ul p data-renderer-start-pos= 1794 data-local-id= 6ef0a99e7222 nbsp; /p p data-renderer-start-pos= 1796 data-local-id= 5ebd835815a4 strong data-renderer-mark= true You Are: /strong ",
    "salaryText": "",
    "lpa": null,
    "inIndia": false,
@@ -1523,26 +1498,6 @@
    "full": "h2 strong Who we are /strong /h2 h3 strong About Stripe /strong /h3 p span style= font-weight: 400; Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone s reach while doing the most important work of your career. /span /p h3 strong About the team /strong /h3 p In this role, you would join Stripe s Vulnerability Management team, whose mission is to Surface vulnerabilities at scale across Stripe. By joining our team, you will have an unprecedented opportunity to put the global economy within everyone’s reach, securely. /p p Our vision is to create a culture of continuous excellence in managing vulnerabilities. We want to enhance customer trust by giving users context about threats and vulnerabilities affecting Stripe s systems. We aim to be a key partner in Stripe s risk management by providing visibility into vulnerabilities across Stripe s products and services. /p h2 strong What you’ll do /strong /h2 p You’ll build the systems that identify and prioritize vulnerabilities across Stripe’s codebases, production infrastructure, and employee laptops. These collect software bills of materials (SBOMs) across tens of millions of lines of code, scan hundreds of thousands of hosts for package and kernel versions, and connect that inventory to known vulnerabilities (CVEs). /p p You’ll also build agentic systems to investigate emerging threats. For example, parsing breaking security news, identifying the technologies involved, and determining whether Stripe is affected. /p p Alongside this engineering work, you’ll help teams across Stripe understand their exposure, prioritize fixes, and drive remediation. The role combines building data pipelines and security automation with hands-on vulnerability analysis and security guidance for partner teams. /p p Since our systems interact with the entire Stripe codebase, you ll work in Go, Java, Ruby, and Python. The services we own are written in Go, so most of your hands-on work will be in Go. The typical balance of hands-on work is about 70% coding and 30% reasoning about security issues or providing guidance to partner teams. /p h3 strong Responsibilities /strong /h3 ul li Identify vulnerabilities using automated tools and triage them appropriately /li li Collaborate with other teams to drive remediation of vulnerabilities /li li Contribute to our overall security and risk management strategy /li li Continuously improve our security posture, processes, and tools /li /ul h2 strong Who you are /strong /h2 p span style= font-weight: 400; We re looking for someone who meets the minimum requirements to be considered for the role. If you me",
    "salaryText": "",
    "lpa": null,
-   "inIndia": false,
-   "inDubai": false,
-   "globalRemote": false,
-   "score": 50
-  },
-  {
-   "title": "Threat Intelligence Analyst, Asset Tracer",
-   "company": "TRM Labs",
-   "url": "https://remoteOK.com/remote-jobs/remote-threat-intelligence-analyst-asset-tracer-trm-labs-1138602",
-   "source": "RemoteOK",
-   "board": "",
-   "region": "US Only",
-   "posted": "2026-12-05",
-   "tags": [
-    "programming"
-   ],
-   "snippet": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures o",
-   "full": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide",
-   "salaryText": "USD 99k–168k",
-   "lpa": 147.8,
    "inIndia": false,
    "inDubai": false,
    "globalRemote": false,
