@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-09T17:08:45.157Z",
+ "generated": "2026-12-10T18:41:10.778Z",
  "usdInr": 88,
  "counts": {
-  "pool": 3182,
-  "passed": 90,
+  "pool": 3196,
+  "passed": 87,
   "dubai": 0,
   "india": 16
  },
@@ -111,6 +111,24 @@
    "inDubai": false,
    "globalRemote": false,
    "score": 130
+  },
+  {
+   "title": "Information Security Specialist",
+   "company": "Nasdaq",
+   "url": "https://job-boards.greenhouse.io/nasdaq/jobs/4537629009",
+   "source": "Greenhouse",
+   "board": "nasdaq",
+   "region": "Bangalore",
+   "posted": "2026-12-10",
+   "tags": [],
+   "snippet": "ul li span style= color: #cecfd2; Good understanding of OSI Layers /span /li li span style= color: #cecfd2; Good conceptual understanding of network security technologies /span /li li span style= color: #cecfd2; Expertise on firewall products - Cisco ASA, Fort",
+   "full": "ul li span style= color: #cecfd2; Good understanding of OSI Layers /span /li li span style= color: #cecfd2; Good conceptual understanding of network security technologies /span /li li span style= color: #cecfd2; Expertise on firewall products - Cisco ASA, Fortinet, Palo Alto, Checkpoint /span /li li span style= color: #cecfd2; Expertise on Firewall Management products - nbsp; Panorama, FortiManager, Panorama, Checkpoint Mgmt Server /span /li li span style= color: #cecfd2; Good understanding in VPN concepts (S2S IPSec VPN, SSL Remote VPN) /span /li li span style= color: #cecfd2; Understanding of firewall OS upgrade process and specifics for different vendors is a plus (both standalone and HA) /span /li li span style= color: #cecfd2; Should have minimum basic knowledge of IDS/IPS technologies /span /li li span style= color: #cecfd2; Experience with firewall analyzer tool experience is a plus (security policies/ACLs and config analysis, tools like Skybox, AlgoSec, etc.) /span /li li span style= color: #cecfd2; Network monitoring tool experience is a plus (i.e. NNMi) /span /li li span style= color: #cecfd2; Experience with log analysis tool like Splunk is a plus /span /li li span style= color: #cecfd2; Understanding of attack activities, such as scans, man in the middle, sniffing, DoS, etc and possible abnormal activities, such as worms, Trojans, viruses, etc /span /li li span style= color: #cecfd2; Referring knowledge base for identified known threats and performing analysis, providing mitigation plan and act on fixing those /span /li li span style= color: #cecfd2; Experience with IT Operation tools like ITSM, Jira /span /li li span style= color: #cecfd2; Good understanding of ITIL processes /span /li li span style= color: #cecfd2; Good understanding of Change management, Incident management and Problem Management processes /span /li li span style= color: #cecfd2; Being able to perform preliminary analysis of alerts and submitting incident tickets /span /li li span style= color: #cecfd2; Follow the defined process to complete open firewall requests to maintain adherence to defined SLAs /span /li li span style= color: #cecfd2; Fluent English /span /li li span style= color: #cecfd2; Good communication skills /span /li li span style= color: #cecfd2; Ability to support 24/7 on-call rotation /span /li li span style= color: #cecfd2; Ability to learn new technologies, including but not limited to Cloud technologies and terraform deployments. /span /li /ul div class= content-conclusion h4 Come as You Are /h4 p Nasdaq is an equal opportunity employer. We welcome applications from candidates of all backgrounds and identities. We are committed to fostering an inclusive workplace where diverse perspectives, experiences, and identities are valued and celebrated. We ensure that individuals with disabilities are provided with reasonable accommodation throughout the hiring process. /p p To learn how Nasdaq collects and uses your personal data during the recruitment",
+   "salaryText": "",
+   "lpa": null,
+   "inIndia": true,
+   "inDubai": false,
+   "globalRemote": false,
+   "score": 115
   },
   {
    "title": "Threat Researcher",
@@ -297,26 +315,6 @@
    "score": 105
   },
   {
-   "title": "Security Engineer - AI Agents (Healthcare)",
-   "company": "100ms",
-   "url": "https://jobs.lever.co/100ms/ead8e630-35ce-4aae-b535-76a07a989bf1",
-   "source": "Lever",
-   "board": "100ms",
-   "region": "Bengaluru",
-   "posted": "2025-12-15",
-   "tags": [
-    "IT Team"
-   ],
-   "snippet": "",
-   "full": "",
-   "salaryText": "",
-   "lpa": null,
-   "inIndia": true,
-   "inDubai": false,
-   "globalRemote": false,
-   "score": 105
-  },
-  {
    "title": "Security Engineer 2",
    "company": "fampay",
    "url": "https://jobs.lever.co/fampay/df8548ac-a0e4-4cd6-a97c-427231b4b3e9",
@@ -360,27 +358,6 @@
    "score": 110
   },
   {
-   "title": "Security Engineer Junior - GRC",
-   "company": "Alan",
-   "url": "https://www.arbeitnow.fr/jobs/companies/alan/security-engineer-junior-grc-anywhere-in-france-89646",
-   "source": "Arbeitnow",
-   "board": "",
-   "region": "Anywhere in France",
-   "posted": "2026-12-09",
-   "tags": [
-    "Corporate",
-    "Full Time"
-   ],
-   "snippet": "Health can’t wait . Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t. Alan exists to end the wait. Health is a universal right, and we believe",
-   "full": "Health can’t wait . Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t. Alan exists to end the wait. Health is a universal right, and we believe this right can only become real when it’s coupled with prev",
-   "salaryText": "",
-   "lpa": null,
-   "inIndia": false,
-   "inDubai": false,
-   "globalRemote": true,
-   "score": 100
-  },
-  {
    "title": "Application Security Engineer (Part time - Friday to Monday)",
    "company": "Bugcrowd",
    "url": "https://boards.greenhouse.io/bugcrowd/jobs/8396259?gh_jid=8396259",
@@ -391,28 +368,6 @@
    "tags": [],
    "snippet": "div class= content-intro p Founded in 2012, Bugcrowd is the preemptive security platform that unifies exposure discovery and assessment, offensive testing, and intelligence shaped by AI and human insight to help organizations avoid, discover, and validate real",
    "full": "div class= content-intro p Founded in 2012, Bugcrowd is the preemptive security platform that unifies exposure discovery and assessment, offensive testing, and intelligence shaped by AI and human insight to help organizations avoid, discover, and validate real-world risk. Bugcrowd helps security teams move faster by identifying the exposures that matter most so they can act first and stay ahead of attackers. By combining the power of humans and AI, teams can preempt attack paths and prevent breaches. Based in San Francisco and New Hampshire, Bugcrowd is supported by General Catalyst, Rally Ventures, Costanoa Ventures, and others. Visit span a href= http://www.bugcrowd.com target= _blank www.bugcrowd.com /a /span . /p /div p strong Job Summary /strong /p p At Bugcrowd, we handle application security assessment at an epic scale. As an Application Security Engineer (ASE) you will curate and manage the incoming security vulnerability submissions to some of the world’s biggest companies’ bug bounty programs. nbsp; br br This is a part time job (Friday to Monday). Friday (6 hours), Saturday (8 hours), Sunday (8 hours) amp; Monday (6 hours). nbsp; br br strong Essential Duties amp; Responsibilities /strong /p p An ASE is responsible for the ongoing triage and validation services of Bugcrowd managed programs. Under the direction of the Director of Technical Operations, you will take incoming submission data and curate it for validity, accuracy, and severity as well as communicate directly with Bugcrowd’s clients or researchers when additional information is required. ASEs also handle Incident Response – escalating and communicating about the highest severity bugs to clients. ASEs need to have strong knowledge of OWASP Top Ten type vulnerabilities. They also usually require a strong skill set in one scripting/development language, often to assist with the design or development of tooling for improving the triage/validation process. nbsp; The ASE position is perfect for security professionals looking to take their skills to the next level. nbsp; /p p strong Education, Experience, Skills, amp; Abilities /strong /p ul li Bachelor’s degree or previous security consulting experience /li li Published and demonstrated passion for security assessment research /li li High proficiency with Burp Suite (or any other interception proxy) and a working level of experience with other industry standard tools (nmap, sqlmap, anything included in Kali Linux) /li li Ability to execute on individual projects but still contribute to the team /li li Ability to complete tasks on time /li li Strong organization, influencing, and communication skills /li /ul p strong Working Conditions br /strong The ideal candidate must be able to complete all physical requirements of the job with or without reasonable accommodation. br Sitting and/or standing - Must be able to remain in a stationary position 50% of the time br Carrying and /or lifting - Must be able to carry / move laptop as need",
-   "salaryText": "",
-   "lpa": null,
-   "inIndia": false,
-   "inDubai": false,
-   "globalRemote": true,
-   "score": 100
-  },
-  {
-   "title": "Cloud Security Operations Engineer",
-   "company": "gainsight",
-   "url": "https://jobs.ashbyhq.com/gainsight/19789742-ae30-4c1b-ab25-de0396e8299b",
-   "source": "Ashby",
-   "board": "gainsight",
-   "region": "MEX - Remote",
-   "posted": "2026-10-29",
-   "tags": [
-    "G&A",
-    "Security",
-    "FullTime"
-   ],
-   "snippet": "We’re building the AI-driven future of customer success, from retention to growth! We’re building the AI-driven future of customer success, from retention to growth! Gainsight is the AI-powered retention engine behind the world’s most customer-centric companie",
-   "full": "We’re building the AI-driven future of customer success, from retention to growth! We’re building the AI-driven future of customer success, from retention to growth! Gainsight is the AI-powered retention engine behind the world’s most customer-centric companies. The Gainsight CustomerOS platform orchestrates the customer journey from onboarding to outcomes to advocacy. More than 2,000 companies trust Gainsight’s applications and AI agents to drive learning, adoption, community connection, and success for their customers. To explore how our suite of solutions is shaping the future of customer success, check out the link https://www.gainsight.com. About This Role: We’re looking for a full-time Cloud Security Operations Engineer to join our Security team reporting to the Senior Manager, AI Response & Threat. This role is a remote role based in Mexico. In this role, you’ll play a key role in strengthening our cloud detection and response practice by defending multi-cloud environments, building cloud detection coverage, leading incident investigations, and developing the tooling and processes that make the team more effective. This is a great opportunity for someone who thrives in a complex enterprise environment and enjoys working cross-functionally with teams like engineering and technical and non-technical stakeholders. The ideal candidate brings strong skills in cloud security operations, incident response, and SIEM detection engineering. What You'll Do: - Triage and investigate alerts end-to-end across cloud-native tooling (GuardDuty, Sentinel, Security Command Center), determining severity and scope and closing with documented findings - Detect and respond to cloud-specific threats, including identity compromise, privilege escalation, access key and token abuse, misconfiguration exploitation, and data exfiltration from cloud storage - Build detections on cloud audit logs (CloudTrail, Azure Activity and Entra ID logs, GCP Cloud Audit Logs), network flow logs, and container and workload telemetry - Run proactive threat hunts using ATT&CK-aligned methods, including the Cloud and Containers matrices, to surface attacker activity that automated detection has missed - Build automation for cloud containment actions, such as credential revocation, instance isolation, and policy quarantine - Lead incident response from scoping and containment through post-incident review, performing forensics across cloud, host, network, and memory, and reporting clearly to technical and non-technical stakeholders - Build, tune, and maintain SIEM correlation rules and Sigma-based detection-as-code pipelines that reduce noise and improve signal quality - Own the health and reliability of the SecOps tooling estate, including SIEM, EDR, SOAR, and log ingestion pipelines, with responsibility for coverage, integration uptime, and vendor escalation - Participate in the on-call rotation, maintain operational runbooks, and contribute to red and purple team exercises This role ma",
    "salaryText": "",
    "lpa": null,
    "inIndia": false,
@@ -623,6 +578,46 @@
    "score": 80
   },
   {
+   "title": "[Cooperative Internship 2027] Security Analyst Intern, Security team",
+   "company": "Agoda",
+   "url": "https://job-boards.greenhouse.io/agoda/jobs/8305482",
+   "source": "Greenhouse",
+   "board": "agoda",
+   "region": "Bangkok",
+   "posted": "2026-12-10",
+   "tags": [
+    "Technology"
+   ],
+   "snippet": "div class= content-intro p /p p strong About Agoda /strong /p p At Agoda, we bridge the world through travel. Our story began in 2005, when two lifelong friends and entrepreneurs, driven by their passion for travel, launched Agoda to make it easier for everyon",
+   "full": "div class= content-intro p /p p strong About Agoda /strong /p p At Agoda, we bridge the world through travel. Our story began in 2005, when two lifelong friends and entrepreneurs, driven by their passion for travel, launched Agoda to make it easier for everyone to explore the world. nbsp; nbsp; /p p nbsp; /p p Today, we are part of Booking Holdings [NASDAQ: BKNG], with a diverse team of over 7,000 people from 90 countries, working together in offices around the globe. Every day, we connect people to destinations and experiences, with our great deals across our millions of hotels and holiday properties, flights, and experiences worldwide. /p p nbsp; /p p No two days are the same at Agoda. Data and technology are at the heart of our culture, fueling our curiosity and innovation. If you’re ready to begin your best journey and help build travel for the world, join us. /p /div h3 Cooperative internship period: January - May 2027 /h3 h3 Get to know our team: nbsp; /h3 p The Security Department oversees security, compliance, GRC, and security operations for all Agoda. We are vigilant in ensuring there is no breach or vulnerability threatening our company or endangering our employees in order to keep Agoda safe and protected. This would be a great challenge for those who want to work with the best technology in a dynamic and advanced environment. /p h3 The opportunity: nbsp; /h3 p Agoda’s IT-Security team is looking for fast learner and a highly motivated Security Analyst Intern looking to jumpstart their career in an exciting, highly rewarding IT-security domain. You will work for IT-security team at Agoda helping in keeping the company secure by keeping the bad guys out. You will get the opportunity to work, collaborate and learn from experienced IT-security defenders and help create a safer Agoda by protecting against internal and external attacks. You bring the basics and motivation, and we will take care of your training and education. If you like to learn new things every day, apply and work with us. /p h3 In this role, you ll get to: /h3 ul li Learn how to use security tools such as EDR, Email security, network security to track, analyse, contain, and flush out attackers from the network. /li li Assist with daily activities and functions of the security team to help update and maintain documents, policies, procedures /li li Learn to read and analyze log data to identify suspicious patterns and identify potential security threats /li li Provide first level security alert monitoring and contribute to triaging security investigations. /li li Analyze phishing emails and learn how attackers work and how to identify their traces in the company /li li Automate repetitive tasks that help speed up triaging security incidents /li li Assist in building security awareness training material and documenting security incidents /li li Participate in investigating large scale security incidents in a fast moving, agile environment /li /ul h3 What you ll need to suc",
+   "salaryText": "",
+   "lpa": null,
+   "inIndia": false,
+   "inDubai": false,
+   "globalRemote": false,
+   "score": 75
+  },
+  {
+   "title": "Intermediate Software Engineer, Security Factory: Vulnerability Management ",
+   "company": "GitLab",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8688078002",
+   "source": "Greenhouse",
+   "board": "gitlab",
+   "region": "Remote, Israel; Remote, United Kingdom",
+   "posted": "2026-12-09",
+   "tags": [
+    "n/a"
+   ],
+   "snippet": "div class= content-intro p GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformati",
+   "full": "div class= content-intro p GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. /p p The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. a href= https://www.youtube.com/watch?v=OuZIb5zszQI Co-create the future with us /a as we build technology that transforms how the world develops software. /p p * em Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab. /em /p /div h3 strong An overview of this role /strong /h3 p As an Intermediate Software Engineer on GitLab’s Vulnerability Management team, you’ll help build the core security workflows that GitLab Ultimate customers use to triage, prioritize, and act on vulnerabilities. You’ll work primarily in Ruby on Rails on backend systems, including security dashboards, vulnerability reports, and ingestion pipelines. You’ll take ownership of well-defined projects, solve technical problems with support from experienced team members, and collaborate with other engineers. You’ll also have opportunities to contribute beyond the backend when the work requires it. /p p You will join a fullstack team, working together with product managers, designers, and a href= https://about.gitlab.com/job-families/engineering/development/frontend/ frontend engineers /a to solve problems across the Vulnerability Management domain. /p h3 strong What you’ll do /strong /h3 ul li p Develop and maintain backend features for GitLab’s vulnerability management workflows. /p /li li p Confidently ship features and improvements with minimal guidance and support from other team members; collaborate with the team on larger projects. /p /li li p Help improve the performance, reliability, and scalability of security data ingestion and reporting systems. /p /li li p Collaborate with frontend engineers and contribute across the stack when needed. /p /li li p Work with engineers across security teams as vulnerability data and workflows come together in Vulnerability",
+   "salaryText": "",
+   "lpa": null,
+   "inIndia": false,
+   "inDubai": false,
+   "globalRemote": true,
+   "score": 75
+  },
+  {
    "title": "AI Security Engineer",
    "company": "Veracode",
    "url": "https://www.veracode.com/career/job?gh_jid=8963033002",
@@ -655,46 +650,6 @@
    ],
    "snippet": "div class= content-intro p data-pm-slice= 1 1 [] Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattack",
    "full": "div class= content-intro p data-pm-slice= 1 1 [] Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform. /p p We believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler. /p /div p strong Role /strong /p p We are looking for an Information Security Engineer to join our team. This is a remote role in Costa Rica, reporting to the Senior Manager, Information Security Engineering in the Enterprise Security department. As a member of the Enterprise Security team, you will be responsible for helping to protect Zscaler’s corporate data, focusing on Data Protection operations. The role focuses on implementing and operationalizing Zscaler security tools and continuously improving the fidelity of the alerts that are produced from those systems. /p p strong What You’ll Do (Role Expectations) /strong /p ul li Respond to and improve processes for data loss prevention alerts /li li Implement and provide tuning recommendations for data loss prevention solutions /li li Perform periodic reviews of the data protection program with recommendations for improvement /li li Maintain strong relationships with business partners to understand where sensitive data lives and what controls can be put in place to protect it /li li Focus on data protection solutions in a SaaS-first landscape, with an emphasis on Google Workspace /li /ul p strong Who You Are (Success Profile) /strong /p ul li You are a natural problem-solver who is energized by tackling complex challenges, knowing that finding solutions delivers the greatest impact. /li li You possess a true growth mindset and are committed to continuous development, actively seeking feedback to become a better partner and a stronger teammate. /li li You operate with urgency, balancing speed and quality to deliver high-impact results in a high-growth environment. /li li You are highly data-driven, using analytics and evidence to uncover truth and guide informed decision-making. /li li You are resilient and adaptable, viewing change as an opportunity and navigating complexity with a steady hand. /li /",
-   "salaryText": "",
-   "lpa": null,
-   "inIndia": false,
-   "inDubai": false,
-   "globalRemote": true,
-   "score": 75
-  },
-  {
-   "title": "[Cooperative Internship 2027] Security Analyst Intern, Security team",
-   "company": "Agoda",
-   "url": "https://job-boards.greenhouse.io/agoda/jobs/8305482",
-   "source": "Greenhouse",
-   "board": "agoda",
-   "region": "Bangkok",
-   "posted": "2026-12-03",
-   "tags": [
-    "Technology"
-   ],
-   "snippet": "div class= content-intro p /p p strong About Agoda /strong /p p At Agoda, we bridge the world through travel. Our story began in 2005, when two lifelong friends and entrepreneurs, driven by their passion for travel, launched Agoda to make it easier for everyon",
-   "full": "div class= content-intro p /p p strong About Agoda /strong /p p At Agoda, we bridge the world through travel. Our story began in 2005, when two lifelong friends and entrepreneurs, driven by their passion for travel, launched Agoda to make it easier for everyone to explore the world. nbsp; nbsp; /p p nbsp; /p p Today, we are part of Booking Holdings [NASDAQ: BKNG], with a diverse team of over 7,000 people from 90 countries, working together in offices around the globe. Every day, we connect people to destinations and experiences, with our great deals across our millions of hotels and holiday properties, flights, and experiences worldwide. /p p nbsp; /p p No two days are the same at Agoda. Data and technology are at the heart of our culture, fueling our curiosity and innovation. If you’re ready to begin your best journey and help build travel for the world, join us. /p /div h3 Cooperative internship period: January - May 2027 /h3 h3 Get to know our team: nbsp; /h3 p The Security Department oversees security, compliance, GRC, and security operations for all Agoda. We are vigilant in ensuring there is no breach or vulnerability threatening our company or endangering our employees in order to keep Agoda safe and protected. This would be a great challenge for those who want to work with the best technology in a dynamic and advanced environment. /p h3 The opportunity: nbsp; /h3 p Agoda’s IT-Security team is looking for fast learner and a highly motivated Security Analyst Intern looking to jumpstart their career in an exciting, highly rewarding IT-security domain. You will work for IT-security team at Agoda helping in keeping the company secure by keeping the bad guys out. You will get the opportunity to work, collaborate and learn from experienced IT-security defenders and help create a safer Agoda by protecting against internal and external attacks. You bring the basics and motivation, and we will take care of your training and education. If you like to learn new things every day, apply and work with us. /p h3 In this role, you ll get to: /h3 ul li Learn how to use security tools such as EDR, Email security, network security to track, analyse, contain, and flush out attackers from the network. /li li Assist with daily activities and functions of the security team to help update and maintain documents, policies, procedures /li li Learn to read and analyze log data to identify suspicious patterns and identify potential security threats /li li Provide first level security alert monitoring and contribute to triaging security investigations. /li li Analyze phishing emails and learn how attackers work and how to identify their traces in the company /li li Automate repetitive tasks that help speed up triaging security incidents /li li Assist in building security awareness training material and documenting security incidents /li li Participate in investigating large scale security incidents in a fast moving, agile environment /li /ul h3 What you ll need to suc",
-   "salaryText": "",
-   "lpa": null,
-   "inIndia": false,
-   "inDubai": false,
-   "globalRemote": false,
-   "score": 75
-  },
-  {
-   "title": "Intermediate Software Engineer, Security Factory: Vulnerability Management ",
-   "company": "GitLab",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8688078002",
-   "source": "Greenhouse",
-   "board": "gitlab",
-   "region": "Remote, Israel; Remote, United Kingdom",
-   "posted": "2026-12-01",
-   "tags": [
-    "n/a"
-   ],
-   "snippet": "div class= content-intro p GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformati",
-   "full": "div class= content-intro p GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. /p p The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. a href= https://www.youtube.com/watch?v=OuZIb5zszQI Co-create the future with us /a as we build technology that transforms how the world develops software. /p p * em Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab. /em /p /div h3 strong An overview of this role /strong /h3 p As an Intermediate Software Engineer on GitLab’s Vulnerability Management team, you’ll help build the core security workflows that GitLab Ultimate customers use to triage, prioritize, and act on vulnerabilities. You’ll work primarily in Ruby on Rails on backend systems, including security dashboards, vulnerability reports, and ingestion pipelines. You’ll take ownership of well-defined projects, solve technical problems with support from experienced team members, and collaborate with other engineers. You’ll also have opportunities to contribute beyond the backend when the work requires it. /p p You will join a fullstack team, working together with product managers, designers, and a href= https://about.gitlab.com/job-families/engineering/development/frontend/ frontend engineers /a to solve problems across the Vulnerability Management domain. /p h3 strong What you’ll do /strong /h3 ul li p Develop and maintain backend features for GitLab’s vulnerability management workflows. /p /li li p Confidently ship features and improvements with minimal guidance and support from other team members; collaborate with the team on larger projects. /p /li li p Help improve the performance, reliability, and scalability of security data ingestion and reporting systems. /p /li li p Collaborate with frontend engineers and contribute across the stack when needed. /p /li li p Work with engineers across security teams as vulnerability data and workflows come together in Vulnerability",
    "salaryText": "",
    "lpa": null,
    "inIndia": false,
@@ -843,6 +798,46 @@
    "score": 75
   },
   {
+   "title": "GRC Analyst",
+   "company": "Vercel",
+   "url": "https://job-boards.greenhouse.io/vercel/jobs/6102654004",
+   "source": "Greenhouse",
+   "board": "vercel",
+   "region": "Hybrid - San Francisco, New York City, London",
+   "posted": "2026-12-09",
+   "tags": [
+    "Security & IT"
+   ],
+   "snippet": "div class= content-intro h2 About Vercel: /h2 p span data-sheets-root= 1 Vercel is the agentic infrastructure company, freeing people and agents to ship what s next. For more than a decade we ve helped builders move from idea to production with speed, security",
+   "full": "div class= content-intro h2 About Vercel: /h2 p span data-sheets-root= 1 Vercel is the agentic infrastructure company, freeing people and agents to ship what s next. For more than a decade we ve helped builders move from idea to production with speed, security, and exceptional developer experience. /span /p p span data-sheets-root= 1 Now we re scaling our products for both agents and people to ship and run software, built in the open and trusted by OpenAI, PayPal, Ramp, Supreme, and millions of developers worldwide. /span /p /div h2 strong About the role /strong /h2 p We are looking for a Governance, Risk and Compliance (GRC) Analyst who wants to build GRC with AI, and you do not need to be an engineer to do it. We encourage and equip you to use AI tooling to build automations for audit evidence and customer security questionnaires, alongside assessing AI tools and vendors and managing audits. This is a hybrid role based in San Francisco, New York City, or London, with three days a week in the office. /p h2 strong What you’ll do /strong /h2 ul li Assess AI tools and vendors against security, privacy, and compliance requirements, and run company compliance and ethics training /li li Maintain the internal controls behind ISO 27001, System and Organization Controls 2 (SOC 2), Health Insurance Portability and Accountability Act (HIPAA), and Payment Card Industry Data Security Standard (PCI DSS) compliance, and drive remediation to completion with documented progress /li li Use AI tooling to build automations that collect audit evidence, monitor controls, and draft security questionnaire responses, and report on controls maturity scores /li li Manage annual audit deliverables, write treatment plans, and track completion across teams /li li Answer customer compliance inquiries and maintain customer-facing security and compliance documentation /li /ul h2 strong What you need /strong /h2 ul li 3+ years supporting the audit lifecycle for SOC 2, ISO 27001, PCI DSS, or HIPAA in a cloud-based environment /li li Applied security or privacy controls to AI systems or AI vendors, such as model access, data handling, or third-party risk review /li li Built security policies and technical controls into the software development lifecycle (SDLC) with engineering partners /li li Led compliance projects across multiple business units and seniority levels /li /ul h2 strong Bonus if you /strong /h2 ul li Built an automation or internal tool, with code or AI coding tools, even outside an engineering role /li li Worked with AI governance frameworks such as ISO/IEC 42001 or the National Institute of Standards and Technology (NIST) AI Risk Management Framework /li li Hold a Certified Information Security Manager (CISM), Certified Information Systems Security Professional (CISSP), or Certified Compliance amp; Ethics Professional (CCEP) certification /li /ul p /p h2 strong Compensation amp; Benefits: /strong /h2 ul li Competitive compensation package, including equity. /li li",
+   "salaryText": "",
+   "lpa": null,
+   "inIndia": false,
+   "inDubai": false,
+   "globalRemote": false,
+   "score": 65
+  },
+  {
+   "title": "GRC Engineer II",
+   "company": "Brex",
+   "url": "https://www.brex.com/careers/8978901002?gh_jid=8978901002",
+   "source": "Greenhouse",
+   "board": "brex",
+   "region": "New York, New York, United States",
+   "posted": "2026-12-09",
+   "tags": [
+    "Engineering"
+   ],
+   "snippet": "div class= content-intro p strong Why join us /strong /p p Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend managemen",
+   "full": "div class= content-intro p strong Why join us /strong /p p Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex’s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most. Tens of thousands of the world s best companies run on Brex, including DoorDash, Coinbase, Robinhood, Zoom, Plaid, Reddit, and SeatGeek. /p p Working at Brex allows you to push your limits, challenge the status quo, and collaborate with some of the brightest minds in the industry. We’re committed to building a diverse team and inclusive culture and believe your potential should only be limited by how big you can dream. We make this a reality by empowering you with the tools, resources, and support you need to grow your career. /p /div p strong Engineering at Brex /strong /p p Engineering at Brex is about building systems that scale with speed and intention. Our teams operate with high autonomy and deep collaboration, own outcomes end to end, and push for excellence from architecture to deployment. It’s an environment where engineering is a craft and builders grow by solving meaningful technical problems. /p p strong What you’ll do /strong /p p Brex’s Governance, Risk, and Compliance function is at an exciting and pivotal point in our maturity journey and we’re seeking a team member who can help bridge compliance expertise with technical execution. As a GRC Engineer II, you will support critical GRC processes that mitigate risk, keep us compliant, and build trust with our customers and partners. You ll evolve the technical foundation of our Trust program by automating security controls, building integrations between security tools and GRC platforms, and creating scalable processes that enable Brex to maintain compliance efficiently as we expand into new markets. You ll work at the intersection of security, engineering, and compliance — translating regulatory requirements into technical solutions and building automation that eliminates manual toil. /p p You ll leverage your understanding of SOC 2, PCI DSS, ISO 27001, AI governance frameworks, and others to both design controls for emerging compliance requirements and mature existing programs through automation and continuous monitoring. You’ll support Trust Assurance, Third Party Risk Management, and other Security Risk Management initiatives. Working with our Engineering, Infrastructure, and Product teams, you ll translate compliance frameworks into technical controls and build automated systems that help us achieve world-class security as Brex expands. /p p Your contributions will directly accelerate Brex s maturity. You ll design workf",
+   "salaryText": "",
+   "lpa": null,
+   "inIndia": false,
+   "inDubai": false,
+   "globalRemote": false,
+   "score": 65
+  },
+  {
    "title": "Digital Forensics & Incident Response (DFIR) Intake & Triage Engineer",
    "company": "sophos",
    "url": "https://jobs.ashbyhq.com/sophos/b65ea67f-28fb-4fb8-a6c0-0a24536a3edb",
@@ -857,27 +852,6 @@
    ],
    "snippet": "THE OPPORTUNITY The DFIR Intake & Triage Engineer is a customer-facing individual contributor on the DFIR intake team, responsible for triage, scoping and selling DFIR engagements. The individual in this role is responsible for establishing trust and control w",
    "full": "THE OPPORTUNITY The DFIR Intake & Triage Engineer is a customer-facing individual contributor on the DFIR intake team, responsible for triage, scoping and selling DFIR engagements. The individual in this role is responsible for establishing trust and control within the first conversation, while the customer is in crisis. Intake is a triage and expectation-setting exercise, and everything else follows from that. This role will have a focus on growing and encouraging adoption of proactive services by collaborating with Sophos sales, sales engineers, channel partners, insurance carriers, brokers and law firms. WHAT YOU'LL DO - Establish trust and control within the first conversation, while the customer is in crisis. Intake is a triage and expectation-setting exercise, and everything else follows from that. Serve as the initial intake point for customer incidents and perform real-time triage of security events, escalating based on severity and impact. - Accurately document incident details and customer concerns, ensuring timely and complete handoffs to investigative teams. - Provide clear, professional, and empathetic communication to customers during high-stress situations. - Coordinate with the customer and delivery teams around the collection and processing of digital evidence as part of an engagement. - Collaborate with DFIR responders to facilitate coordinated response efforts. - Support customers in identifying gaps in security posture and align products and services. - Deliver support to the global sales organization by being a subject matter expert on Sophos DFIR services, answering questions about service offerings, scoping, and solutions. - Maintain an understanding of the current threat landscape, malware, and evolving threat actor tactics to position DFIR services. - Build a comprehensive knowledge base of competitive differentiators, emphasizing the unique advantages of the Sophos services portfolio. - Develop and implement process flow enhancements to improve the DFIR intake process. - Work a flexible schedule, including nights, weekends, and holidays, as part of a global 24/7 rotation. WHAT YOU'LL BRING REQUIRED: - Extensive technical understanding of endpoint security, networking concepts, email and identity solutions. - Strong understanding of security concepts including malware, phishing, ransomware, and business email compromise. - Understanding of threat actor TTPs, threat hunting, and DFIR. - Familiarity with industry-standard security frameworks, such as MITRE ATT&CK. - Knowledge of the security services industry, including competitors, market needs, and trends. - Strong virtual communication, presentation, and interpersonal skills. - Demonstrated ability to build trust and establish rapport with customers, partners, insurance carriers, brokers, and legal counsels. - Empathetic listener with strong customer service orientation. - Ability to be self-motivated and thrive in a team environment. - Excellent capability to prioritize",
-   "salaryText": "",
-   "lpa": null,
-   "inIndia": false,
-   "inDubai": false,
-   "globalRemote": false,
-   "score": 65
-  },
-  {
-   "title": "Workplace & Security Engineer - Final Year Intern",
-   "company": "MakiPeople",
-   "url": "https://www.arbeitnow.fr/jobs/companies/makipeople/workplace-security-engineer-final-year-intern-paris-108805",
-   "source": "Arbeitnow",
-   "board": "",
-   "region": "Paris",
-   "posted": "2026-12-09",
-   "tags": [
-    "Tech",
-    "Full Time"
-   ],
-   "snippet": "As a Workplace Security Engineer Intern, you’ll design, automate, and secure the internal systems Maki runs on every day, from laptop provisioning and access management to the controls and processes that keep our people, devices, and data safe. What you’ll be ",
-   "full": "As a Workplace Security Engineer Intern, you’ll design, automate, and secure the internal systems Maki runs on every day, from laptop provisioning and access management to the controls and processes that keep our people, devices, and data safe. What you’ll be working on Building automation that removes manual work from",
    "salaryText": "",
    "lpa": null,
    "inIndia": false,
@@ -1042,26 +1016,6 @@
    ],
    "snippet": "ABOUT AIRWALLEX Airwallex is the AI-native financial operating system for a real-time, intelligent economy. More than 675,000 businesses, including McLaren Racing, Qantas, SHEIN, and TikTok, use us, directly or through our platform partners, to run their finan",
    "full": "ABOUT AIRWALLEX Airwallex is the AI-native financial operating system for a real-time, intelligent economy. More than 675,000 businesses, including McLaren Racing, Qantas, SHEIN, and TikTok, use us, directly or through our platform partners, to run their financial operations or build and monetize financial products of their own. We started in Melbourne in 2015 to build the infrastructure global commerce runs on. We're the regulated backbone behind global payments: not by accident, but by design. A decade plus, 85+ licenses, and a financial infrastructure spanning North America, Europe, the Middle East, and Asia-Pacific. We're co-headquartered in San Francisco and Singapore, with more than 2,700 people across 27 offices. We hire builders with founder-level energy, people who move fast with good judgment, dig in with real curiosity, and make calls from first principles rather than waiting to be told what to do. Read our operating principles https://www.airwallex.com/en-us/operating-principles to see it in full. HOW YOU'LL MAKE IMPACT You’ll own the development of AI tools and applications that improve how Airwallex protects its systems, data, and employees. You’ll build, monitor, and maintain the infrastructure behind internal tooling, including Kubernetes clusters, serverless workloads, ETL pipelines, and terabyte-scale log pipelines. - Own the development of AI tools and applications from inception through implementation. - Build infrastructure that supports reliable internal tooling, including Kubernetes clusters, serverless workloads, ETL pipelines, and terabyte-scale log pipelines. - Support incident response by developing tools for threat hunting, remediation, and security scanning. - Partner with engineers and product engineering teams to identify automation opportunities and deliver security outcomes, including patching automation, gateways, and other services that reduce risk. You'll work from our Sydney or Melbourne office three days a week. WHAT WE'RE LOOKING FOR ESSENTIALS - A bachelor’s degree in Computer Science, Information Security, or a related field. - At least two years of relevant software engineering experience. - Experience working with production codebases. - Experience with at least one scripting language, such as Python, and one systems programming language, such as Go or C/C++. - Experience with modern cloud infrastructure, including data pipelines, serverless workloads, and Kubernetes. - A track record of working autonomously and delivering high-quality projects on time. - Strong communication and interpersonal skills, with the ability to work effectively with technical and non-technical stakeholders. - The ability to investigate deeply and find the best solution to a problem. - Obsessive curiosity, with a willingness to ask questions, gather context, and keep learning. PREFERRED - Experience working in a high-growth technology company. - Hands-on experience leveraging AI to build applications. - Experience maintaining Li",
-   "salaryText": "",
-   "lpa": null,
-   "inIndia": false,
-   "inDubai": false,
-   "globalRemote": false,
-   "score": 65
-  },
-  {
-   "title": "GRC Analyst",
-   "company": "Vercel",
-   "url": "https://job-boards.greenhouse.io/vercel/jobs/6102654004",
-   "source": "Greenhouse",
-   "board": "vercel",
-   "region": "Hybrid - San Francisco, New York City, London",
-   "posted": "2026-11-29",
-   "tags": [
-    "Security & IT"
-   ],
-   "snippet": "div class= content-intro h2 About Vercel: /h2 p span data-sheets-root= 1 Vercel is the agentic infrastructure company, freeing people and agents to ship what s next. For more than a decade we ve helped builders move from idea to production with speed, security",
-   "full": "div class= content-intro h2 About Vercel: /h2 p span data-sheets-root= 1 Vercel is the agentic infrastructure company, freeing people and agents to ship what s next. For more than a decade we ve helped builders move from idea to production with speed, security, and exceptional developer experience. /span /p p span data-sheets-root= 1 Now we re scaling our products for both agents and people to ship and run software, built in the open and trusted by OpenAI, PayPal, Ramp, Supreme, and millions of developers worldwide. /span /p /div h2 strong About the role /strong /h2 p We are looking for a Governance, Risk and Compliance (GRC) Analyst who wants to build GRC with AI, and you do not need to be an engineer to do it. We encourage and equip you to use AI tooling to build automations for audit evidence and customer security questionnaires, alongside assessing AI tools and vendors and managing audits. This is a hybrid role based in San Francisco, New York City, or London, with three days a week in the office. /p h2 strong What you’ll do /strong /h2 ul li Assess AI tools and vendors against security, privacy, and compliance requirements, and run company compliance and ethics training /li li Maintain the internal controls behind ISO 27001, System and Organization Controls 2 (SOC 2), Health Insurance Portability and Accountability Act (HIPAA), and Payment Card Industry Data Security Standard (PCI DSS) compliance, and drive remediation to completion with documented progress /li li Use AI tooling to build automations that collect audit evidence, monitor controls, and draft security questionnaire responses, and report on controls maturity scores /li li Manage annual audit deliverables, write treatment plans, and track completion across teams /li li Answer customer compliance inquiries and maintain customer-facing security and compliance documentation /li /ul h2 strong What you need /strong /h2 ul li 3+ years supporting the audit lifecycle for SOC 2, ISO 27001, PCI DSS, or HIPAA in a cloud-based environment /li li Applied security or privacy controls to AI systems or AI vendors, such as model access, data handling, or third-party risk review /li li Built security policies and technical controls into the software development lifecycle (SDLC) with engineering partners /li li Led compliance projects across multiple business units and seniority levels /li /ul h2 strong Bonus if you /strong /h2 ul li Built an automation or internal tool, with code or AI coding tools, even outside an engineering role /li li Worked with AI governance frameworks such as ISO/IEC 42001 or the National Institute of Standards and Technology (NIST) AI Risk Management Framework /li li Hold a Certified Information Security Manager (CISM), Certified Information Systems Security Professional (CISSP), or Certified Compliance amp; Ethics Professional (CCEP) certification /li /ul p /p h2 strong Compensation amp; Benefits: /strong /h2 ul li Competitive compensation package, including equity. /li li",
    "salaryText": "",
    "lpa": null,
    "inIndia": false,
@@ -1288,18 +1242,20 @@
    "score": 60
   },
   {
-   "title": "Incident Response Engineer, SIRT",
-   "company": "Cloudflare",
-   "url": "https://boards.greenhouse.io/cloudflare/jobs/8399197?gh_jid=8399197",
+   "title": "Threat Detection Analyst (Japanese Speaking Required)",
+   "company": "Fastly",
+   "url": "https://www.fastly.com/about/jobs/apply?gh_jid=8284505",
    "source": "Greenhouse",
-   "board": "cloudflare",
-   "region": "Hybrid",
-   "posted": "2026-12-04",
+   "board": "fastly",
+   "region": "Singapore, Singapore",
+   "posted": "2026-12-09",
    "tags": [
-    "4700 - Security"
+    "APAC",
+    "Kim Ogletree",
+    "Client Services"
    ],
-   "snippet": "div class= content-intro h3 About Us /h3 p At Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world’s largest networks that powers millions of websites and other Internet properties for customers ranging from ",
-   "full": "div class= content-intro h3 About Us /h3 p At Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world’s largest networks that powers millions of websites and other Internet properties for customers ranging from individual bloggers to SMBs to Fortune 500 companies. Cloudflare protects and accelerates any Internet application online without adding hardware, installing software, or changing a line of code. Internet properties powered by Cloudflare all have web traffic routed through its intelligent global network, which gets smarter with every request. As a result, they see significant improvement in performance and a decrease in spam and other attacks. Cloudflare was named to Entrepreneur Magazine’s Top Company Cultures list and ranked among the World’s Most Innovative Companies by Fast Company. /p p At Cloudflare, we’re not looking for people who wait for a polished roadmap; we’re looking for the builders who see the cracks in the Internet that everyone else has simply learned to live with. We value candidates who have the instinct to spot a normalized problem and the AI-native curiosity to create a solution using the latest tools. Our culture is built on iteration, leveraging AI to ship faster today to make it better tomorrow, while ensuring that every improvement, no matter how small, is shared across the team to lift everyone up. If you’re the type of person who values curiosity over bureaucracy, and that AI is a partner in solving tough problems to keep the Internet moving forward, you’ll fit right in. /p /div p strong Team Mission /strong /p p The Security Incident Response Team’s mission is to systematically respond to security threats safeguarding Cloudflare. We operate 24/7 across the globe to respond to security incidents, continuously improve our response capabilities, lead digital investigations and enhance our overall security posture. Our “Cloudflare on Cloudflare”, data and automation first philosophy makes us a cohesive team with high impact. nbsp; /p p strong The Role /strong /p p This intermediate Security Engineer role on the Security Response Team (SIRT) focuses on leading security incidents and engineering scalable response capabilities across enterprise security,vulnerability response, insider threat and privacy incidents. Incident command is a core responsibility, requiring coordination of technical investigations, containment, remediation, and stakeholder communications. This role collaborates with IT, Engineering, Product, Product Security, Detection Engineering, Privacy, and Legal teams, leveraging programming, security telemetry, and AI-powered tools to improve response effectiveness. It requires clear communication of technical findings and business impact, alongside participation in a shared on-call rotation with rotating weekend and holiday shifts. br br strong This role requires full time work over the Weekends. Candidates should be comfortable working with a Tuesday - ",
+   "snippet": "div class= content-intro p Fastly helps people stay better connected with the things they love. Fastly’s edge cloud platform enables customers to create great digital experiences quickly, securely, and reliably by processing, serving, and securing our customer",
+   "full": "div class= content-intro p Fastly helps people stay better connected with the things they love. Fastly’s edge cloud platform enables customers to create great digital experiences quickly, securely, and reliably by processing, serving, and securing our customers’ applications as close to their end-users as possible — at the edge of the Internet. The platform is designed to take advantage of the modern internet, to be programmable, and to support agile software development. Fastly’s customers include many of the world’s most prominent companies, including GitHub, Yelp, Paramount, and JetBlue. /p p We re building a more trustworthy Internet. Come join us. /p /div p span style= text-decoration: underline; font-size: 12pt; strong Threat Detection Analyst - (Japanese speaking required) /strong /span /p p span style= font-size: 12pt; Fastly is seeking a strong Threat Detection Analyst /strong to join our dedicated Customer Security Operations Centre. In this role, you will be a frontline defender for Fastly’s global enterprise customers. You will leverage our edge cloud platform and an array of security products in monitoring traffic, detect sophisticated anomalies, and deploy real-time mitigations against DDoS, Bot, and Web Application attacks. /span /p p span style= font-size: 12pt; This is a high-impact role where you act as a strategic partner for our Managed Security Service (MSS) clients, providing the expert visibility and rapid response necessary to address internet-scale threats. /span /p h2 id= what-youll-do span style= font-size: 12pt; What you’ll Do : /span /h2 ul li style= font-size: 12pt; span style= font-size: 12pt; strong Active Incident Response: /strong Lead the identification and mitigation of high-impact security events. You will analyze sophisticated traffic patterns and implement precise countermeasures, including rate limiting and custom WAF amp; Security rules to neutralize threats in real-time. /span /li li style= font-size: 12pt; span style= font-size: 12pt; strong Managed Security Delivery: /strong Serve as a primary security consultant for MSS Customers. This involves continuous tuning and refining of security policies to optimize detection accuracy and maintaining a hardened security posture tailored to each client s unique environment. /span /li li style= font-size: 12pt; span style= font-size: 12pt; strong Advanced Threat Hunting: /strong Conduct data-driven investigations using log analysis to uncover potential threats and hardenings opportunities /span /li li style= font-size: 12pt; span style= font-size: 12pt; strong Security Intelligence amp; Reporting: /strong Author comprehensive After Action Reports (AARs) and monthly security summaries. You will translate complex telemetry and attack data into high-level actionable insights for customer stakeholders. /span /li li style= font-size: 12pt; span style= font-size: 12pt; strong Strategic Communication: /strong Act as the Subject Matter Expert (SME) during active security",
    "salaryText": "",
    "lpa": null,
    "inIndia": false,
@@ -1320,28 +1276,6 @@
    ],
    "snippet": "div class= content-intro h3 About Us /h3 p At Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world’s largest networks that powers millions of websites and other Internet properties for customers ranging from ",
    "full": "div class= content-intro h3 About Us /h3 p At Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world’s largest networks that powers millions of websites and other Internet properties for customers ranging from individual bloggers to SMBs to Fortune 500 companies. Cloudflare protects and accelerates any Internet application online without adding hardware, installing software, or changing a line of code. Internet properties powered by Cloudflare all have web traffic routed through its intelligent global network, which gets smarter with every request. As a result, they see significant improvement in performance and a decrease in spam and other attacks. Cloudflare was named to Entrepreneur Magazine’s Top Company Cultures list and ranked among the World’s Most Innovative Companies by Fast Company. /p p At Cloudflare, we’re not looking for people who wait for a polished roadmap; we’re looking for the builders who see the cracks in the Internet that everyone else has simply learned to live with. We value candidates who have the instinct to spot a normalized problem and the AI-native curiosity to create a solution using the latest tools. Our culture is built on iteration, leveraging AI to ship faster today to make it better tomorrow, while ensuring that every improvement, no matter how small, is shared across the team to lift everyone up. If you’re the type of person who values curiosity over bureaucracy, and that AI is a partner in solving tough problems to keep the Internet moving forward, you’ll fit right in. /p /div p strong Available Locations: nbsp; /strong Austin, TX /p h4 strong Role Summary /strong /h4 p As a Product Security Engineer, you will support security assessments and vulnerability operations for Cloudflare’s core software products. In this role, you will analyze system architecture, threat model new features, and ensure that product-related security findings are accurately triaged, routed to the correct engineering owners, and mitigated within our SLAs. /p p On any given day, you might conduct a deep-dive security review on a new feature design, triage a complex bug bounty submission, or work directly with engineering teams to resolve vulnerabilities from different sources like bug bounties, SAST, fuzzing and penetration tests. You will also work autonomously to identify areas where our manual processes slow down. You will write code and integrate AI/LLM solutions to automate initial triage and data enrichment, building tools that help the team handle security findings at scale. In short, your work will sit at the intersection of Product Security, Vulnerability Operations, and internal AI Tooling. Ideally, you nbsp;have experience in conducting academic/vulnerability research with a focus on systems security. /p p strong Responsibilities /strong /p ul li strong Implement AI Security Solutions: /strong Identify process bottlenecks and build AI-driven tools or scripts to help automate cod",
-   "salaryText": "",
-   "lpa": null,
-   "inIndia": false,
-   "inDubai": false,
-   "globalRemote": false,
-   "score": 55
-  },
-  {
-   "title": "Threat Detection Analyst (Japanese Speaking Required)",
-   "company": "Fastly",
-   "url": "https://www.fastly.com/about/jobs/apply?gh_jid=8284458",
-   "source": "Greenhouse",
-   "board": "fastly",
-   "region": "Australia (Remote)",
-   "posted": "2026-12-02",
-   "tags": [
-    "APAC",
-    "Kim Ogletree",
-    "Client Services"
-   ],
-   "snippet": "div class= content-intro p Fastly helps people stay better connected with the things they love. Fastly’s edge cloud platform enables customers to create great digital experiences quickly, securely, and reliably by processing, serving, and securing our customer",
-   "full": "div class= content-intro p Fastly helps people stay better connected with the things they love. Fastly’s edge cloud platform enables customers to create great digital experiences quickly, securely, and reliably by processing, serving, and securing our customers’ applications as close to their end-users as possible — at the edge of the Internet. The platform is designed to take advantage of the modern internet, to be programmable, and to support agile software development. Fastly’s customers include many of the world’s most prominent companies, including GitHub, Yelp, Paramount, and JetBlue. /p p We re building a more trustworthy Internet. Come join us. /p /div p span style= text-decoration: underline; font-size: 12pt; strong Threat Detection Analyst - (Japanese speaking required) /strong /span /p p span style= font-size: 12pt; Fastly is seeking a strong Threat Detection Analyst /strong to join our dedicated Customer Security Operations Centre. In this role, you will be a frontline defender for Fastly’s global enterprise customers. You will leverage our edge cloud platform and an array of security products in monitoring traffic, detect sophisticated anomalies, and deploy real-time mitigations against DDoS, Bot, and Web Application attacks. /span /p p span style= font-size: 12pt; This is a high-impact role where you act as a strategic partner for our Managed Security Service (MSS) clients, providing the expert visibility and rapid response necessary to address internet-scale threats. /span /p h2 id= what-youll-do span style= font-size: 12pt; What you’ll Do : /span /h2 ul li style= font-size: 12pt; span style= font-size: 12pt; strong Active Incident Response: /strong Lead the identification and mitigation of high-impact security events. You will analyze sophisticated traffic patterns and implement precise countermeasures, including rate limiting and custom WAF amp; Security rules to neutralize threats in real-time. /span /li li style= font-size: 12pt; span style= font-size: 12pt; strong Managed Security Delivery: /strong Serve as a primary security consultant for MSS Customers. This involves continuous tuning and refining of security policies to optimize detection accuracy and maintaining a hardened security posture tailored to each client s unique environment. /span /li li style= font-size: 12pt; span style= font-size: 12pt; strong Advanced Threat Hunting: /strong Conduct data-driven investigations using log analysis to uncover potential threats and hardenings opportunities /span /li li style= font-size: 12pt; span style= font-size: 12pt; strong Security Intelligence amp; Reporting: /strong Author comprehensive After Action Reports (AARs) and monthly security summaries. You will translate complex telemetry and attack data into high-level actionable insights for customer stakeholders. /span /li li style= font-size: 12pt; span style= font-size: 12pt; strong Strategic Communication: /strong Act as the Subject Matter Expert (SME) during active security",
    "salaryText": "",
    "lpa": null,
    "inIndia": false,
