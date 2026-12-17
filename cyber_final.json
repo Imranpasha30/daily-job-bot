@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-16T14:43:20.098Z",
+ "generated": "2026-12-17T10:14:56.402Z",
  "usdInr": 88,
  "counts": {
-  "pool": 3221,
-  "passed": 91,
+  "pool": 3001,
+  "passed": 86,
   "dubai": 0,
-  "india": 16
+  "india": 15
  },
  "jobs": [
   {
@@ -131,28 +131,6 @@
    "inDubai": false,
    "globalRemote": false,
    "score": 115
-  },
-  {
-   "title": "Engineer, Product Security - 3",
-   "company": "Careers at Tide",
-   "url": "https://job-boards.greenhouse.io/tide/jobs/8216874003",
-   "source": "Greenhouse",
-   "board": "tide",
-   "region": "India, Delhi NCR",
-   "posted": "2026-12-15",
-   "tags": [
-    "Global (GL)",
-    "Tide Platform Technology & Servicing Private Limited",
-    "Permanent"
-   ],
-   "snippet": "div class= content-intro h3 strong A /strong strong BOUT TIDE /strong /h3 p At Tide, we help SMEs save time and money in the running of their businesses by not only offering business accounts and related finance and admin services, but also a comprehensive set",
-   "full": "div class= content-intro h3 strong A /strong strong BOUT TIDE /strong /h3 p At Tide, we help SMEs save time and money in the running of their businesses by not only offering business accounts and related finance and admin services, but also a comprehensive set of highly usable and connected administrative solutions, from invoicing to accounting. /p p Tide is transforming the small business banking market and now supports nearly 1 million SME members in the UK (16% market share) also live and growing in Germany and France. /p p Using advanced technology, all solutions are designed with SMEs in mind. With quick onboarding, low fees and innovative features, we thrive on making data driven decisions to serve our mission: to help SMEs save time and money so they can get back to doing what they love. /p p strong Tide facts: /strong /p ul li Tide is available for UK, German and French SMEs /li li Nearly 1 million members in the UK, with numbers growing in Germany and France nbsp; /li li Over $300 million raised in funding /li li We have offices in Central London, with a member support and technology centre in Sofia, Bulgaria, technology centres in Serbia, Romania, Lithuania and Hyderabad and offices in Gurugram, New Delhi, Berlin, Paris and Luxembourg /li /ul /div h2 strong About Tide /strong /h2 p At Tide, we are building a finance amp; admin platform designed to save small businesses time and money. We provide our members with business accounts and related banking services, but also a comprehensive set of connected administrative solutions from invoicing to accounting. /p p nbsp; /p p Launched in 2017, Tide is now the leading business financial platform in the UK with 900,000 SME members (15% market share) . Headquartered in London, Tide has over 3000 Tideans across the UK, Bulgaria, India, Serbia, Romania, Ukraine and Germany. nbsp; /p p Tide is rapidly growing, expanding into new markets and always looking for passionate and driven people. Join us in our mission to empower small businesses and help them save time and money. nbsp; nbsp; nbsp; /p h2 strong About the role /strong /h2 p The Tide Security Engineering team is made up of three core areas: Product Security, Threat Detection amp; Response, and Identity. /p p strong Product Security /strong (this role!) consists of application and cloud security experts. Their mission is to protect the products we build, covering everything from secure design reviews, secure code reviews to threat modelling and AI secure design review, ensuring security is embedded from the ground up. /p p strong Threat Detection amp; Response /strong focuses on protecting the company by building a robust detection and automation platform. We’re proactive in our defence, constantly hacking ourselves to improve our security posture and staying ahead of emerging threats. Our goal is to make Tide resilient against the ever-evolving threat landscape. /p p strong Identity /strong is responsible for managing Tide s staff identity p",
-   "salaryText": "",
-   "lpa": null,
-   "inIndia": true,
-   "inDubai": false,
-   "globalRemote": false,
-   "score": 105
   },
   {
    "title": "Threat Researcher",
@@ -361,6 +339,50 @@
   },
   {
    "title": "Offensive Security Engineer",
+   "company": "gainsight",
+   "url": "https://jobs.ashbyhq.com/gainsight/3495b3a5-ccbe-4683-8b81-773caa53d502",
+   "source": "Ashby",
+   "board": "gainsight",
+   "region": "MEX - Remote",
+   "posted": "2026-12-17",
+   "tags": [
+    "G&A",
+    "Security",
+    "FullTime"
+   ],
+   "snippet": "We’re building the AI-driven future of customer success, from retention to growth! We’re building the AI-driven future of customer success, from retention to growth! Gainsight is the AI-powered retention engine behind the world’s most customer-centric companie",
+   "full": "We’re building the AI-driven future of customer success, from retention to growth! We’re building the AI-driven future of customer success, from retention to growth! Gainsight is the AI-powered retention engine behind the world’s most customer-centric companies. The Gainsight CustomerOS platform orchestrates the customer journey from onboarding to outcomes to advocacy. More than 2,000 companies trust Gainsight’s applications and AI agents to drive learning, adoption, community connection, and success for their customers. To explore how our suite of solutions is shaping the future of customer success, check out the link https://www.gainsight.com. About This Role: We’re looking for an independently contracted full-time Offensive Security Engineer to join our Security team collaborating closely with the Manager, Offensive Security. This is a remote role based in Mexico, and employment will be managed through our Employer of Record. In this role, you’ll play a key role in turning offensive security findings into clear, actionable risk for the business by performing network and application penetration tests and running social engineering campaigns. This is a great opportunity for someone who thrives in a high performing growth environment and enjoys working cross-functionally with teams like engineering, IT, legal and product. The ideal candidate brings strong skills in red teaming and offensive security operations, programming and scripting, and clear technical communication. What You’ll Do: - Perform network and application penetration tests against Gainsight’s products, APIs, cloud environments, and infrastructure - Plan and run social engineering campaigns, including phishing, vishing, and smishing, to measure and strengthen our human attack surface - Recognize and safely utilize attacker tools, tactics, and procedures, chaining individual weaknesses into realistic attack paths - Build custom tooling, exploits, and automation that extend the team’s capabilities - Draft, present, and effectively communicate findings, their associated risk, and proposed recommendations to both technical and executive audiences - Partner with engineering on remediation, validate fixes through retesting, and share findings with detection and response teams to strengthen defenses This is not a complete list of responsibilities, and the scope of the role may evolve with the needs of the team and business. This role may require occasional travel (up to 10%) for team meetings, training, or company events. What We’re Looking For: - 3+ years of hands-on, full-time experience in red teaming and offensive security operation and a bachelor’s degree, or equivalent combination of education and experience, required. - Fluent in English (written and spoken). - Solid hands-on experience in at least two of the following: - Cloud security across major IaaS and PaaS providers, including identity and access misconfigurations and cross-account attack paths - Web and API application secu",
+   "salaryText": "",
+   "lpa": null,
+   "inIndia": false,
+   "inDubai": false,
+   "globalRemote": true,
+   "score": 90
+  },
+  {
+   "title": "Threat Analyst 1",
+   "company": "sophos",
+   "url": "https://jobs.ashbyhq.com/sophos/7461d275-27fc-4a08-ae80-91f0c2d6784d",
+   "source": "Ashby",
+   "board": "sophos",
+   "region": "Romania",
+   "posted": "2026-12-17",
+   "tags": [
+    "Threat Intelligence & Cybersecurity",
+    "MDR and Security Operations",
+    "FullTime"
+   ],
+   "snippet": "Already a Sophos employee? Please visit our Internal Careers Site https://app.ashbyhq.com/internal/job-board to view and apply for opportunities. THE OPPORTUNITY As a Threat Analyst 1 within the Managed Detection and Response (MDR) and Security Operations team",
+   "full": "Already a Sophos employee? Please visit our Internal Careers Site https://app.ashbyhq.com/internal/job-board to view and apply for opportunities. THE OPPORTUNITY As a Threat Analyst 1 within the Managed Detection and Response (MDR) and Security Operations team, you will help protect customer environments by investigating security alerts, analyzing endpoint and network activity, and turning security telemetry and threat intelligence into clear findings and practical response recommendations. You will collaborate with analysts and other security specialists to assess risk, communicate findings, support customer issue resolution, contribute to the development of less-experienced analysts, and improve threat detection, investigation and response processes. This role requires flexibility to work rotational shifts, including weekend rotations, to support our 24/7 operations. The MDR team sits at the forefront of cybersecurity, helping organizations stay ahead of an ever-evolving threat landscape. Our Managed Detection and Response (MDR) team combines cutting-edge security technology, threat intelligence, and specialist expertise to protect businesses around the clock. Working alongside passionate security professionals, you'll tackle complex challenges, investigate emerging threats, and contribute to protecting organizations worldwide from cyber-attacks. WHAT YOU'LL DO - Investigate security alerts and events by analyzing endpoint, network and other relevant security data to identify potential threats and assess their significance. - Progress investigations escalated by Tier I analysts, providing clear guidance on investigative steps, evidence and appropriate next actions. - Support customer response and issue resolution by documenting cases, tracking actions, communicating findings and agreed next steps, and providing practical recommendations to reduce security risk. - Conduct threat-hunting activities across customer environments to identify suspicious behavior that may not have been detected by existing alerts. - Apply relevant threat intelligence to support investigations and improve threat detection. - Perform incident response to contain threats and reduce customer risk, escalating complex or critical cases to senior responders. - Contribute to the onboarding and development of junior analysts by sharing investigation knowledge, guidance and effective working practices. - Identify opportunities to improve security operations processes, investigation quality and customer outcomes, and contribute to agreed improvements. - Compile relevant investigation and threat-trend metrics to support reporting, analysis and situational awareness. WHAT YOU'LL BRING REQUIRED: - 1+ year of experience in a SOC or computer security team in an IT environment. - Experience with endpoint and network security monitoring. - Knowledge of common adversary tactics and techniques (e.g. obfuscation, persistence, defense evasion) and of the MITRE ATT&CK framework. - Knowledge",
+   "salaryText": "",
+   "lpa": null,
+   "inIndia": false,
+   "inDubai": false,
+   "globalRemote": false,
+   "score": 90
+  },
+  {
+   "title": "Offensive Security Engineer",
    "company": "Stripe",
    "url": "https://stripe.com/jobs/search?gh_jid=8233889",
    "source": "Greenhouse",
@@ -444,24 +466,6 @@
    "score": 90
   },
   {
-   "title": "Penetration Tester",
-   "company": "Bishop Fox",
-   "url": "http://www.bishopfox.com/jobs?gh_jid=7871568",
-   "source": "Greenhouse",
-   "board": "bishopfox",
-   "region": "U.S. Remote",
-   "posted": "2026-12-10",
-   "tags": [],
-   "snippet": "p span data-contrast= auto At Bishop Fox, security nbsp;isn t nbsp;just a job—it s nbsp;our passion. As leaders in continuous offensive security and penetration testing, we deliver world-class customer experiences. Trusted by over a quarter of the Fortune 100,",
-   "full": "p span data-contrast= auto At Bishop Fox, security nbsp;isn t nbsp;just a job—it s nbsp;our passion. As leaders in continuous offensive security and penetration testing, we deliver world-class customer experiences. Trusted by over a quarter of the Fortune 100, half of the Fortune 10, and top global media companies, we help safeguard digital landscapes. Our Cosmos platform, honored as Best Emerging Technology by SC Media, exemplifies our commitment to innovation. /span span data-ccp-props= {} nbsp; /span /p p span data-contrast= auto Joining Bishop Fox means collaborating with a curious and dedicated team. nbsp;You ll nbsp;tackle complex challenges for some of the world s most recognized organizations, securing their networks against real-world threats. With nbsp;nearly 20 nbsp;years of industry nbsp;contributions—including 16 open-source tools and 50 security advisories published in the past five nbsp;years—we re nbsp;committed to making the digital world safer. /span span data-ccp-props= {} nbsp; /span /p p span data-contrast= auto We’re nbsp;looking for talented, experienced professional hackers to help us secure some of the world’s most complex software and sophisticated technologies. nbsp;You’ll nbsp;be working alongside our US and nbsp;internationally-based nbsp;teams supporting clients across multiple industries. /span span data-ccp-props= {} nbsp; /span /p p strong span data-contrast= auto Responsibilities /span /strong span data-ccp-props= {} nbsp; /span /p p span data-contrast= auto You’re nbsp;a penetration tester who knows their way around source code. nbsp;You’ve nbsp;plundered apps and pillaged networks (legally, of course). You have a passion for hacking and information security. You may also have written a few blog posts about your favorite hacks or have presented at a handful of conferences – with an eye to doing more. /span span data-ccp-props= {} nbsp; /span /p p span data-contrast= auto With Bishop Fox, your responsibilities would include testing web applications, hacking networks, and reversing software. As a consultant, nbsp;you’ll nbsp;work on a variety of projects which include short-term engagements and extended program work with well-established clients. nbsp;You ll nbsp;solve challenging technical problems and build creative solutions. As a trusted advisor, nbsp;you’ll nbsp;provide your expert opinion to help our clients navigate difficult business decisions. /span span data-ccp-props= {} nbsp; /span /p p strong span data-contrast= auto Requirements /span /strong span data-ccp-props= {} nbsp; /span /p ul li data-leveltext=  data-font= Symbol data-listid= 1 data-list-defn-props= { quot;335551671 quot;:0, quot;335552541 quot;:1, quot;335559685 quot;:720, quot;335559991 quot;:360, quot;469769226 quot;: quot;Symbol quot;, quot;469769242 quot;:[8226], quot;469777803 quot;: quot;left quot;, quot;469777804 quot;: quot; quot;, quot;469777815 quot;: quot;multilevel quot;} data-aria-posinset= 0 data-aria-level= 1 span data-contr",
-   "salaryText": "",
-   "lpa": null,
-   "inIndia": false,
-   "inDubai": false,
-   "globalRemote": true,
-   "score": 90
-  },
-  {
    "title": "Threat Research Engineer, Security Factory: Threat Research",
    "company": "GitLab",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8891698002",
@@ -496,24 +500,6 @@
    ],
    "snippet": "ABOUT SUPABASE Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and desi",
    "full": "ABOUT SUPABASE Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. ABOUT THE ROLE We’re looking for a Product Security Engineer to join our team and help strengthen how security is built into Supabase’s products, platform, and engineering workflows as we continue to scale. You’ll work closely with software engineers, infrastructure teams, and technical leadership, helping us proactively reduce risk earlier in the development lifecycle and ship securely by default. This role is ideal for someone who thrives in async, fast-paced environments and is excited about building developer tools that scale to millions. Success in this role means improving the security posture of the product without becoming a blocker to speed, autonomy, or builder velocity. WHAT YOU’LL OWN In this role, you’ll: - Identify and close gaps across application security, secure design review, and vulnerability management. - Conduct threat modeling, secure design reviews, and code reviews to identify practical remediation paths. - Partner closely with engineering teams to provide product-focused security expertise and shape a modern security program. - Mature how we think about security in a developer-first environment, balancing pragmatism with strong technical judgment. - Distinguish between theoretical risk and material business risk to prioritize security efforts effectively. - Improve security posture through scalable mechanisms like tooling, automation, secure defaults, and developer-friendly guardrails. - Support security incident response by helping triage, investigate, and coordinate remediation for product and platform security issues. - Participate in security on-call rotations, helping respond to urgent security events with clear judgment and calm execution. - Help manage and mature our bug bounty and vulnerability disclosure processes, including triage, validation, prioritization, and coordination with engineering teams. YOU MIGHT BE A GOOD FIT IF YOU - Have strong experience in product security, application security, or security engineering. - Are comfortable working with cloud-native, developer tools, SaaS, platform, or infrastructure products. - Communicate clearly across both technical and non-technical audiences, especially in a written, asynchronous environment. - Are energized by solving real-world problems for developers and navigating ambiguity while moving quickly. - Possess a deep understanding of application security fundamentals, including auth, session management, APIs, and secrets handling. - Have experience with vulnerability triage, bug bounty programs, responsible disclosure, or security incident response. - Are comfortable participating in potential security on-call rotation and can balance urgency, risk, and practical remediation. - Have expe",
-   "salaryText": "",
-   "lpa": null,
-   "inIndia": false,
-   "inDubai": false,
-   "globalRemote": true,
-   "score": 90
-  },
-  {
-   "title": "Penetration Tester - Contract",
-   "company": "Bishop Fox",
-   "url": "http://www.bishopfox.com/jobs?gh_jid=7902114",
-   "source": "Greenhouse",
-   "board": "bishopfox",
-   "region": "U.S. Remote",
-   "posted": "2026-10-06",
-   "tags": [],
-   "snippet": "p strong span data-contrast= auto Contract Penetration Tester /span /strong span data-ccp-props= {} nbsp; /span /p p span data-contrast= auto At Bishop Fox, security isn t just a job—it s our passion. As leaders in continuous offensive security and penetration",
-   "full": "p strong span data-contrast= auto Contract Penetration Tester /span /strong span data-ccp-props= {} nbsp; /span /p p span data-contrast= auto At Bishop Fox, security isn t just a job—it s our passion. As leaders in continuous offensive security and penetration testing, we deliver world-class customer experiences. Trusted by over a quarter of the Fortune 100, half of the Fortune 10, and top global media companies, we help safeguard digital landscapes. Our Cosmos platform, honored as Best Emerging Technology by SC Media, exemplifies our commitment to innovation. /span span data-contrast= auto /span span data-contrast= auto /span span data-ccp-props= {} nbsp; /span /p p span data-contrast= auto Joining Bishop Fox means collaborating with a curious and dedicated team. You ll tackle complex challenges for some of the world s most recognized organizations, securing their networks against real-world threats. With nearly 20 years of industry contributions—including 16 open-source tools and 50 security advisories published in the past five years—we re committed to making the digital world safer. /span span data-ccp-props= {} nbsp; /span /p p span data-contrast= auto We’re looking for talented, experienced professional hackers to help us secure some of the world’s most complex software and sophisticated technologies. You’ll be working alongside our US and internationally-based teams supporting clients across multiple industries. /span span data-contrast= auto /span span data-contrast= auto nbsp; /span span data-contrast= auto /span span data-contrast= auto nbsp; /span span data-contrast= auto /span span data-ccp-props= {} nbsp; /span /p p strong span data-contrast= auto Responsibilities /span /strong span data-ccp-props= {} nbsp; /span /p p span data-contrast= auto Bishop Fox is looking for experienced contract penetration testers with a primary focus in web application security and strong secondary nbsp;expertise nbsp;in cloud, mobile, nbsp;source code, network, or AI/LLM security. /span span data-ccp-props= {} nbsp; /span /p p span data-contrast= auto You’ll nbsp;work on a range of projects, from short-term assessments to longer-term program engagements with well-established clients. In this role, nbsp;you’ll nbsp;identify nbsp;vulnerabilities, nbsp;validate nbsp;risk, develop creative solutions, and clearly communicate findings and remediation guidance to both technical and executive stakeholders. As a trusted advisor, nbsp;you’ll nbsp;help clients understand risk and make informed security decisions. /span span data-ccp-props= {} nbsp; /span /p p strong span data-contrast= auto Experience /span /strong span data-ccp-props= {} nbsp; /span /p ul li data-leveltext=  data-font= Symbol data-listid= 4 data-list-defn-props= { quot;335552541 quot;:1, quot;335559685 quot;:720, quot;335559991 quot;:360, quot;469769226 quot;: quot;Symbol quot;, quot;469769242 quot;:[8226], quot;469777803 quot;: quot;left quot;, quot;469777804 quot;: quot; quot;, quot;469777815 ",
    "salaryText": "",
    "lpa": null,
    "inIndia": false,
@@ -562,16 +548,16 @@
    "score": 80
   },
   {
-   "title": "AI Security Engineer",
-   "company": "Veracode",
-   "url": "https://www.veracode.com/career/job?gh_jid=8963033002",
+   "title": "Software Engineer, Vulnerability Management",
+   "company": "Stripe",
+   "url": "https://stripe.com/jobs/search?gh_jid=8089353",
    "source": "Greenhouse",
-   "board": "veracode",
-   "region": "Burlington, MA OR US Remote",
+   "board": "stripe",
+   "region": "US - Remote",
    "posted": "2026-12-15",
    "tags": [],
-   "snippet": "div class= content-intro p Looking for an innovative, high-growth, multi-award-winning company in one of the hottest segments of the security market? Look no further than Veracode! nbsp; /p p Veracode is a global leader in Application Risk Management for the A",
-   "full": "div class= content-intro p Looking for an innovative, high-growth, multi-award-winning company in one of the hottest segments of the security market? Look no further than Veracode! nbsp; /p p Veracode is a global leader in Application Risk Management for the AI era. Powered by trillions of lines of code scans and a proprietary AI-generated remediation engine, the Veracode platform is trusted by organizations worldwide to build and maintain secure software from code creation to cloud deployment. /p p em Learn more at /em a href= https://www.veracode.com/ em www.veracode.com /em /a em , on the /em a href= https://www.veracode.com/blog em Veracode blog /em /a em , and on /em a href= https://nam04.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.linkedin.com%2Fcompany%2Fveracode%2F amp;data=05%7C02%7Cjbelmonte%40Veracode.com%7C989fdcd544fe425a07b808dc69096df9%7C3b627b68f21c4ed79fe3698efdedbe21%7C0%7C0%7C638500736454429530%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C0%7C%7C%7C amp;sdata=WIg8EmVTgkrfgliLodV3%2Fgl%2F1IdGyT05d7Y%2FEfXS070%3D amp;reserved=0 em LinkedIn /em /a em and /em a href= https://nam04.safelinks.protection.outlook.com/?url=https%3A%2F%2Ftwitter.com%2FVeracode%3Fref_src%3Dtwsrc%255Egoogle%257Ctwcamp%255Eserp%257Ctwgr%255Eauthor amp;data=05%7C02%7Cjbelmonte%40Veracode.com%7C989fdcd544fe425a07b808dc69096df9%7C3b627b68f21c4ed79fe3698efdedbe21%7C0%7C0%7C638500736454434178%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C0%7C%7C%7C amp;sdata=YUcOAPoWdcug7OmcC1N7CEoeEKUFDAaTvgE4r1rAAe0%3D amp;reserved=0 em Twitter /em /a em . nbsp; /em /p p nbsp; /p /div p style= font-weight: 400; We are looking for an AI Security Engineer to secure the systems, models, and agentic workflows at the center of our AI strategy. This is a hands-on engineering role for someone who understands both modern cybersecurity practice and the unique risks that come with deploying AI and autonomous agents in production. You will work across security, platform, and engineering teams to make sure our AI systems are built, deployed, and operated securely and that the humans overseeing them keep meaningful control and governance throughout. br br This role suits an engineer who has spent at least three years in cybersecurity engineering and now wants to specialize at the fast-moving intersection of AI and security. br br strong What You ll Do: /strong /p ul li Design, implement, and maintain security controls for AI/ML systems across their lifecycle, from model training and deployment to inference and decommissioning. /li li Secure agentic workflows, autonomous and semi-autonomous agents, tool use, and orchestration including guardrails, approval gates, least-privilege access for agent actions, and monitoring of automated decisions. /li li Assess and mitigate AI-specific threats such as prompt injection, model/data exfiltration, training-data poisoning, insecure model supply ",
+   "snippet": "h2 Who we are /h2 h3 About Stripe /h3 p Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate ne",
+   "full": "h2 Who we are /h2 h3 About Stripe /h3 p Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career. /p h3 About the team /h3 p In this role, you would join Stripe s Vulnerability Management team, whose mission is to Surface vulnerabilities at scale across Stripe. Our vision is to create a culture of continuous excellence in managing vulnerabilities. We want to enhance customer trust by giving users context about threats and vulnerabilities affecting Stripe s systems. We aim to be a key partner in Stripe s risk management by providing visibility into vulnerabilities across Stripe s products and services. /p h2 What you’ll do /h2 p As a Software Engineer focused on Vulnerability Management at Stripe, you will use your software engineering expertise to find and prioritize vulnerabilities in our systems. Working closely with engineers across the company, you will drive the timely remediation of discovered vulnerabilities, playing a key role in Stripe s overall security and risk strategy. /p p In addition, you will continuously improve Stripe s security defenses by enhancing our vulnerability management processes and selecting effective scanning tools to uncover weaknesses. /p p Your core responsibilities as a Vulnerability Management Software Engineer will involve building data- and agent-backed systems to surface vulnerabilities across Stripe. In addition, you will coordinate fixes to prevent exploits that could impact Stripe or our users and serve as an advisor on security risks. All of this requires collaborating cross-functionally to advocate for practices that strengthen the safety of Stripe s systems and data. /p h3 Who you are /h3 p We’re looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement. /p h3 Responsibilities /h3 ul li Identify vulnerabilities using automated tools and triage them appropriately /li li Collaborate with other teams to drive remediation of vulnerabilities /li li Contribute to our overall security and risk management strategy /li li Continuously improve our security posture, processes, and tools /li /ul h3 Minimum requirements /h3 ul li 2+ years of industry software engineering experience (does not include internships or co-ops) /li li Software engineering experience within the security domain /li li Empathy, strong communication skills and a deep respect for the power of collaboration /li li Excellent problem-solving skills and attention to detai",
    "salaryText": "",
    "lpa": null,
    "inIndia": false,
@@ -602,26 +588,6 @@
    "score": 75
   },
   {
-   "title": "Security Engineer",
-   "company": "Tenable, Inc.",
-   "url": "https://job-boards.greenhouse.io/tenableinc/jobs/5508668008",
-   "source": "Greenhouse",
-   "board": "tenableinc",
-   "region": "US - Remote - New York , US - Remote - New Jersey",
-   "posted": "2026-12-14",
-   "tags": [
-    "Sales"
-   ],
-   "snippet": "div class= content-intro p strong Who is Tenable? /strong /p p Tenable® is the exposure management company, helping organizations understand and reduce cyber risk across an increasingly complex, AI-driven attack surface. The Tenable One platform combines expos",
-   "full": "div class= content-intro p strong Who is Tenable? /strong /p p Tenable® is the exposure management company, helping organizations understand and reduce cyber risk across an increasingly complex, AI-driven attack surface. The Tenable One platform combines exposure intelligence with agentic AI designed to uncover what matters, prioritize real risk and close critical exposures at machine speed. Learn more at a href= http://tenable.com/ tenable.com /a . nbsp; nbsp; /p p strong What makes Tenable such a great place to work? /strong /p p Ask a member of our team and they’ll answer, “Our people!” We work together to build and innovate best-in-class cybersecurity solutions for our customers; all while creating a culture of belonging, respect, and excellence where we can be our best selves. When you’re part of our #OneTenable team, you can expect to partner with some of the most talented and passionate people in the industry, and have the support and resources you need to do work that truly matters. We deliver results that exceed expectations and we win together! /p /div p b Applicants must be authorized to work for any employer in the U.S. without sponsorship. We are unable to provide sponsorship for work visas of any kind at the time of hire, or at any point during employment. This includes, but is not limited to: F1-OPT, F1-CPT, H-1B, TN, J-1, etc. /b span style= color:#000000 nbsp; /span /p p span style= color:#1e2426 b Your Role: nbsp; /b /span /p p span style= color:#1e2426 Tenable is seeking an experienced Pre-Sales Security Engineer to own and drive the business and technical aspects of strategic enterprise selling in your assigned region. Partnering with Enterprise Territory Managers and a strong team of peers, you will differentiate Tenable solutions from competitors, create lasting customers by positioning unique business value, and most importantly, build raving fans of Tenable throughout your area of influence. /span /p p span style= color:#1e2426 b Your Opportunity: /b /span /p ul li style= color:#1e2426 !important span style= color:#1e2426 b Lead Technical Discovery amp; Demos: /b Meet with prospective clients to uncover their biggest security challenges and highest-priority business drivers, delivering compelling presentations and live demonstrations that prove the real-world impact of Tenable’s solutions. /span /li li style= color:#1e2426 !important span style= color:#1e2426 b Drive Evaluations amp; Forecasting: /b Manage enterprise software trials and Proofs of Value (PoVs), mapping unique business value to customer objectives while delivering clear status reports to guide territory forecasting and growth goals. /span /li li style= color:#1e2426 !important span style= color:#1e2426 b Provide Consultative Guidance: /b Answer technical questions and advise on security best practices, compliance frameworks, and risk management. /span /li li style= color:#1e2426 !important span style= color:#1e2426 Expand Strategic Relationships: Strengthen ",
-   "salaryText": "",
-   "lpa": null,
-   "inIndia": false,
-   "inDubai": false,
-   "globalRemote": true,
-   "score": 75
-  },
-  {
    "title": "Linux Cryptography and Security Engineer",
    "company": "Canonical",
    "url": "https://jobicy.com/jobs/161678-linux-cryptography-and-security-engineer",
@@ -634,26 +600,6 @@
    ],
    "snippet": "This is a unique opportunity to use your software engineering and cryptography skills to build and maintain the security foundation that enables Ubuntu and its users to operate securely and remain compliant to international information security standards such ",
    "full": "This is a unique opportunity to use your software engineering and cryptography skills to build and maintain the security foundation that enables Ubuntu and its users to operate securely and remain compliant to international information security standards such as FIPS 140-3 and Common Criteria. You will use your applied",
-   "salaryText": "",
-   "lpa": null,
-   "inIndia": false,
-   "inDubai": false,
-   "globalRemote": true,
-   "score": 75
-  },
-  {
-   "title": "Intermediate Software Engineer, Security Factory: Vulnerability Management ",
-   "company": "GitLab",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8688078002",
-   "source": "Greenhouse",
-   "board": "gitlab",
-   "region": "Remote, Israel; Remote, United Kingdom",
-   "posted": "2026-12-10",
-   "tags": [
-    "n/a"
-   ],
-   "snippet": "div class= content-intro p GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformati",
-   "full": "div class= content-intro p GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. /p p The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. a href= https://www.youtube.com/watch?v=OuZIb5zszQI Co-create the future with us /a as we build technology that transforms how the world develops software. /p p * em Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab. /em /p /div h3 strong An overview of this role /strong /h3 p As an Intermediate Software Engineer on GitLab’s Vulnerability Management team, you’ll help build the core security workflows that GitLab Ultimate customers use to triage, prioritize, and act on vulnerabilities. You’ll work primarily in Ruby on Rails on backend systems, including security dashboards, vulnerability reports, and ingestion pipelines. You’ll take ownership of well-defined projects, solve technical problems with support from experienced team members, and collaborate with other engineers. You’ll also have opportunities to contribute beyond the backend when the work requires it. /p p You will join a fullstack team, working together with product managers, designers, and a href= https://about.gitlab.com/job-families/engineering/development/frontend/ frontend engineers /a to solve problems across the Vulnerability Management domain. /p h3 strong What you’ll do /strong /h3 ul li p Develop and maintain backend features for GitLab’s vulnerability management workflows. /p /li li p Confidently ship features and improvements with minimal guidance and support from other team members; collaborate with the team on larger projects. /p /li li p Help improve the performance, reliability, and scalability of security data ingestion and reporting systems. /p /li li p Collaborate with frontend engineers and contribute across the stack when needed. /p /li li p Work with engineers across security teams as vulnerability data and workflows come together in Vulnerability",
    "salaryText": "",
    "lpa": null,
    "inIndia": false,
@@ -930,24 +876,6 @@
    "score": 65
   },
   {
-   "title": "Cyber Security Engineer",
-   "company": "Recorded Future",
-   "url": "https://job-boards.greenhouse.io/recordedfuture/jobs/8972261002",
-   "source": "Greenhouse",
-   "board": "recordedfuture",
-   "region": "Australia",
-   "posted": "2026-12-10",
-   "tags": [],
-   "snippet": "div class= content-intro p With 1,000+ intelligence professionals serving over 1,900 clients worldwide, Recorded Future is the world’s most advanced, and largest, intelligence company! /p /div p In this role, you will support customers with the design, impleme",
-   "full": "div class= content-intro p With 1,000+ intelligence professionals serving over 1,900 clients worldwide, Recorded Future is the world’s most advanced, and largest, intelligence company! /p /div p In this role, you will support customers with the design, implementation, and integration of Recorded Future Security Intelligence data across their security environments. You will work closely with customers and internal teams to implement solutions, troubleshoot technical issues, and support successful delivery of customer projects. /p h3 strong What You’ll Do: /strong /h3 p As a Cyber Security Engineer, you will support the implementation of security intelligence technology for information security teams, including Threat Intelligence, Security Operations, Incident Response, and Developer teams. You will work with SIEM, SOAR, TIP, and other security technologies such as Splunk, Anomali, Palo Alto XSOAR, Microsoft Azure, and similar platforms. /p ul li Support the design and implementation of Recorded Future Security Intelligence data within customer environments. /li li Work with customers to understand their cybersecurity use cases, workflows, and technical requirements. /li li Configure and implement Recorded Future integrations across a variety of customer tools and environments. /li li Support solutions across SIEM, SOAR, TIP, cloud, and other security technologies. /li li Assist with the implementation of custom solutions based on customer requirements. /li li Support multiple customer projects in a dynamic, fast-paced environment. /li li Work with senior Cyber Security Engineers on complex projects and customer implementations. /li li Help resolve customer issues related to integrations, RESTful APIs, and security technologies. /li li Research customer technical issues and provide recommendations and next steps. /li li Work with internal Engineering, Product, and Support teams to investigate and resolve customer issues. /li li Participate in functional groups and support the resolution of escalated customer cases. /li li Utilize internal technical expertise, knowledge bases, and other resources to provide effective solutions to customer issues. /li li Create and maintain technical documentation for customer projects and implementations. /li li Contribute to knowledge base content and document new technical solutions and learnings for reuse across the company. /li li Help ensure customer issues are addressed in a timely manner and meet expected quality standards. /li li Collect information and document product issues and bugs for Engineering. /li li Assist with technical escalations and integration-related issues. /li li Communicate technical solutions and recommendations clearly to customers and internal teams. /li li Develop increasing expertise in Recorded Future integrations, security intelligence, and cybersecurity technologies. /li /ul h3 strong What You’ll Bring: /strong /h3 ul li 2+ years of experience in cybersecurity, security engineerin",
-   "salaryText": "",
-   "lpa": null,
-   "inIndia": false,
-   "inDubai": false,
-   "globalRemote": false,
-   "score": 65
-  },
-  {
    "title": "GRC Analyst",
    "company": "Vercel",
    "url": "https://job-boards.greenhouse.io/vercel/jobs/6102654004",
@@ -970,10 +898,10 @@
   {
    "title": "GRC Engineer II",
    "company": "Brex",
-   "url": "https://www.brex.com/careers/8980165002?gh_jid=8980165002",
+   "url": "https://www.brex.com/careers/8980162002?gh_jid=8980162002",
    "source": "Greenhouse",
    "board": "brex",
-   "region": "Vancouver, British Columbia, Canada",
+   "region": "San Francisco, California, United States",
    "posted": "2026-12-09",
    "tags": [
     "Engineering"
@@ -1116,28 +1044,6 @@
    "score": 65
   },
   {
-   "title": "Counsel, AI Safety & Cyber Incident Response",
-   "company": "openai",
-   "url": "https://jobs.ashbyhq.com/openai/48bd347f-c799-48ac-aa5b-1b0dfbff90f7",
-   "source": "Ashby",
-   "board": "openai",
-   "region": "San Francisco",
-   "posted": "2026-11-03",
-   "tags": [
-    "Legal",
-    "Legal",
-    "FullTime"
-   ],
-   "snippet": "About the Team OpenAI’s Legal team helps address the cutting-edge legal questions that arise from developing and deploying advanced AI. The Security and Public Sector Legal team helps protect OpenAI’s technology, systems, data, and people and supports the safe",
-   "full": "About the Team OpenAI’s Legal team helps address the cutting-edge legal questions that arise from developing and deploying advanced AI. The Security and Public Sector Legal team helps protect OpenAI’s technology, systems, data, and people and supports the safe and responsible use of our tools. We work closely with technical and operational teams to provide practical advice on novel, consequential, and fast-moving issues. About the Role We are seeking a counsel to help lead legal responses to cybersecurity and AI safety incidents. This is an opportunity to bring deep incident response expertise to some of the hardest questions in AI, and help build the legal frameworks and practices for answering them. You will advise on complex cybersecurity incidents, from discovery through to resolution, and also help develop our response to incidents involving the safety of our models and tools. AI safety incident response is a new and rapidly evolving legal practice area. Your work will help define how frontier AI companies investigate and respond to safety events such as unexpected model behavior, degradation of safeguards, harmful uses of our services, and potential harm to third parties—often where established legal standards do not yet exist. Working directly with Security, Safety, Product, Engineering, and colleagues across Legal, you will advise on consequential decisions where established approaches may offer little guidance. We are looking for a practical, dynamic lawyer who can turn incomplete information into clear recommendations, exercise sound judgment on novel questions, and follow matters through to resolution. You will help establish the facts, assess risks, and guide investigations, communications, remediation, and reporting. You will also turn lessons from individual incidents into durable response processes, helping further develop a legal function that evolves alongside the technology. This role is based in Washington, D.C. or San Francisco, CA. We use a hybrid work model of 3 days in the office per week and offer relocation assistance to new employees. In this role, you will be: - Serving as legal lead on assigned cybersecurity and AI safety incidents, coordinating fact development, legal analysis and advising, cross-functional escalation, and follow-through with the response team. - Working with investigators to understand incident scope, attack paths, root cause, and affected systems and data, and potential third-party impacts, while helping teams distinguish established facts from gaps in the evidence. - Managing outside counsel and third party service provider engagements necessary to incident response. - Serving as key Legal point of contact for cross-functional teams. - Partnering with Privacy, Product, Regulatory, and other counsel to assess notification and reporting obligations, advise on timely customer and user communications, and coordinate third-party outreach and incident-related information sharing with industry peers and g",
-   "salaryText": "$252K – $280K • Offers Equity",
-   "lpa": 246.4,
-   "inIndia": false,
-   "inDubai": false,
-   "globalRemote": false,
-   "score": 65
-  },
-  {
    "title": "Security Engineer (Threat Response), Sophos Security Team (IDR)",
    "company": "sophos",
    "url": "https://jobs.ashbyhq.com/sophos/1f3aa56a-1ccd-48a9-b557-c16d73ea9707",
@@ -1248,6 +1154,28 @@
    "score": 60
   },
   {
+   "title": "Threat Detection Analyst (Japanese Speaking Required)",
+   "company": "Fastly",
+   "url": "https://www.fastly.com/about/jobs/apply?gh_jid=8284458",
+   "source": "Greenhouse",
+   "board": "fastly",
+   "region": "Australia (Remote)",
+   "posted": "2026-12-16",
+   "tags": [
+    "APAC",
+    "Kim Ogletree",
+    "Client Services"
+   ],
+   "snippet": "div class= content-intro p Fastly helps people stay better connected with the things they love. Fastly’s edge cloud platform enables customers to create great digital experiences quickly, securely, and reliably by processing, serving, and securing our customer",
+   "full": "div class= content-intro p Fastly helps people stay better connected with the things they love. Fastly’s edge cloud platform enables customers to create great digital experiences quickly, securely, and reliably by processing, serving, and securing our customers’ applications as close to their end-users as possible — at the edge of the Internet. The platform is designed to take advantage of the modern internet, to be programmable, and to support agile software development. Fastly’s customers include many of the world’s most prominent companies, including GitHub, Yelp, Paramount, and JetBlue. /p p We re building a more trustworthy Internet. Come join us. /p /div p span style= text-decoration: underline; font-size: 12pt; strong Threat Detection Analyst - (Japanese speaking required) /strong /span /p p span style= font-size: 12pt; Fastly is seeking a strong Threat Detection Analyst /strong to join our dedicated Customer Security Operations Centre. In this role, you will be a frontline defender for Fastly’s global enterprise customers. You will leverage our edge cloud platform and an array of security products in monitoring traffic, detect sophisticated anomalies, and deploy real-time mitigations against DDoS, Bot, and Web Application attacks. /span /p p span style= font-size: 12pt; This is a high-impact role where you act as a strategic partner for our Managed Security Service (MSS) clients, providing the expert visibility and rapid response necessary to address internet-scale threats. /span /p h2 id= what-youll-do span style= font-size: 12pt; What you’ll Do : /span /h2 ul li style= font-size: 12pt; span style= font-size: 12pt; strong Active Incident Response: /strong Lead the identification and mitigation of high-impact security events. You will analyze sophisticated traffic patterns and implement precise countermeasures, including rate limiting and custom WAF amp; Security rules to neutralize threats in real-time. /span /li li style= font-size: 12pt; span style= font-size: 12pt; strong Managed Security Delivery: /strong Serve as a primary security consultant for MSS Customers. This involves continuous tuning and refining of security policies to optimize detection accuracy and maintaining a hardened security posture tailored to each client s unique environment. /span /li li style= font-size: 12pt; span style= font-size: 12pt; strong Advanced Threat Hunting: /strong Conduct data-driven investigations using log analysis to uncover potential threats and hardenings opportunities /span /li li style= font-size: 12pt; span style= font-size: 12pt; strong Security Intelligence amp; Reporting: /strong Author comprehensive After Action Reports (AARs) and monthly security summaries. You will translate complex telemetry and attack data into high-level actionable insights for customer stakeholders. /span /li li style= font-size: 12pt; span style= font-size: 12pt; strong Strategic Communication: /strong Act as the Subject Matter Expert (SME) during active security",
+   "salaryText": "",
+   "lpa": null,
+   "inIndia": false,
+   "inDubai": false,
+   "globalRemote": false,
+   "score": 55
+  },
+  {
    "title": "Security Engineer, New Grad",
    "company": "Stripe",
    "url": "https://stripe.com/jobs/search?gh_jid=8257892",
@@ -1296,28 +1224,6 @@
    ],
    "snippet": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, tradi",
    "full": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio ",
-   "salaryText": "",
-   "lpa": null,
-   "inIndia": false,
-   "inDubai": false,
-   "globalRemote": false,
-   "score": 55
-  },
-  {
-   "title": "Threat Detection Analyst (Japanese Speaking Required)",
-   "company": "Fastly",
-   "url": "https://www.fastly.com/about/jobs/apply?gh_jid=8284458",
-   "source": "Greenhouse",
-   "board": "fastly",
-   "region": "Australia (Remote)",
-   "posted": "2026-12-09",
-   "tags": [
-    "APAC",
-    "Kim Ogletree",
-    "Client Services"
-   ],
-   "snippet": "div class= content-intro p Fastly helps people stay better connected with the things they love. Fastly’s edge cloud platform enables customers to create great digital experiences quickly, securely, and reliably by processing, serving, and securing our customer",
-   "full": "div class= content-intro p Fastly helps people stay better connected with the things they love. Fastly’s edge cloud platform enables customers to create great digital experiences quickly, securely, and reliably by processing, serving, and securing our customers’ applications as close to their end-users as possible — at the edge of the Internet. The platform is designed to take advantage of the modern internet, to be programmable, and to support agile software development. Fastly’s customers include many of the world’s most prominent companies, including GitHub, Yelp, Paramount, and JetBlue. /p p We re building a more trustworthy Internet. Come join us. /p /div p span style= text-decoration: underline; font-size: 12pt; strong Threat Detection Analyst - (Japanese speaking required) /strong /span /p p span style= font-size: 12pt; Fastly is seeking a strong Threat Detection Analyst /strong to join our dedicated Customer Security Operations Centre. In this role, you will be a frontline defender for Fastly’s global enterprise customers. You will leverage our edge cloud platform and an array of security products in monitoring traffic, detect sophisticated anomalies, and deploy real-time mitigations against DDoS, Bot, and Web Application attacks. /span /p p span style= font-size: 12pt; This is a high-impact role where you act as a strategic partner for our Managed Security Service (MSS) clients, providing the expert visibility and rapid response necessary to address internet-scale threats. /span /p h2 id= what-youll-do span style= font-size: 12pt; What you’ll Do : /span /h2 ul li style= font-size: 12pt; span style= font-size: 12pt; strong Active Incident Response: /strong Lead the identification and mitigation of high-impact security events. You will analyze sophisticated traffic patterns and implement precise countermeasures, including rate limiting and custom WAF amp; Security rules to neutralize threats in real-time. /span /li li style= font-size: 12pt; span style= font-size: 12pt; strong Managed Security Delivery: /strong Serve as a primary security consultant for MSS Customers. This involves continuous tuning and refining of security policies to optimize detection accuracy and maintaining a hardened security posture tailored to each client s unique environment. /span /li li style= font-size: 12pt; span style= font-size: 12pt; strong Advanced Threat Hunting: /strong Conduct data-driven investigations using log analysis to uncover potential threats and hardenings opportunities /span /li li style= font-size: 12pt; span style= font-size: 12pt; strong Security Intelligence amp; Reporting: /strong Author comprehensive After Action Reports (AARs) and monthly security summaries. You will translate complex telemetry and attack data into high-level actionable insights for customer stakeholders. /span /li li style= font-size: 12pt; span style= font-size: 12pt; strong Strategic Communication: /strong Act as the Subject Matter Expert (SME) during active security",
    "salaryText": "",
    "lpa": null,
    "inIndia": false,
@@ -1468,18 +1374,70 @@
    "score": 55
   },
   {
-   "title": "Software Engineer, Vulnerability Management",
-   "company": "Stripe",
-   "url": "https://stripe.com/jobs/search?gh_jid=8384567",
+   "title": "Threat Intelligence Platform Engineer",
+   "company": "Coinbase",
+   "url": "https://www.coinbase.com/careers/positions/8177619?gh_jid=8177619",
    "source": "Greenhouse",
-   "board": "stripe",
-   "region": "na",
-   "posted": "2026-12-15",
-   "tags": [],
-   "snippet": "h2 strong Who we are /strong /h2 h3 strong About Stripe /strong /h3 p span style= font-weight: 400; Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use ",
-   "full": "h2 strong Who we are /strong /h2 h3 strong About Stripe /strong /h3 p span style= font-weight: 400; Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone s reach while doing the most important work of your career. /span /p h3 strong About the team /strong /h3 p In this role, you would join Stripe s Vulnerability Management team, whose mission is to Surface vulnerabilities at scale across Stripe. By joining our team, you will have an unprecedented opportunity to put the global economy within everyone’s reach, securely. /p p Our vision is to create a culture of continuous excellence in managing vulnerabilities. We want to enhance customer trust by giving users context about threats and vulnerabilities affecting Stripe s systems. We aim to be a key partner in Stripe s risk management by providing visibility into vulnerabilities across Stripe s products and services. /p h2 strong What you’ll do /strong /h2 p You’ll build the systems that identify and prioritize vulnerabilities across Stripe’s codebases, production infrastructure, and employee laptops. These collect software bills of materials (SBOMs) across tens of millions of lines of code, scan hundreds of thousands of hosts for package and kernel versions, and connect that inventory to known vulnerabilities (CVEs). /p p You’ll also build agentic systems to investigate emerging threats. For example, parsing breaking security news, identifying the technologies involved, and determining whether Stripe is affected. /p p Alongside this engineering work, you’ll help teams across Stripe understand their exposure, prioritize fixes, and drive remediation. The role combines building data pipelines and security automation with hands-on vulnerability analysis and security guidance for partner teams. /p p Since our systems interact with the entire Stripe codebase, you ll work in Go, Java, Ruby, and Python. The services we own are written in Go, so most of your hands-on work will be in Go. The typical balance of hands-on work is about 70% coding and 30% reasoning about security issues or providing guidance to partner teams. /p h3 strong Responsibilities /strong /h3 ul li Identify vulnerabilities using automated tools and triage them appropriately /li li Collaborate with other teams to drive remediation of vulnerabilities /li li Contribute to our overall security and risk management strategy /li li Continuously improve our security posture, processes, and tools /li /ul h2 strong Who you are /strong /h2 p span style= font-weight: 400; We re looking for someone who meets the minimum requirements to be considered for the role. If you me",
+   "board": "coinbase",
+   "region": "Remote - USA",
+   "posted": "2026-12-17",
+   "tags": [
+    "Security",
+    "204619",
+    "Security & Privacy",
+    "0.0",
+    "0.0"
+   ],
+   "snippet": "div class= content-intro p Ready to do the most impactful work of your career? a href= https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain amp;utm_source=coinbase target= _blank Coinbase /a is building the future of finance for people, instit",
+   "full": "div class= content-intro p Ready to do the most impactful work of your career? a href= https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain amp;utm_source=coinbase target= _blank Coinbase /a is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions. /p div id= fortidlp-input-element-parent /div /div p As a Threat Intelligence Platform Engineer on the Threat Intelligence team within Security Operations, you ll own Vertex Synapse in production - the platform that turns adversary intelligence into detections, blocks, and decisions across Coinbase. The TI team protects billions of dollars in digital assets by collecting, modeling, and operationalizing intelligence on the most sophisticated cyber threats targeting the crypto ecosystem. You ll keep the platform healthy, ingest and model new intelligence sources, and ship the automations that weave threat intelligence into the fabric of security operations at Coinbase. /p p strong What you ll do: /strong /p ul li Own the production Vertex Synapse instance, including platform health, backend operations, cron monitoring, and data hygiene /li li Build and maintain intelligence feed integrations, enrichments, and tagging so new sources land modeled and usable by stakeholders /li li Ship intelligence into downstream controls and data pipelines, including detections, blocklists, data warehouses, and agent workflows /li li Partner across Security and Product to translate intelligence requirements into production capabilities /li li Rapidly prototype and implement features, fixes, and tooling as required by the team s Intelligence Analysts and stakeholders /li /ul p strong Required Skills and Experience: /strong /p ul li 2+ years building and operating threat intelligence platforms or security data pipelines in production environments /li li Software development experience in Python, Go, and/or Storm, including deploying production-quality code with CI/CD ownership after ship /li li Experience ingesting, modeling, tagging, and lifecycle-managing indicators and related intelligence data at scale /li li Track record of troubleshooting and restoring production systems and data quality issues, then driving root-cause fixes to prevent recurrence /li li Experience translating cross-functional stakeholder needs into technical solutions within a security operations context /li li Utilizes generative AI responsibly,",
    "salaryText": "",
    "lpa": null,
+   "inIndia": false,
+   "inDubai": false,
+   "globalRemote": false,
+   "score": 50
+  },
+  {
+   "title": "Cybersecurity Governance, Risk & Compliance Analyst (Radnor, PA, US)",
+   "company": "Lincoln Financial",
+   "url": "https://himalayas.app/companies/lincoln-financial/jobs/cybersecurity-governance-risk-compliance-analyst-radnor-pa-us?utm_source=api",
+   "source": "Himalayas",
+   "board": "",
+   "region": "United States",
+   "posted": "2026-12-17",
+   "tags": [
+    "Cybersecurity-GRC-Analyst",
+    "Information-Security-Risk-Analyst",
+    "IT-Risk-Management",
+    "GRC-Analyst",
+    "IT-Audit-Analyst"
+   ],
+   "snippet": "Alternate Locations: Work from Home Work Arrangement: Remote : Work at home employee residing outside of a commutable distance to an office location.",
+   "full": "Alternate Locations: Work from Home Work Arrangement: Remote : Work at home employee residing outside of a commutable distance to an office location.",
+   "salaryText": "USD 95k–152k",
+   "lpa": 133.6,
+   "inIndia": false,
+   "inDubai": false,
+   "globalRemote": false,
+   "score": 50
+  },
+  {
+   "title": "Security Engineer, Host Assurance",
+   "company": "openai",
+   "url": "https://jobs.ashbyhq.com/openai/c7ac8c42-5718-492b-9e6e-bb6a05ee917a",
+   "source": "Ashby",
+   "board": "openai",
+   "region": "San Francisco",
+   "posted": "2026-12-10",
+   "tags": [
+    "Security",
+    "Security",
+    "FullTime"
+   ],
+   "snippet": "About the Team Security is foundational to OpenAI’s mission to ensure that artificial general intelligence benefits all of humanity. The Security organization protects OpenAI’s technology, people, and products by building and operating deeply technical systems",
+   "full": "About the Team Security is foundational to OpenAI’s mission to ensure that artificial general intelligence benefits all of humanity. The Security organization protects OpenAI’s technology, people, and products by building and operating deeply technical systems that must work reliably at massive scale. Our work underpins OpenAI’s commitments around safety, privacy, and security across research, products, and emerging platforms. The Host Assurance team exists to make bare metal a dependable, scalable foundation for OpenAI: secure by default, verifiable in practice, and resilient across providers and operating models. We operate at the trust boundary between physical hardware and cloud-scale orchestration, ensuring that hosts are eligible to safely run workloads with predictable security properties and audibility. About the Role OpenAI is seeking a Security Engineer, Host Assurance to help build the trust foundations for bare-metal platforms across OpenAI’s global infrastructure. This is a deeply hands-on engineering role for a builder who can design, implement, and operate the core security infrastructure that establishes trust in hardware platforms before they are eligible to run workloads. Success in this role requires strong technical judgment, the ability to work comfortably at low levels of the stack, and a practical mindset for building systems that are secure, reliable, and usable in fast-moving production environments. The systems you build will sit on the critical path of OpenAI’s frontier infrastructure investments and will directly shape how large amounts of compute are brought online - securely, responsibly, and at global scale - underpinning long-lived commitments around privacy, security, and reliability. You will partner closely with infrastructure, research, and confidential computing initiatives—including novel hardware platforms and emerging deployment models– to make the secure path the easiest path. This role is well suited for engineers who enjoy working across trust services, operating systems, hardware and firmware validation, and infrastructure security, and who are excited by ambiguous, high-impact problems at the boundary of hardware and large-scale systems. In this role, you will: - Design, build, and operate components of the Host Assurance platform that establish trust in bare-metal hosts before they are eligible for production use. - Help ensure hosts are verifiably trustworthy from delivery and installation through secure bootstrap and readiness to join orchestration systems. - Build and improve systems such as machine identity, certificate issuance and enrollment, HSM-backed or key-management-backed trust services, host attestation, measurement, and baseline verification tooling. - Validate delivered hardware and firmware against vendor claims and continuously detect and manage drift over time. - Eliminate insecure bootstrap patterns while preserving deployment throughput and operational reliability. Partner with pro",
+   "salaryText": "$347K – $445K • Offers Equity",
+   "lpa": 391.6,
    "inIndia": false,
    "inDubai": false,
    "globalRemote": false,
@@ -1584,30 +1542,6 @@
    ],
    "snippet": "p We are seeking a highly technical Security Engineer to join our Product Security team. This role is integral to ensuring the security and integrity of our products and services. You will conduct in-depth code reviews, implement security best practices, and i",
    "full": "p We are seeking a highly technical Security Engineer to join our Product Security team. This role is integral to ensuring the security and integrity of our products and services. You will conduct in-depth code reviews, implement security best practices, and influence the overall security strategy. Your expertise in TypeScript, Python, AWS, CI/CD, SAST, DAST, and terraform orchestration will be crucial in identifying and mitigating potential security vulnerabilities. You will also structure complex problems, diagnose root causes independently, and clearly explain the mechanics and significance of security vulnerabilities, including their exploitability and potential impact. /p p nbsp; /p p You will: /p ul li Leverage broad product security expertise to build and maintain software tooling that secures every layer of the modern AI/ML software ecosystem. /li li Conduct in-depth code reviews to identify and remediate security vulnerabilities. /li li Evaluate and enhance the security of our product offerings, through RFC and service review. /li li Implement and maintain CI/CD pipelines with a strong focus on security. /li li Perform Static Application Security Testing (SAST) and Dynamic Application Security Testing (DAST) to identify vulnerabilities in production code. /li li Utilize terraform orchestration to ensure secure and efficient infrastructure management. /li li Guide engineering teams to build robust long-term solutions that consider security and privacy. nbsp; /li li Clearly explain the mechanics and significance of security vulnerabilities, including their exploitability and potential impact. /li li Influence the security strategy and direction of the team, advocating for best practices and continuous improvement. /li /ul p nbsp; /p p Ideally, you’d have: /p ul li Demonstrated ability to drive multi-month security initiatives independently, from problem definition through execution, without requiring significant direction. /li li Proven experience as a Security Engineer with a focus on product security. /li li Proficiency in NodeJS, TypeScript, Python, and/or Kubernetes. /li li Strong understanding of modern Javascript application design. /li li Production experience operating and securing AWS infrastructure at scale. /li li Hands-on experience with SAST and DAST tools and methodologies. /li li Familiarity with terraform orchestration for infrastructure management. /li li You can structure complex problems and diagnose root causes independently, providing actionable insights without requiring manager input. /li li Excellent communication skills, with the ability to clearly present technical concepts and their implications to both technical and non-technical stakeholders. /li li Demonstrated ability to influence security strategies and drive improvements within a team. /li li Relevant security certifications (e.g., CISSP, CEH, OSCP) are a plus. /li /ul div class= content-pay-transparency div class= pay-input div class= description p em Comp",
-   "salaryText": "",
-   "lpa": null,
-   "inIndia": false,
-   "inDubai": false,
-   "globalRemote": false,
-   "score": 50
-  },
-  {
-   "title": "Threat Intelligence Platform Engineer",
-   "company": "Coinbase",
-   "url": "https://www.coinbase.com/careers/positions/8177619?gh_jid=8177619",
-   "source": "Greenhouse",
-   "board": "coinbase",
-   "region": "Remote - USA",
-   "posted": "2026-10-30",
-   "tags": [
-    "Security",
-    "207345",
-    "Security & Privacy",
-    "0.0",
-    "0.0"
-   ],
-   "snippet": "div class= content-intro p Ready to do the most impactful work of your career? a href= https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain amp;utm_source=coinbase target= _blank Coinbase /a is building the future of finance for people, instit",
-   "full": "div class= content-intro p Ready to do the most impactful work of your career? a href= https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain amp;utm_source=coinbase target= _blank Coinbase /a is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions. /p div id= fortidlp-input-element-parent /div /div p As a Threat Intelligence Platform Engineer on the Threat Intelligence team within Security Operations, you ll own Vertex Synapse in production - the platform that turns adversary intelligence into detections, blocks, and decisions across Coinbase. The TI team protects billions of dollars in digital assets by collecting, modeling, and operationalizing intelligence on the most sophisticated cyber threats targeting the crypto ecosystem. You ll keep the platform healthy, ingest and model new intelligence sources, and ship the automations that weave threat intelligence into the fabric of security operations at Coinbase. /p p strong What you ll do: /strong /p ul li Own the production Vertex Synapse instance, including platform health, backend operations, cron monitoring, and data hygiene /li li Build and maintain intelligence feed integrations, enrichments, and tagging so new sources land modeled and usable by stakeholders /li li Ship intelligence into downstream controls and data pipelines, including detections, blocklists, data warehouses, and agent workflows /li li Partner across Security and Product to translate intelligence requirements into production capabilities /li li Rapidly prototype and implement features, fixes, and tooling as required by the team s Intelligence Analysts and stakeholders /li /ul p strong Required Skills and Experience: /strong /p ul li 2+ years building and operating threat intelligence platforms or security data pipelines in production environments /li li Software development experience in Python, Go, and/or Storm, including deploying production-quality code with CI/CD ownership after ship /li li Experience ingesting, modeling, tagging, and lifecycle-managing indicators and related intelligence data at scale /li li Track record of troubleshooting and restoring production systems and data quality issues, then driving root-cause fixes to prevent recurrence /li li Experience translating cross-functional stakeholder needs into technical solutions within a security operations context /li li Utilizes generative AI responsibly,",
    "salaryText": "",
    "lpa": null,
    "inIndia": false,
