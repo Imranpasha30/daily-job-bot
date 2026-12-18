@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-17T10:12:38.152Z",
+ "generated": "2026-12-18T09:53:39.663Z",
  "usdInr": 88,
  "counts": {
-  "pool": 9480,
-  "passed": 230,
-  "india": 17
+  "pool": 9444,
+  "passed": 229,
+  "india": 16
  },
  "jobs": [
   {
@@ -108,23 +108,6 @@
    "inIndia": true,
    "globalRemote": false,
    "score": 121
-  },
-  {
-   "title": "Machine Learning Engineer II - Backend",
-   "company": "InMobi ",
-   "url": "https://job-boards.greenhouse.io/inmobi/jobs/6898755",
-   "source": "Greenhouse",
-   "board": "inmobi",
-   "region": "Bengaluru",
-   "posted": "2026-12-01",
-   "tags": [],
-   "snippet": "div class= content-intro p strong InMobi (Corporate) /strong /p p InMobi Group is a global technology company shaping the future of agentic commerce and advertising. Through its ecosystem of businesses — including InMobi Advertising and flagship consumer platf",
-   "full": "div class= content-intro p strong InMobi (Corporate) /strong /p p InMobi Group is a global technology company shaping the future of agentic commerce and advertising. Through its ecosystem of businesses — including InMobi Advertising and flagship consumer platform Glance — InMobi leverages data, machine learning, and generative AI to help brands reach audiences more precisely and consumers discover products more intuitively. Glance, which is pioneering new models of agentic commerce, is owned and operated by Glance InMobi Pte. Ltd., a non-consolidated subsidiary of InMobi Pte. Ltd. /p p strong InMobi Advertising /strong /p p InMobi Advertising, part of global technology company InMobi, is an agentic advertising platform helping brands and merchants achieve their business outcomes. Through its proprietary intelligence, AI-led solutions, and vast consumer reach — including flagship consumer platform Glance — InMobi Advertising delivers the omnichannel performance defining what s next in advertising and commerce. Glance is owned and operated by Glance InMobi Pte. Ltd., a non-consolidated subsidiary of InMobi Pte. Ltd. To learn more, visit advertising.inmobi.com. /p p strong Glance /strong /p p Glance is an intelligent shopping agent, redefining the commerce experience. Powered by proprietary agentic intelligence and generative AI, Glance delivers a hyper-personalized consumer experience across mobile and TV — shaping the new era of shopping. Glance is operated by Glance InMobi Pte. Ltd., a non-consolidated subsidiary of global technology leader InMobi, and is backed by Mithril Capital, Google and Jio Platforms. To learn more, visit glance.com. /p /div p strong About the Role /strong /p p As a Machine Learning Engineer at InMobi, you will be instrumental in designing, developing, deploying, and maintaining cutting-edge ML systems that power our product experiences. We re looking for someone with a passion for elegant problem-solving, rapid experimentation, and owning end-to-end machine learning workflows. /p p You will work closely with data scientists and cross-functional teams to build robust data pipelines, scalable platforms, and production-ready ML services. /p p Key Responsibilities /p ul li Model Development amp; Deployment /li li Design, train, and deploy machine learning models with a strong focus on fast, reliable /li li Build APIs and microservices to serve ML models at /li li Feature development amp; Engineering /li li Design amp; deliver asks on backend features amp; efficiently deliver /li li Work closely with the analytics, architects amp; PM to deliver features asks as per /li li Identify solutions that can help us improve scalability, minimize bugs and reduce cost /li li Understanding of when to escalate questions/issues that arise during development /li li Able to efficiently diagnose bugs and issues /li li Familiar with various design and architectural patterns /li li Pipeline amp; Infrastructure /li li Develop and maintain data ing",
-   "salaryText": "",
-   "lpa": null,
-   "inIndia": true,
-   "globalRemote": false,
-   "score": 115
   },
   {
    "title": "Software Engineer, Backend",
@@ -810,10 +793,10 @@
   {
    "title": "Intermediate Backend Engineer",
    "company": "GitLab",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8955478002",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8955470002",
    "source": "Greenhouse",
    "board": "gitlab",
-   "region": "Remote, Poland",
+   "region": "Remote, United Kingdom",
    "posted": "2026-12-15",
    "tags": [
     "n/a"
@@ -924,6 +907,25 @@
    "score": 84
   },
   {
+   "title": "Software Engineer (L2) Messaging Channels Team ",
+   "company": "Twilio",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8247182",
+   "source": "Greenhouse",
+   "board": "twilio",
+   "region": "Remote - US",
+   "posted": "2026-12-17",
+   "tags": [
+    "TP2EG5102-1"
+   ],
+   "snippet": "div class= content-intro p strong Who we are nbsp; /strong /p p At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to a class= c-link href= https://customers.twilio.com/ target= _blank data",
+   "full": "div class= content-intro p strong Who we are nbsp; /strong /p p At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to a class= c-link href= https://customers.twilio.com/ target= _blank data-stringify-link= https://customers.twilio.com/ data-sk= tooltip_parent nbsp;hundreds of thousands of businesses nbsp; /a and empower millions of developers worldwide to craft personalized customer experiences. /p p Our dedication to a class= c-link href= https://www.twilio.com/en-us/blog/open-work target= _blank data-stringify-link= https://www.twilio.com/en-us/blog/open-work data-sk= tooltip_parent remote-first work /a , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands. br span style= color: rgb(255, 255, 255); . /span /p p strong Hiring and how we work /strong /p p We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions! nbsp; /p p Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings. br span style= color: rgb(255, 255, 255); . /span strong /strong /p /div p strong See yourself at Twilio /strong /p p Join the team as Twilio’s next Software Engineer L2 (Messaging Channels). /p p strong About the job /strong /p p This position is needed to power the future of communications by developing the connectivity, compliance and rich messaging features required to enable adoption of new messaging channels and drive continued growth of existing channels such as WhatsApp, RCS and Facebook Messenger. nbsp; Our team navigates the complexities of requirements across many channels to enable Twilio customers to have a unified and seamless experience. nbsp; We enable startups, non-profits and Fortune 500 companies to send billions of messages a year on our platform. nbsp; We are looking for candidates passionate about designing, developing, deploying and operating software solutions at scale to help Twilio deliver the best user experience for modern, rich messaging. /p p strong Responsibilities /strong /p p In this role, you’ll: /p ul li Build High-Scale APIs: Design, develop, and maintain high-performance REST APIs and backend microservices using Java and Go. /li li Power Rich Messaging: Build and enhance rich messaging features, managing high-throughput message routing and delivery pipelines. /li li Operate Cloud Systems: Deploy and support backend services in AWS (open to Azure/GCP experience), prioritizing system reliability, low latency, and fault tolerance. /li li Leverage Modern AI Tools: Actively integrate AI-assis",
+   "salaryText": "",
+   "lpa": null,
+   "inIndia": false,
+   "globalRemote": true,
+   "score": 83
+  },
+  {
    "title": "Software Engineer II, Session Replay - Product Engineering",
    "company": "amplitude",
    "url": "https://jobs.ashbyhq.com/amplitude/10e009bb-1c27-4e01-8221-a706fc065e58",
@@ -958,7 +960,7 @@
     "FullTime"
    ],
    "snippet": "ROLE SUMMARY We are hiring a Software Engineer, SDK (Language Runtime). Our SDK team https://temporalio.notion.site/Join-the-SDK-Team-at-Temporal-1c98fc5677388032b507d2ba6c3b7bfd makes the Temporal SDKs, which are the primary mechanism through which our custom",
-   "full": "ROLE SUMMARY We are hiring a Software Engineer, SDK (Language Runtime). Our SDK team https://temporalio.notion.site/Join-the-SDK-Team-at-Temporal-1c98fc5677388032b507d2ba6c3b7bfd makes the Temporal SDKs, which are the primary mechanism through which our customers use Temporal. This is harder than it sounds. SDKs are not thin clients; they act as runtime environments for application code, contain complex internal logic, and coordinate closely with Temporal Server to provide the durable-execution guarantees our customers require. Most of Temporal’s work is open source, see for yourself here https://github.com/temporalio! WHAT YOU'LL DO - Design and build Temporal SDKs used by customers to work with Temporal in their programming language of choice. - Tightly integrate Temporal SDKs with their respective languages to run application code in a durable, deterministic way. - Maintain and improve the Temporal CLI and VSCode IDE plugin. - Work directly with our community to debug issues that need expert attention, and get feedback on Temporal SDK features and APIs. - Write publicly-readable technical documentation describing Temporal concepts and APIs. WHAT YOU'LL BRING - BS or MS in Computer Science (or a closely-related degree), or equivalent work experience writing production-grade software. - Fluency in multiple programming languages, and an affinity for learning new ones. We don’t care which, but you should know at least two. - Familiarity with concurrent programming. You know how to use mutexes and atomics safely. - Familiarity with distributed systems. You know what to do when you can’t rely on mutexes and atomics. - A methodical, detail-oriented approach to your work. - A deep sense of ownership and personal accountability. You care about the impact of your work, and if something goes wrong, you take responsibility for making it right. - A proactive approach to managing your work. You’ll need to balance working autonomously vs. working closely with others, and recognize when you need help. NICE TO HAVE - Familiarity with Temporal’s programming model (e.g. you’ve written an app on Temporal). - Experience writing in Go, Java, Python, .NET, TypeScript, Ruby and/or Rust. - Experience contributing to open source projects. - Experience designing APIs and writing documentation for publicly-usable libraries/modules. - Experience contributing to the architecture and design of large-scale distributed systems. - Deep knowledge of language runtimes, Particularly related to sources of non-determinism. - Strong technical written and verbal communication skills. Temporal Technologies is an Equal Opportunity Employer. Temporal Technologies does not discriminate on the basis of race, religion, color, sex, gender identity, sexual orientation, age, non-disqualifying physical or mental disability, national origin, veteran status, or any other basis covered by appropriate law. All employment is decided on the basis of qualifications, merit, and business need. We embra",
+   "full": "ROLE SUMMARY We are hiring a Software Engineer, SDK (Language Runtime). Our SDK team https://temporalio.notion.site/Join-the-SDK-Team-at-Temporal-1c98fc5677388032b507d2ba6c3b7bfd makes the Temporal SDKs, which are the primary mechanism through which our customers use Temporal. This is harder than it sounds. SDKs are not thin clients; they act as runtime environments for application code, contain complex internal logic, and coordinate closely with Temporal Server to provide the durable-execution guarantees our customers require. Most of Temporal’s work is open source, see for yourself here https://github.com/temporalio! WHAT YOU'LL DO - Design and build Temporal SDKs used by customers to work with Temporal in their programming language of choice. - Tightly integrate Temporal SDKs with their respective languages to run application code in a durable, deterministic way. - Work directly with our community to debug issues that need expert attention, and get feedback on Temporal SDK features and APIs. - Write publicly-readable technical documentation describing Temporal concepts and APIs. WHAT YOU'LL BRING - BS or MS in Computer Science (or a closely-related degree), or equivalent work experience writing production-grade software. - Fluency in multiple programming languages, and an affinity for learning new ones. We don’t care which, but you should know at least two. - Familiarity with concurrent programming. You know how to use mutexes and atomics safely. - Familiarity with distributed systems. You know what to do when you can’t rely on mutexes and atomics. - A methodical, detail-oriented approach to your work. - A deep sense of ownership and personal accountability. You care about the impact of your work, and if something goes wrong, you take responsibility for making it right. - A proactive approach to managing your work. You’ll need to balance working autonomously vs. working closely with others, and recognize when you need help. NICE TO HAVE - Familiarity with Temporal’s programming model (e.g. you’ve written an app on Temporal). - Experience writing in Go, Java, Python, .NET, TypeScript, Ruby and/or Rust. - Experience contributing to open source projects. - Experience designing APIs and writing documentation for publicly-usable libraries/modules. - Experience contributing to the architecture and design of large-scale distributed systems. - Deep knowledge of language runtimes, Particularly related to sources of non-determinism. - Strong technical written and verbal communication skills. Temporal Technologies is an Equal Opportunity Employer. Temporal Technologies does not discriminate on the basis of race, religion, color, sex, gender identity, sexual orientation, age, non-disqualifying physical or mental disability, national origin, veteran status, or any other basis covered by appropriate law. All employment is decided on the basis of qualifications, merit, and business need. We embrace and celebrate differences and diversity. Temporal is committ",
    "salaryText": "$118,400 – $194,250 • Offers Equity • Multiple Ranges",
    "lpa": 170.9,
    "inIndia": false,
@@ -1069,23 +1071,23 @@
    "score": 76
   },
   {
-   "title": "Software Engineer - Backend",
-   "company": "Databricks",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7737233002",
+   "title": "Software Engineer, Trust & Safety",
+   "company": "Vercel",
+   "url": "https://job-boards.greenhouse.io/vercel/jobs/5649459004",
    "source": "Greenhouse",
-   "board": "databricks",
-   "region": "Aarhus, Denmark",
-   "posted": "2026-12-04",
+   "board": "vercel",
+   "region": "Hybrid - San Francisco, New York City",
+   "posted": "2026-12-17",
    "tags": [
-    "Databricks Denmark ApS"
+    "Security & IT"
    ],
-   "snippet": "p P-1360 /p p At Databricks, we are passionate about enabling data teams to solve the world s toughest problems — from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running",
-   "full": "p P-1360 /p p At Databricks, we are passionate about enabling data teams to solve the world s toughest problems — from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world s best data and AI infrastructure platform so our customers can use deep data insights to improve their business. Founded by engineers — and customer obsessed — we leap at every opportunity to tackle technical challenges, from designing next-gen UI/UX for interfacing with data to scaling our services and infrastructure across millions of virtual machines. And we re only getting started. /p p The Runtime Observability team builds and maintains the telemetry, data pipelines, and debugging tools that provide insight into the behavior of the Databricks Spark Engine. The Spark Engine runs millions of workloads scheduled every day by Databricks customers and is a highly critical component of the Databricks product. The team s mission is to provide reliable, fresh, product-centric runtime insights that enable faster detection of regressions, easier troubleshooting of failures and performance issues, and data-driven product decisions. /p p strong The Impact You Will Have /strong /p ul li Design and implement backend infrastructure and data pipelines that provide insight into the performance and stability of the Runtime Engine at scale. /li li Collaborate with Runtime Engine teams to understand their use cases and translate requirements into effective telemetry and debugging infrastructure. /li li Optimize ingestion of large datasets to deliver metrics and insights quickly, enabling early detection of issues and faster debugging. /li li Write clean, tested, and well-documented code in Scala, Rust, and SQL. /li li Participate in code reviews and contribute to engineering best practices within the team. /li /ul p strong What We Look For /strong /p ul li 2+ years of software engineering experience. /li li Experience with one or more programming languages including Scala, Rust, Java, or Python. /li li Understanding of data structures, algorithms, and software design principles. /li li Experience building data pipelines or working with large-scale data processing systems. /li li Strong communication skills and ability to work effectively in a collaborative team environment. /li li B.S. in Computer Science, Engineering, or a related field, or equivalent practical experience. /li /ul div class= content-conclusion p strong About Databricks /strong /p p span style= font-family: arial, sans-serif; Databricks is the Data and AI company. More than 20,000 organizations worldwide — including adidas, AT amp;T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 — rely on the Databricks Data + AI Platform to build and scale data and AI apps, analytics and agents. Headquartered in San Francisco with 30+ offices around the globe, Databricks offers a unified platform that includes Genie, L",
+   "snippet": "div class= content-intro h2 About Vercel: /h2 p span data-sheets-root= 1 Vercel is the agentic infrastructure company, freeing people and agents to ship what s next. For more than a decade we ve helped builders move from idea to production with speed, security",
+   "full": "div class= content-intro h2 About Vercel: /h2 p span data-sheets-root= 1 Vercel is the agentic infrastructure company, freeing people and agents to ship what s next. For more than a decade we ve helped builders move from idea to production with speed, security, and exceptional developer experience. /span /p p span data-sheets-root= 1 Now we re scaling our products for both agents and people to ship and run software, built in the open and trusted by OpenAI, PayPal, Ramp, Supreme, and millions of developers worldwide. /span /p /div h2 strong About the role: /strong /h2 p We are looking for a Software Engineer, Trust amp; Safety, to design, build, and operate the large-scale, real-time distributed systems that stop abuse and fraud on the platform, including fraud committed through AI agents, fraud that abuses deployments and compute resources, and payment fraud on token-based usage. You will write the services, detection systems, and large language model (LLM) tooling that disrupt abuse at internet scale. This is a hybrid role based in San Francisco or New York City, with three days a week in the office. /p h2 strong What you’ll do: /strong /h2 ul li Design and build production services that detect and disrupt fraud committed through AI agents, fraud that abuses deployments and compute resources, and payment fraud on token-based usage /li li Build detection systems that find abuse patterns across large datasets /li li Ship LLM-driven systems for abuse detection, classification, and prevention, and build the datasets and evaluation pipelines that measure them /li li Build and maintain internal tools for trust and safety workflows /li li Analyze threat actor behavior to inform detection logic, and work with security, product, and infrastructure teams to move prototypes into stable production /li /ul h2 strong What you need: /strong /h2 ul li 5+ years of software engineering experience building large-scale, real-time distributed systems /li li Wrote and shipped production code in JavaScript/TypeScript and Python, owning systems end to end from prototype through deployment and iteration /li li Hands-on LLM experience, including prompt engineering, evaluation, and fine-tuning /li li Operated production services on AWS /li /ul h2 strong Bonus if you: /strong /h2 ul li Shipped an AI-based trust and safety system to production /li li Worked in abuse prevention, trust and safety, or security engineering /li li Built or hosted a project on Vercel /li /ul h2 Benefits amp; Compensation: /h2 ul li data-stringify-indent= 0 data-stringify-border= 0 Competitive compensation package, including equity. /li li data-stringify-indent= 0 data-stringify-border= 0 Inclusive Healthcare Package. /li li data-stringify-indent= 0 data-stringify-border= 0 Learn and Grow - we provide mentorship and send you to events that help you build your network and skills. /li li data-stringify-indent= 0 data-stringify-border= 0 Flexible Time Off. /li li data-stringify-indent= 0 data-stringi",
    "salaryText": "",
    "lpa": null,
    "inIndia": false,
    "globalRemote": false,
-   "score": 72
+   "score": 70
   },
   {
    "title": "Software Engineer, Full-Stack",
@@ -1147,25 +1149,6 @@
    "score": 70
   },
   {
-   "title": "DevOps Engineer, GPS",
-   "company": "Scale AI",
-   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4613839005",
-   "source": "Greenhouse",
-   "board": "scaleai",
-   "region": "Doha, Qatar",
-   "posted": "2026-12-11",
-   "tags": [
-    "Engineering"
-   ],
-   "snippet": "p Scale’s rapidly growing Global Public Sector team is focused on using AI to address critical challenges facing the public sector around the world. Our core work consists of: /p ul li Creating custom AI applications that will impact millions of citizens /li l",
-   "full": "p Scale’s rapidly growing Global Public Sector team is focused on using AI to address critical challenges facing the public sector around the world. Our core work consists of: /p ul li Creating custom AI applications that will impact millions of citizens /li li Generating high-quality training data for national LLMs /li li Upskilling and advisory services to spread the impact of AI /li /ul p As a DevOps Engineer, you will design and develop core platforms and software systems, while supporting orchestration, data abstraction, data pipelines, identity amp; access management, security tools, and underlying cloud infrastructure. /p p At Scale, we’re not just building AI solutions—we’re enabling the public sector to transform their operations and better serve citizens through cutting-edge technology. If you’re ready to shape the future of AI in the public sector and be a founding member of our team, we’d love to hear from you. /p p strong You will: /strong /p ul li Backend Development and System Ownership: Design and implement secure, scalable backend systems for customers using modern, cloud-native AI infrastructure. Own services or systems, define long-term health goals, and improve the health of surrounding components. /li li Collaboration and Standards: Collaborate with cross-functional teams to define and execute backend and infrastructure solutions tailored for secure environments. Enhance engineering standards, tooling, and processes to maintain high-quality outputs. /li li Infrastructure Automation and Management: Write, maintain, and enhance Infrastructure as Code templates (e.g., Terraform, CloudFormation) for automated provisioning and management. Manage networking architecture, including secure VPCs, VPNs, load balancers, and firewalls, in cloud environments. /li li Deployment and Scalability: Design and optimize CI/CD pipelines for efficient testing, building, and deployment processes. Scale and optimize containerized applications using orchestration platforms like Kubernetes to ensure high availability and reliability. /li li Disaster Recovery and Hybrid Strategies: Develop and test disaster recovery plans with robust backups and failover mechanisms. Design and implement hybrid and multi-cloud strategies to support workloads across on-premises and multiple cloud providers. /li /ul p strong Ideally you’d have: /strong /p ul li A strong engineering background, with a Bachelor’s degree in Computer Science, Mathematics, or a related quantitative field (or equivalent practical experience) /li li 5+ years of post-graduation engineering experience, with a focus on back-end systems and proficiency in at least one of Python, Typescript, Javascript, or C++ /li li Extensive experience in software development and a deep understanding of distributed systems and public cloud platforms (AWS and Azure preferred) /li li Track record of independent ownership of successful engineering projects /li li Experience working fluently with standard containerizat",
-   "salaryText": "",
-   "lpa": null,
-   "inIndia": false,
-   "globalRemote": false,
-   "score": 70
-  },
-  {
    "title": "Software Engineer, Backend",
    "company": "Vercel",
    "url": "https://job-boards.greenhouse.io/vercel/jobs/6195153004",
@@ -1178,25 +1161,6 @@
    ],
    "snippet": "div class= content-intro h2 About Vercel: /h2 p span data-sheets-root= 1 Vercel is the agentic infrastructure company, freeing people and agents to ship what s next. For more than a decade we ve helped builders move from idea to production with speed, security",
    "full": "div class= content-intro h2 About Vercel: /h2 p span data-sheets-root= 1 Vercel is the agentic infrastructure company, freeing people and agents to ship what s next. For more than a decade we ve helped builders move from idea to production with speed, security, and exceptional developer experience. /span /p p span data-sheets-root= 1 Now we re scaling our products for both agents and people to ship and run software, built in the open and trusted by OpenAI, PayPal, Ramp, Supreme, and millions of developers worldwide. /span /p /div h2 About the role: /h2 p As a Software Engineer, Backend, you’ll design, build, and maintain scalable, high-performance systems for user, group, and membership management. You’ll work in JavaScript and TypeScript, Node.js, SQL and NoSQL cloud-native databases, and AWS. Security and reliability come first, from identity synchronization to the services you run on call. This is a hybrid role with 3 in-office days per week in San Francisco or NYC. nbsp; /p h2 What you ll do: /h2 ul li Build and maintain enterprise services in TypeScript, REST APIs, and JSON for user, group, and membership management /li li Implement identity synchronization and lifecycle management using SCIM and related standards /li li Operate services at high scale, including scheduled on-call rotations /li li Use Infrastructure as Code (Terraform, AWS CloudFormation, Kubernetes) to deliver scalable, high-availability applications /li li Work with cross-functional and peer teams to deliver large-scale projects with cross-team dependencies /li /ul h2 What you need: /h2 ul li 5+ years of relevant engineering experience /li li Proficiency in TypeScript, JavaScript, React, and Node.js, with practical experience developing and improving Node.js applications /li li Experience with SQL and web protocols such as REST, SOAP, XML, and JSON /li li Hands-on experience with security architecture and identity protocols such as LDAP, Active Directory, SAML, SSO, OAuth2, and OpenID Connect /li li Worked with access control models such as RBAC, ABAC, and ReBAC /li /ul h2 Compensation amp; Benefits: /h2 ul li data-stringify-indent= 0 data-stringify-border= 0 Competitive compensation package, including equity. /li li data-stringify-indent= 0 data-stringify-border= 0 Inclusive Healthcare Package. /li li data-stringify-indent= 0 data-stringify-border= 0 Learn and Grow - we provide mentorship and send you to events that help you build your network and skills. /li li data-stringify-indent= 0 data-stringify-border= 0 Flexible Time Off. /li li data-stringify-indent= 0 data-stringify-border= 0 We will provide you the gear you need to do your role, and a WFH budget for you to outfit your space as needed. /li /ul p The San Francisco, CA base pay range for this role is $196,000-$294,000. Actual salary will be based on job-related skills, experience, and location. Compensation outside of San Francisco may be adjusted based on employee location. The total compensation package may inclu",
-   "salaryText": "",
-   "lpa": null,
-   "inIndia": false,
-   "globalRemote": false,
-   "score": 70
-  },
-  {
-   "title": "Software Engineer, Trust & Safety",
-   "company": "Vercel",
-   "url": "https://job-boards.greenhouse.io/vercel/jobs/5649459004",
-   "source": "Greenhouse",
-   "board": "vercel",
-   "region": "Hybrid - San Francisco, New York City",
-   "posted": "2026-12-09",
-   "tags": [
-    "Security & IT"
-   ],
-   "snippet": "div class= content-intro h2 About Vercel: /h2 p span data-sheets-root= 1 Vercel is the agentic infrastructure company, freeing people and agents to ship what s next. For more than a decade we ve helped builders move from idea to production with speed, security",
-   "full": "div class= content-intro h2 About Vercel: /h2 p span data-sheets-root= 1 Vercel is the agentic infrastructure company, freeing people and agents to ship what s next. For more than a decade we ve helped builders move from idea to production with speed, security, and exceptional developer experience. /span /p p span data-sheets-root= 1 Now we re scaling our products for both agents and people to ship and run software, built in the open and trusted by OpenAI, PayPal, Ramp, Supreme, and millions of developers worldwide. /span /p /div h2 strong About the role: /strong /h2 p We are looking for a Software Engineer, Trust amp; Safety, to design, build, and operate the large-scale, real-time distributed systems that stop abuse and fraud on the platform, including fraud committed through AI agents, fraud that abuses deployments and compute resources, and payment fraud on token-based usage. You will write the services, detection systems, and large language model (LLM) tooling that disrupt abuse at internet scale. This is a hybrid role based in San Francisco or New York City, with three days a week in the office. /p h2 strong What you’ll do: /strong /h2 ul li Design and build production services that detect and disrupt fraud committed through AI agents, fraud that abuses deployments and compute resources, and payment fraud on token-based usage /li li Build detection systems that find abuse patterns across large datasets /li li Ship LLM-driven systems for abuse detection, classification, and prevention, and build the datasets and evaluation pipelines that measure them /li li Build and maintain internal tools for trust and safety workflows /li li Analyze threat actor behavior to inform detection logic, and work with security, product, and infrastructure teams to move prototypes into stable production /li /ul h2 strong What you need: /strong /h2 ul li 5+ years of software engineering experience building large-scale, real-time distributed systems /li li Wrote and shipped production code in JavaScript/TypeScript and Python, owning systems end to end from prototype through deployment and iteration /li li Hands-on LLM experience, including prompt engineering, evaluation, and fine-tuning /li li Operated production services on AWS /li /ul h2 strong Bonus if you: /strong /h2 ul li Shipped an AI-based trust and safety system to production /li li Worked in abuse prevention, trust and safety, or security engineering /li li Built or hosted a project on Vercel /li /ul h2 Benefits amp; Compensation: /h2 ul li data-stringify-indent= 0 data-stringify-border= 0 Competitive compensation package, including equity. /li li data-stringify-indent= 0 data-stringify-border= 0 Inclusive Healthcare Package. /li li data-stringify-indent= 0 data-stringify-border= 0 Learn and Grow - we provide mentorship and send you to events that help you build your network and skills. /li li data-stringify-indent= 0 data-stringify-border= 0 Flexible Time Off. /li li data-stringify-indent= 0 data-stringi",
    "salaryText": "",
    "lpa": null,
    "inIndia": false,
@@ -1430,6 +1394,44 @@
    "score": 64
   },
   {
+   "title": "Backend Engineer, Developer & End-user Experience Platform",
+   "company": "Stripe",
+   "url": "https://stripe.com/jobs/search?gh_jid=7292520",
+   "source": "Greenhouse",
+   "board": "stripe",
+   "region": "Toronto Canada, San Francisco, Remote in US, Remote in Canada",
+   "posted": "2026-12-17",
+   "tags": [],
+   "snippet": "h2 Who we are /h2 h3 About Stripe /h3 p span style= font-weight: 400; Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow th",
+   "full": "h2 Who we are /h2 h3 About Stripe /h3 p span style= font-weight: 400; Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career. /span /p h3 About the strong team /strong /h3 p Stripe s Developer amp; End-user Experience Platform (DEEP) organization empowers all of Stripe s products with a shared product platform that helps with rapidly delivering high-quality, cross-product experiences across our UI and API surfaces. It focuses on providing a consistent and scalable developer experience that any developer (both internal and external) can leverage to accelerate a merchant s ability to create value using Stripe. /p p Team matching — exact team matching for one of the subteams will begin during final stages. Please note we may also consider you for different orgs based on your experience, location, etc. More information on our team matching process can be found a href= https://docs.google.com/document/d/1zvJkO2c7GzukHG-_oqc5wbOLajpuh5FjbmZPcZPU1o0/edit?usp=sharing here /a . /p h2 What you’ll do /h2 p We re looking for Backend Engineers who want to make an impact on managing money at a global scale with a passion for building ergonomic APIs. You ll play a key role in extending our balance management platform and in building out a new funds accessibility platform that enterprises and SMBs use. Our team collaborates with many cross-functional teams—from Infrastructure to Product—at Stripe to deliver innovative solutions that address evolving user needs. /p h3 Responsibilities /h3 ul li Scope, design, build, and maintain APIs, services, and large-scale systems that reliably and efficiently handle billions of money movement requests /li li Debug and solve critical production issues across services and multiple levels of the stack /li li Mentor engineers to help them grow /li li Collaborate with stakeholders across the company to build new features at large-scale, while improving internal engineering standards, tooling, and processes /li li Collaborate effectively in a distributed and hybrid team, maintaining open communication and strong connections with colleagues /li /ul h2 Who you are /h2 p We re looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement. /p h3 Minimum requirements /h3 ul li 2–6 years of industry software engineering experience (does not include internships or co-ops) /li li Strong coding skills in any programming language (we understand new languages can be l",
+   "salaryText": "",
+   "lpa": null,
+   "inIndia": false,
+   "globalRemote": false,
+   "score": 62
+  },
+  {
+   "title": "Software Engineer - Backend/DevOps (Full-time)",
+   "company": "Dufour Aerospace",
+   "url": "https://www.arbeitnow.ch/jobs/companies/dufour-aerospace/software-engineer-backend-devops-full-time-dubendorf-20955",
+   "source": "Arbeitnow",
+   "board": "",
+   "region": "Dübendorf",
+   "posted": "2026-12-17",
+   "tags": [
+    "Software Development",
+    "Indefinite contract (unbefristeter arbeitsvertrag)",
+    "professional / experienced"
+   ],
+   "snippet": "Dufour Aerospace develops efficient and sustainable aircraft for cargo transportation, logistics, and public safety. We use distributed electric propulsion and hybrid modules to meet the demands of today’s Advanced Air Mobility and medium-sized drone market. W",
+   "full": "Dufour Aerospace develops efficient and sustainable aircraft for cargo transportation, logistics, and public safety. We use distributed electric propulsion and hybrid modules to meet the demands of today’s Advanced Air Mobility and medium-sized drone market. We are looking for a passionate Backend Software Engineer to ",
+   "salaryText": "",
+   "lpa": null,
+   "inIndia": false,
+   "globalRemote": false,
+   "score": 62
+  },
+  {
    "title": "Research Engineer / Performance Engineer, RL Distributed Systems",
    "company": "Anthropic",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5438030008",
@@ -1483,23 +1485,6 @@
    "score": 62
   },
   {
-   "title": "Backend Engineer, Developer & End-user Experience Platform",
-   "company": "Stripe",
-   "url": "https://stripe.com/jobs/search?gh_jid=7292520",
-   "source": "Greenhouse",
-   "board": "stripe",
-   "region": "Toronto Canada, San Francisco, Remote in US, Remote in Canada",
-   "posted": "2026-12-15",
-   "tags": [],
-   "snippet": "h2 Who we are /h2 h3 About Stripe /h3 p span style= font-weight: 400; Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow th",
-   "full": "h2 Who we are /h2 h3 About Stripe /h3 p span style= font-weight: 400; Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career. /span /p h3 About the strong team /strong /h3 p Stripe s Developer amp; End-user Experience Platform (DEEP) organization empowers all of Stripe s products with a shared product platform that helps with rapidly delivering high-quality, cross-product experiences across our UI and API surfaces. It focuses on providing a consistent and scalable developer experience that any developer (both internal and external) can leverage to accelerate a merchant s ability to create value using Stripe. /p p Team matching — exact team matching for one of the subteams will begin during final stages. Please note we may also consider you for different orgs based on your experience, location, etc. More information on our team matching process can be found a href= https://docs.google.com/document/d/1zvJkO2c7GzukHG-_oqc5wbOLajpuh5FjbmZPcZPU1o0/edit?usp=sharing here /a . /p h2 What you’ll do /h2 p We re looking for Backend Engineers who want to make an impact on managing money at a global scale with a passion for building ergonomic APIs. You ll play a key role in extending our balance management platform and in building out a new funds accessibility platform that enterprises and SMBs use. Our team collaborates with many cross-functional teams—from Infrastructure to Product—at Stripe to deliver innovative solutions that address evolving user needs. /p h3 Responsibilities /h3 ul li Scope, design, build, and maintain APIs, services, and large-scale systems that reliably and efficiently handle billions of money movement requests /li li Debug and solve critical production issues across services and multiple levels of the stack /li li Mentor engineers to help them grow /li li Collaborate with stakeholders across the company to build new features at large-scale, while improving internal engineering standards, tooling, and processes /li li Collaborate effectively in a distributed and hybrid team, maintaining open communication and strong connections with colleagues /li /ul h2 Who you are /h2 p We re looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement. /p h3 Minimum requirements /h3 ul li 2–12+ years of industry software engineering experience (does not include internships or co-ops) /li li Strong coding skills in any programming language (we understand new languages can be",
-   "salaryText": "",
-   "lpa": null,
-   "inIndia": false,
-   "globalRemote": false,
-   "score": 62
-  },
-  {
    "title": "Backend Engineer, Link",
    "company": "Stripe",
    "url": "https://stripe.com/jobs/search?gh_jid=8131144",
@@ -1529,6 +1514,25 @@
    ],
    "snippet": "div class= content-intro h3 About Us /h3 p At Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world’s largest networks that powers millions of websites and other Internet properties for customers ranging from ",
    "full": "div class= content-intro h3 About Us /h3 p At Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world’s largest networks that powers millions of websites and other Internet properties for customers ranging from individual bloggers to SMBs to Fortune 500 companies. Cloudflare protects and accelerates any Internet application online without adding hardware, installing software, or changing a line of code. Internet properties powered by Cloudflare all have web traffic routed through its intelligent global network, which gets smarter with every request. As a result, they see significant improvement in performance and a decrease in spam and other attacks. Cloudflare was named to Entrepreneur Magazine’s Top Company Cultures list and ranked among the World’s Most Innovative Companies by Fast Company. /p p At Cloudflare, we’re not looking for people who wait for a polished roadmap; we’re looking for the builders who see the cracks in the Internet that everyone else has simply learned to live with. We value candidates who have the instinct to spot a normalized problem and the AI-native curiosity to create a solution using the latest tools. Our culture is built on iteration, leveraging AI to ship faster today to make it better tomorrow, while ensuring that every improvement, no matter how small, is shared across the team to lift everyone up. If you’re the type of person who values curiosity over bureaucracy, and that AI is a partner in solving tough problems to keep the Internet moving forward, you’ll fit right in. /p /div p strong Locations: Austin TX, Champaign IL, Lisbon Portugal, London England, Atlanta GA, Washington DC, nbsp; /strong /p p em Location (all hybrid): Austin, TX; Champaign, IL; Seattle, WA; Atlanta, GA; Washington, DC; London, UK; Lisbon, PT /em /p h2 About the team /h2 p Cloudflare is redefining the way networks are run at scale, and some of the largest networks in the world now run their traffic through us. Companies connect their data centers, offices, and clouds to Cloudflare, and our network carries, routes, and protects that traffic from hundreds of cities around the world. /p p Our teams build the systems that make those connections work: the APIs customers use to describe their networks, the control planes that turn that into configuration on every server we run, the health checks that move traffic away from failing paths, and the BGP sessions we run with customer networks (the systems behind products like Magic Transit and Cloudflare WAN). We are a team of engineers and product managers who obsess over quickly building products that solve real customer problems, using techniques that take advantage of Cloudflare s unique architecture and global network footprint. /p h2 About the role /h2 p We re looking for engineers who like hard distributed systems problems: keeping state consistent across hundreds of data centers, changing configuration safely while traffic is flowing, and deci",
+   "salaryText": "",
+   "lpa": null,
+   "inIndia": false,
+   "globalRemote": false,
+   "score": 62
+  },
+  {
+   "title": "Software Engineer - Backend",
+   "company": "Databricks",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8012650002",
+   "source": "Greenhouse",
+   "board": "databricks",
+   "region": "Belgrade, Serbia",
+   "posted": "2026-12-04",
+   "tags": [
+    "Databricks doo Beograd"
+   ],
+   "snippet": "p strong Software Engineer (L4) /strong /p p strong Location: Belgrade, Serbia /strong /p p At Databricks, we are passionate about enabling data teams to solve the world s toughest problems — from making the next mode of transportation a reality to acceleratin",
+   "full": "p strong Software Engineer (L4) /strong /p p strong Location: Belgrade, Serbia /strong /p p At Databricks, we are passionate about enabling data teams to solve the world s toughest problems — from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world s best data and AI infrastructure platform so our customers can use deep data insights to improve their business. Founded by engineers — and customer obsessed — we leap at every opportunity to tackle technical challenges, from designing next-gen UI/UX for interfacing with data to scaling our services and infrastructure across millions of virtual machines. And we re only getting started. /p p As a founding member of the Belgrade site, you will join a team building essential service platforms that power the Databricks Lakehouse. You will be involved in the entire development cycle, from design through production deployment, and contribute to our multi-year vision of transforming how organizations work with data. /p p strong The Impact You Will Have /strong /p p - Design, build, and maintain software components within our service platforms. br - Develop reliable, secure, and high-performance services for storing and accessing large-scale data on cloud storage backends. br - Build product features that empower customers to easily store and access their data. br - Collaborate with team members to deliver high-quality features on schedule. br - Participate in code reviews and contribute to engineering best practices. /p p strong What We Look For /strong /p p - 2+ years of software engineering experience. br - Experience with one or more programming languages including Java, Scala, C++, or Go. br - Understanding of data structures, algorithms, and software design principles. br - Experience developing distributed systems or working with service-oriented architectures. br - Strong communication skills and ability to work effectively in a team environment. br - B.S. in Computer Science, Engineering, or a related field, or equivalent practical experience. /p div class= content-conclusion p strong About Databricks /strong /p p span style= font-family: arial, sans-serif; Databricks is the Data and AI company. More than 20,000 organizations worldwide — including adidas, AT amp;T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 — rely on the Databricks Data + AI Platform to build and scale data and AI apps, analytics and agents. Headquartered in San Francisco with 30+ offices around the globe, Databricks offers a unified platform that includes Genie, Lakebase, Agent Bricks, Lakeflow, Lakehouse, and Unity Catalog. To learn more, follow Databricks on a href= https://www.linkedin.com/company/databricks LinkedIn /a , a href= https://x.com/databricks X /a , a href= https://www.youtube.com/@Databricks YouTube /a , and a href= https://www.instagram.com/databricksinc/?hl=en Instagram /a . br br strong B",
    "salaryText": "",
    "lpa": null,
    "inIndia": false,
@@ -1764,6 +1768,25 @@
    "score": 58
   },
   {
+   "title": "Software Engineer - New Grad",
+   "company": "Scale AI",
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730836005",
+   "source": "Greenhouse",
+   "board": "scaleai",
+   "region": "San Francisco, CA",
+   "posted": "2026-11-18",
+   "tags": [
+    "University"
+   ],
+   "snippet": "p At Scale, our mission is to develop reliable AI systems for the world s most important decisions. For 10 years, Scale has provided the high-quality data and full-stack technologies that power the world s leading models, and has helped enterprises and governm",
+   "full": "p At Scale, our mission is to develop reliable AI systems for the world s most important decisions. For 10 years, Scale has provided the high-quality data and full-stack technologies that power the world s leading models, and has helped enterprises and governments build, deploy, and oversee AI applications that deliver real impact. We work closely with industry leaders like Meta, Ernst amp; Young, Mayo Clinic, Time Inc., the Government of Qatar, and U.S. government agencies including the Army and Air Force. /p p Every industry is moving AI to the center of operations, but there is still no clear blueprint for getting from pilot to profit. That is the problem our engineers work on. As a New Grad Software Engineer, you will own meaningful, customer-facing work from day one — shipping products, talking directly to the customers who use them, and iterating fast. /p h2 strong Example Projects /strong /h2 ul li Build reinforcement learning and post-training data pipelines that power frontier model development /li li Develop evaluation infrastructure that measures model reliability for enterprise and public sector customers /li li Ship agentic AI applications and the tooling that makes them observable, testable, and safe to deploy /li li Ship tools that accelerate the growth of new qualified contributors on Scale s platform /li li Build fraud-detection systems that remove bad actors and keep Scale s contributor base safe and trusted /li li Use models to estimate the quality of tasks and contributors, and guarantee quality on requests at large scale /li li Devise advanced matching algorithms that pair contributors to customers for optimal turnaround and accuracy /li li Create optimized and efficient UI/UX tooling, in combination with ML algorithms, for 100k+ contributors completing billions of complex tasks /li li Develop new AI infrastructure products to visualize, query, and explore Scale data /li li Build a customer service RAG application that handles thousands of questions a day /li li Integrate a cutting-edge ML model that predicts churn into a customer s retention system /li /ul h2 strong Requirements /strong /h2 ul li A graduation date in Fall 2026 or Spring 2027 with a Bachelor s degree (or equivalent) in a relevant field (Computer Science, EECS, Computer Engineering, Statistics) /li li Product engineering experience such as building web apps full-stack, integrating with relevant APIs and services, talking to customers, figuring out what to build and then iterating /li li Previous Product/Software Engineering internship experience /li li Track record of shipping high-quality products and features at scale /li li Experience building systems that process large volumes of data /li li Experience with Python, Typescript, React, and/or MongoDB /li /ul h2 strong Nice to Have /strong /h2 ul li Hands-on experience with LLMs, evaluations, or agentic systems — whether from internships, research, or personal projects /li li Open source contributions or a po",
+   "salaryText": "",
+   "lpa": null,
+   "inIndia": false,
+   "globalRemote": false,
+   "score": 58
+  },
+  {
    "title": "Software Engineer - AI Platforms",
    "company": "Figma",
    "url": "https://boards.greenhouse.io/figma/jobs/5691886004?gh_jid=5691886004",
@@ -1808,12 +1831,31 @@
    "source": "Greenhouse",
    "board": "twilio",
    "region": "Remote - Ireland",
-   "posted": "2026-12-16",
+   "posted": "2026-12-17",
    "tags": [
     "TP3EG5103-1"
    ],
    "snippet": "div class= content-intro p strong Who we are nbsp; /strong /p p At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to a class= c-link href= https://customers.twilio.com/ target= _blank data",
    "full": "div class= content-intro p strong Who we are nbsp; /strong /p p At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to a class= c-link href= https://customers.twilio.com/ target= _blank data-stringify-link= https://customers.twilio.com/ data-sk= tooltip_parent nbsp;hundreds of thousands of businesses nbsp; /a and empower millions of developers worldwide to craft personalized customer experiences. /p p Our dedication to a class= c-link href= https://www.twilio.com/en-us/blog/open-work target= _blank data-stringify-link= https://www.twilio.com/en-us/blog/open-work data-sk= tooltip_parent remote-first work /a , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands. br span style= color: rgb(255, 255, 255); . /span /p p strong Hiring and how we work /strong /p p We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions! nbsp; /p p Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings. br span style= color: rgb(255, 255, 255); . /span strong /strong /p /div p strong See yourself at Twilio nbsp; /strong /p p Join the team as Twilio s next Software Engineer on our platform engineering observability team. /p p strong About the job /strong /p p This position is needed to help our platform engineering observability team. Twilio is undergoing a large-scale observability transformation—and you can help shape the foundation. Observability is a strategic pillar and a key enabler for faster incident response, deeper customer-centric insights, and more cost-effective platform operations. /p p As a Software Engineer on the Platform Observability team, you’ll play a critical role in re-architecting how telemetry flows and is utilized through Twilio—making it structured, accessible, affordable, and actionable. Over the next 3 years, Twilio is rebuilding nearly every component of our observability platform, from data collection to real-time analytics. You will drive core initiatives that shift Twilio from fragmented tooling and wasteful data sprawl to a unified, OpenTelemetry-first observability stack built for scale. /p p You’ll lead technically and strategically—designing platform components, influencing org-wide architectural decisions, mentoring engineers, and engaging directly with teams across Platform Engineering and R amp;D /p p strong Responsibilities /strong /p p In this role, you’ll: /p ul li Lead the end-to-end architecture and delivery of key observability platform components, with a focus on reliability, s",
+   "salaryText": "",
+   "lpa": null,
+   "inIndia": false,
+   "globalRemote": true,
+   "score": 57
+  },
+  {
+   "title": "Software Engineer, (P2)",
+   "company": "Twilio",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8131089",
+   "source": "Greenhouse",
+   "board": "twilio",
+   "region": "Remote - US",
+   "posted": "2026-12-17",
+   "tags": [
+    "TP2EG5102-1"
+   ],
+   "snippet": "div class= content-intro p strong Who we are nbsp; /strong /p p At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to a class= c-link href= https://customers.twilio.com/ target= _blank data",
+   "full": "div class= content-intro p strong Who we are nbsp; /strong /p p At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to a class= c-link href= https://customers.twilio.com/ target= _blank data-stringify-link= https://customers.twilio.com/ data-sk= tooltip_parent nbsp;hundreds of thousands of businesses nbsp; /a and empower millions of developers worldwide to craft personalized customer experiences. /p p Our dedication to a class= c-link href= https://www.twilio.com/en-us/blog/open-work target= _blank data-stringify-link= https://www.twilio.com/en-us/blog/open-work data-sk= tooltip_parent remote-first work /a , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands. br span style= color: rgb(255, 255, 255); . /span /p p strong Hiring and how we work /strong /p p We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions! nbsp; /p p Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings. br span style= color: rgb(255, 255, 255); . /span strong /strong /p /div p strong See yourself at Twilio /strong /p p Join the team as Twilio s next Software Engineer for Stytch, where you ll shape the next generation of identity products. /p p strong About the job /strong /p p This position is needed to help build and scale Stytch’s core product as we bring Stytch capabilities to Twilio’s full customer base, delivering secure, developer-first identity experiences. /p p Join the Stytch team at Twilio to shape the next generation of identity products. You’ll build backend systems that power authentication, authorization, and emerging agentic and non-human identity use cases. You’ll partner closely with product and engineering leadershp to design and deliver high-impact, customer-facing features, and evolve our platform for Twilio scale. This is a rare chance to operate like a startup within Twilio: you’ll work in a high-ownership environment with startup speed, backed by Twilio’s reach and scale. /p p strong Responsibilities /strong /p p In this role, you’ll: /p ul li Build backend product capabilities for Stytch’s identity platform on Twilio—shipping new API surfaces and core authentication flows, including agentic and non-human identity use cases. /li li Partner with Product and Engineering leadership to set direction, translate customer needs into product capabilities, and deliver high-impact roadmap features. /li li Collaborate across Twilio and Stytch teams to align on architecture, integrate platform capabilities, and ",
    "salaryText": "",
    "lpa": null,
    "inIndia": false,
@@ -1895,25 +1937,6 @@
    "score": 57
   },
   {
-   "title": "Software Engineer, (P2)",
-   "company": "Twilio",
-   "url": "https://job-boards.greenhouse.io/twilio/jobs/8131089",
-   "source": "Greenhouse",
-   "board": "twilio",
-   "region": "Remote - US",
-   "posted": "2026-12-09",
-   "tags": [
-    "TP2EG5102-1"
-   ],
-   "snippet": "div class= content-intro p strong Who we are nbsp; /strong /p p At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to a class= c-link href= https://customers.twilio.com/ target= _blank data",
-   "full": "div class= content-intro p strong Who we are nbsp; /strong /p p At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to a class= c-link href= https://customers.twilio.com/ target= _blank data-stringify-link= https://customers.twilio.com/ data-sk= tooltip_parent nbsp;hundreds of thousands of businesses nbsp; /a and empower millions of developers worldwide to craft personalized customer experiences. /p p Our dedication to a class= c-link href= https://www.twilio.com/en-us/blog/open-work target= _blank data-stringify-link= https://www.twilio.com/en-us/blog/open-work data-sk= tooltip_parent remote-first work /a , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands. br span style= color: rgb(255, 255, 255); . /span /p p strong Hiring and how we work /strong /p p We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions! nbsp; /p p Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings. br span style= color: rgb(255, 255, 255); . /span strong /strong /p /div p strong See yourself at Twilio /strong /p p Join the team as Twilio s next Software Engineer for Stytch, where you ll shape the next generation of identity products. /p p strong About the job /strong /p p This position is needed to help build and scale Stytch’s core product as we bring Stytch capabilities to Twilio’s full customer base, delivering secure, developer-first identity experiences. /p p Join the Stytch team at Twilio to shape the next generation of identity products. You’ll build backend systems that power authentication, authorization, and emerging agentic and non-human identity use cases. You’ll partner closely with product and engineering leadershp to design and deliver high-impact, customer-facing features, and evolve our platform for Twilio scale. This is a rare chance to operate like a startup within Twilio: you’ll work in a high-ownership environment with startup speed, backed by Twilio’s reach and scale. /p p strong Responsibilities /strong /p p In this role, you’ll: /p ul li Build backend product capabilities for Stytch’s identity platform on Twilio—shipping new API surfaces and core authentication flows, including agentic and non-human identity use cases. /li li Partner with Product and Engineering leadership to set direction, translate customer needs into product capabilities, and deliver high-impact roadmap features. /li li Collaborate across Twilio and Stytch teams to align on architecture, integrate platform capabilities, and ",
-   "salaryText": "",
-   "lpa": null,
-   "inIndia": false,
-   "globalRemote": true,
-   "score": 57
-  },
-  {
    "title": "Software Engineer II, Fullstack (Capital Orchestration)",
    "company": "Affirm",
    "url": "https://job-boards.greenhouse.io/affirm/jobs/7749755003",
@@ -1954,10 +1977,10 @@
   {
    "title": "Site Reliability Engineer - Platform Reliability",
    "company": "Elastic",
-   "url": "https://jobs.elastic.co/jobs?gh_jid=8176967&gh_jid=8176967",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8232037&gh_jid=8232037",
    "source": "Greenhouse",
    "board": "elastic",
-   "region": "Spain",
+   "region": "Ireland",
    "posted": "2026-12-08",
    "tags": [
     "2026-09-03",
@@ -1965,30 +1988,6 @@
    ],
    "snippet": "div class= content-intro p Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of",
    "full": "div class= content-intro p Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data — securing and protecting private information more effectively — Elastic’s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI. /p /div p /p div class= public-DraftStyleDefault-block public-DraftStyleDefault-ltr data-offset-key= fd2rk-0-0 strong span data-offset-key= fd2rk-0-0 span data-text= true What Is the Role /span /span /strong /div div class= public-DraftStyleDefault-block public-DraftStyleDefault-ltr data-offset-key= fd2rk-0-0 nbsp; /div div class= p data-block= true data-editor= 59q5f data-offset-key= 2fumc-0-0 div class= public-DraftStyleDefault-block public-DraftStyleDefault-ltr data-offset-key= 2fumc-0-0 span data-offset-key= 2fumc-0-0 span data-text= true Platform Infrastructure provides the infrastructure, tooling, processes and services that more than a thousand Elastic engineers /span /span span id= popover-trigger-:r2f: class= chakra-text css-8zk7oi span data-offset-key= 2fumc-1-0 span data-text= true depend /span /span /span span data-offset-key= 2fumc-2-0 span data-text= true on. We are about 110 people across ten teams in three groups: Core Infrastructure, Reliability Engineering, and Engineering Productivity amp; Developer Experience. /span /span span id= popover-trigger-:r2h: class= chakra-text css-bcri66 span data-offset-key= 2fumc-3-0 span data-text= true We run the multi-cloud platform underneath Elastic Cloud Hosted and Serverless, the shared Kubernetes platform other Elastic teams build on, the observability estate that shows Cloud engineers what production is doing, and the release path the whole Elastic Stack ships through. /span /span /span /div div class= public-DraftStyleDefault-block public-DraftStyleDefault-ltr data-offset-key= 2fumc-0-0 nbsp; /div /div div class= p data-block= true data-editor= 59q5f data-offset-key= 9q6tt-0-0 div class= public-DraftStyleDefault-block public-DraftStyleDefault-ltr data-offset-key= 9q6tt-0-0 span data-offset-key= 9q6tt-0-0 span data-text= true As an SRE here, you take an engineering approach to the reliability of distributed systems that run across multiple cloud providers and regions. You write the Go, Python, and Terraform that replaces manual work, you carry the on-call rotation for what your team runs, and you work with engineers developing Cloud-Hosted and Serverless solutions to close the gaps you find. /span /span /div /div div class= p data-block= true data-editor= 59q5f data-offset-key= 5mrbf-0-0 div class= public-DraftStyleDefault-block public-DraftS",
-   "salaryText": "",
-   "lpa": null,
-   "inIndia": false,
-   "globalRemote": false,
-   "score": 56
-  },
-  {
-   "title": "Software Engineer 3, Database Integration and Observability",
-   "company": "MongoDB",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8371679",
-   "source": "Greenhouse",
-   "board": "mongodb",
-   "region": "Cork, Ireland; Dublin, Ireland",
-   "posted": "2026-12-08",
-   "tags": [
-    "10006971",
-    "D22102-Database Interfaces and Architecture",
-    "T10508-Database Integration and Observability",
-    "EMEA",
-    "Professional - IC",
-    "Full-time"
-   ],
-   "snippet": "p At MongoDB we are transforming industries and empowering developers to build amazing apps that people use every day. Join the Database Integration amp; Observability team and be at the forefront of innovation and creativity. /p p We are looking to speak to c",
-   "full": "p At MongoDB we are transforming industries and empowering developers to build amazing apps that people use every day. Join the Database Integration amp; Observability team and be at the forefront of innovation and creativity. /p p We are looking to speak to candidates who are based in Dublin or Cork for our hybrid working model. /p p As a Software Engineer 3 on the Database Integration amp; Observability team, you will contribute to core initiatives across three key areas, with an initial focus on Change Streams: /p ul li Ecosystem Integrations: Seamlessly connect the MongoDB database with key ecosystem products, including Search, Vector Search, Atlas Stream Processing, and Atlas Data Federation /li li Change Data Capture amp; Streaming: Enhance and scale our Change Streams product, enabling real-time event tracking and data synchronization across downstream systems /li li Database Observability: Build advanced diagnostics, query shape statistics, logging systems, and process-level metrics to deliver deep operational insights /li /ul p Our core services are built primarily in modern C++, though prior professional C++ experience is not required if you possess strong systems programming fundamentals. Our testing and automation infrastructure utilizes JavaScript and Python. /p h3 Candidate Profile /h3 ul li 3+ years of experience in data intensive environments /li li Hands-on experience building industrial-strength software /li li Solid computer science fundamentals, with strong competencies in data structures, algorithms, concurrency, and software design/architecture /li li Experience with large code bases /li li B.Sc in Computer Science or similar field, or equivalent practical experience /li li Experience with C++ and developing database systems is a plus; prior professional C++ experience is not required /li li Strong interest in database internals and distributed systems architecture; experience with observability tooling is a plus /li /ul h3 Position Expectations /h3 ul li Enhance and scale our Change Streams product, enabling real-time event tracking and data synchronization across downstream systems /li li Identify, design, implement, test, and support new features related to Change Streams performance and robustness, diagnostics for performance problems, and integration with other products and tools /li li Contribute to ecosystem integrations and database observability initiatives, connecting the MongoDB query engine with key ecosystem products and building diagnostics, query shape statistics, logging, and process-level metrics /li li Work with other engineers to coordinate seamless changes in a feature-rich, large code base /li li Write clean, maintainable, and high-performance C++ code while actively participating in code reviews and design discussions /li li Collaborate cross-functionally with product and engineering peers to deliver robust engineering solutions /li li Contribute to a world-renowned open source database software project",
    "salaryText": "",
    "lpa": null,
    "inIndia": false,
