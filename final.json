@@ -1,52 +1,12 @@
 {
- "generated": "2026-12-22T10:33:13.344Z",
+ "generated": "2026-12-23T10:33:47.126Z",
  "usdInr": 88,
  "counts": {
-  "pool": 9389,
-  "passed": 230,
-  "india": 14
+  "pool": 9312,
+  "passed": 226,
+  "india": 12
  },
  "jobs": [
-  {
-   "title": "Associate SDE",
-   "company": "hevodata",
-   "url": "https://jobs.lever.co/hevodata/4eccaf98-ba19-42ea-b040-e0976d4dadfe",
-   "source": "Lever",
-   "board": "hevodata",
-   "region": "Bangalore, India",
-   "posted": "2026-11-18",
-   "tags": [
-    "Backend",
-    "Full time"
-   ],
-   "snippet": "About Hevo: Hevo is a Series B data infrastructure company with $42M raised. More than 2,000 companies across 40 plus countries use Hevo to move data from more than 150 sources into platforms such as Snowflake and BigQuery. Our customers include DoorDash, Shop",
-   "full": "About Hevo: Hevo is a Series B data infrastructure company with $42M raised. More than 2,000 companies across 40 plus countries use Hevo to move data from more than 150 sources into platforms such as Snowflake and BigQuery. Our customers include DoorDash, Shopify, Pinterest, Postman and Icelandair. Our engineering team is built in India, and so are the decisions. We are not the remote engineering office of a US company. The people building the product are the people deciding what to build. What we are building: We are building an AI system that creates data connectors by itself and keeps them working by itself. No engineer should need to manually build every connector. No engineer should need to come back six months later because the source API changed. Work that traditionally takes weeks or months should take hours. But building a connector is not the hardest part. The real question is: Would you trust this system to run by itself, with nobody watching, for months? That is the job. What you’ll own as Associate SDE at Hevo: Implement SaaS connectors for assigned applications, learning application specific nuances like basic auth and data extraction. Assist in building simple REST API components, focusing on clean implementation and testing. Debug and optimize code for data pipeline efficiency under mentorship. Contribute to feature breakdown, coding, and documentation for smaller tasks. Apply logical thinking to solve integration issues and improve component quality. Build internal tools with AI for business teams to run their functions What you’ll bring to the table: Basic object-oriented programming skills and familiarity with design principles. Exposure to data pipelines or APIs; eagerness to learn concurrency and performance basics. Foundational knowledge of REST APIs (e.g., making calls, handling JSON) – no deep expertise needed. Proficiency in Java/TypeScript/Python, good problem-solving with data structures and algorithms. Strong analytical and logical thinking for real-world challenges. Candidate Persona: Freshers with experience in software development, ideally with internships in integrations or data tools. B Tech in Computer Science or equivalent from a reputed college. Why this role: Very few teams are building autonomous AI systems that operate production infrastructure where being wrong has real consequences. This is not a chatbot. It is infrastructure that has to remain correct, quietly, for months. If that kind of problem excites you, there are not many places working on it this early. You can talk to anyone in the company, including the CEO. What you are trusted with depends on what you can do, not your title.",
-   "salaryText": "",
-   "lpa": null,
-   "inIndia": true,
-   "globalRemote": false,
-   "score": 143
-  },
-  {
-   "title": "SDE I",
-   "company": "hevodata",
-   "url": "https://jobs.lever.co/hevodata/6cbbe304-e065-4711-bf3e-756795d2bc2a",
-   "source": "Lever",
-   "board": "hevodata",
-   "region": "Bangalore, India",
-   "posted": "2026-07-27",
-   "tags": [
-    "Backend",
-    "Full time"
-   ],
-   "snippet": "What you’ll own as SDE I at Hevo: . Implement SaaS connectors for assigned applications, learning application specific nuances like basic auth and data extraction. . Assist in building simple REST API components, focusing on clean implementation and testing. .",
-   "full": "What you’ll own as SDE I at Hevo: . Implement SaaS connectors for assigned applications, learning application specific nuances like basic auth and data extraction. . Assist in building simple REST API components, focusing on clean implementation and testing. . Debug and optimize code for data pipeline efficiency under mentorship. . Contribute to feature breakdown, coding, and documentation for smaller tasks. . Apply logical thinking to solve integration issues and improve component quality. What you’ll bring to the table: . Basic object-oriented programming skills and familiarity with design principles. . Exposure to data pipelines or APIs; eagerness to learn concurrency and performance basics. . Foundational knowledge of REST APIs (e.g., making calls, handling JSON) – no deep expertise needed. . Proficiency in Java/TypeScript/Python, good problem-solving with data structures and algorithms. . Strong analytical and logical thinking for real-world challenges. Candidate Persona: . 0-1 years in software development, ideally with internships in integrations or data tools. . B Tech in Computer Science or equivalent from a reputed college.",
-   "salaryText": "",
-   "lpa": null,
-   "inIndia": true,
-   "globalRemote": false,
-   "score": 143
-  },
   {
    "title": "Platform Engineer, AI Infrastructure",
    "company": "sarvam",
@@ -75,7 +35,7 @@
    "source": "Greenhouse",
    "board": "mongodb",
    "region": "Gurugram",
-   "posted": "2026-12-08",
+   "posted": "2026-12-22",
    "tags": [
     "10015638",
     "D85028-Enterprise Architecture",
@@ -149,33 +109,13 @@
    "score": 113
   },
   {
-   "title": "SDE II",
-   "company": "hevodata",
-   "url": "https://jobs.lever.co/hevodata/53987105-3d28-42b1-9132-3672abcef2aa",
-   "source": "Lever",
-   "board": "hevodata",
-   "region": "Bangalore, India",
-   "posted": "2026-02-18",
-   "tags": [
-    "Backend",
-    "Full time"
-   ],
-   "snippet": "About Hevo (HevoData.com) Hevo is a simple, intuitive, and powerful No-code Data Pipeline platform that enables companies to consolidate data from multiple software for faster analytics. Hevo powers data analytics for 2000+ data-driven companies across multipl",
-   "full": "About Hevo (HevoData.com) Hevo is a simple, intuitive, and powerful No-code Data Pipeline platform that enables companies to consolidate data from multiple software for faster analytics. Hevo powers data analytics for 2000+ data-driven companies across multiple industry verticals including Deliverr, Neo4J, Groww, Marqeta, and Betway. By automating complex data integration tasks, Hevo allows data teams to focus on deriving groundbreaking insights and driving their businesses forward. Hevo’s mission is simple, but bold: Build technology from India, for the world that is simple to adopt and easy to access so that everyone can unlock the potential of data. Based in San Francisco and Bangalore, Hevo has seen exponential growth since its inception. The team has grown by 3X and the customer base has expanded by a staggering 20X in just the last two years. With a total funding of $42 Mil from Sequoia India, Qualgro, and Chiratae Ventures, Hevo is now entering a new phase of hyper-growth. Hevoites are a bunch of thoughtful, helpful problem solvers, who are obsessed with making a difference in the lives of their customers, colleagues and their own individual trajectory. If you are someone who is passionate about redefining the future of technology, then Hevo is the place for you.",
-   "salaryText": "",
-   "lpa": null,
-   "inIndia": true,
-   "globalRemote": false,
-   "score": 107
-  },
-  {
-   "title": "Software Engineer 3",
+   "title": "Software Engineer 3- Atlas Clusters",
    "company": "MongoDB",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8415284",
    "source": "Greenhouse",
    "board": "mongodb",
    "region": "Gurugram",
-   "posted": "2026-12-09",
+   "posted": "2026-12-22",
    "tags": [
     "10016566",
     "D23000-Atlas Core Data Services",
@@ -233,7 +173,7 @@
    "source": "Greenhouse",
    "board": "mongodb",
    "region": "Bengaluru",
-   "posted": "2026-12-10",
+   "posted": "2026-12-22",
    "tags": [
     "10009725",
     "D11330-AMP, APAC Delivery",
@@ -249,6 +189,25 @@
    "inIndia": true,
    "globalRemote": false,
    "score": 93
+  },
+  {
+   "title": "Software Engineer, Delivery : Release",
+   "company": "GitLab",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8916232002",
+   "source": "Greenhouse",
+   "board": "gitlab",
+   "region": "Bangalore, India",
+   "posted": "2026-12-23",
+   "tags": [
+    "n/a"
+   ],
+   "snippet": "div class= content-intro p GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformati",
+   "full": "div class= content-intro p GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. /p p The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. a href= https://www.youtube.com/watch?v=OuZIb5zszQI Co-create the future with us /a as we build technology that transforms how the world develops software. /p p * em Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab. /em /p /div p The Software Delivery Section, part of the Infrastructure Platforms Department, is dedicated to enhancing the safety, reliability, and overall customer experience of GitLab’s complete software delivery process. We aim to provide seamless and efficient delivery of GitLab products across all platforms, including SaaS multi-tenant, self-managed, and SaaS single-tenant environments. Our primary goals are to accelerate delivery cycles, minimize incidents, and ensure high-quality releases that consistently meet and exceed customer expectations. By focusing on these objectives, we aim to improve GitLab’s end-to-end software delivery process, making it more reliable, efficient, and aligned with the needs of our users. /p p strong Responsibilities /strong /p p Backend Engineers with the Software Delivery:Release bring not only a strong background in backend development but also a solid understanding of, or keen interest in, infrastructure and operations. In this role, you will work alongside Site Reliability Engineers (SREs) to enhance release management tooling, infrastructure, and processes. While SREs approach these responsibilities from an operational standpoint, Backend Engineers provide a software development perspective, collaborating closely to deliver efficient and safe solutions for streamlined code delivery across various supported environments. This role is ideal for individuals with a strong coding background who are also comfortable working on infrastructure, automation and operations-related topic",
+   "salaryText": "",
+   "lpa": null,
+   "inIndia": true,
+   "globalRemote": false,
+   "score": 87
   },
   {
    "title": "Software Engineer, Security Platform",
@@ -290,27 +249,6 @@
    "inIndia": true,
    "globalRemote": false,
    "score": 87
-  },
-  {
-   "title": "Platform Engineer - Compute Capacity",
-   "company": "supabase",
-   "url": "https://jobs.ashbyhq.com/supabase/4eb14408-51e6-4c58-812a-3782d5c0b045",
-   "source": "Ashby",
-   "board": "supabase",
-   "region": "Remote, Global",
-   "posted": "2026-09-02",
-   "tags": [
-    "Engineering",
-    "Compute Capacity",
-    "FullTime"
-   ],
-   "snippet": "ABOUT SUPABASE Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and desi",
-   "full": "ABOUT SUPABASE Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. ABOUT THE ROLE We are seeking a platform engineer to join our Compute Capacity team. This team owns the capacity plan that keeps compute supply ahead of demand across every region we operate in — the forecasting, buffer policy, and provisioning systems that make sure a project never runs into a wall it didn't know was there. You'll work on the systems that turn a capacity plan into provisioned reality: reservation acquisition, fleet reconciliation, and the automation that keeps what we've committed to in sync with what we're actually running. You'll help build the metrics and alerting that let capacity problems surface months out, on vendor lead time, rather than at the moment someone needs the room. You'll design, build, and operate systems that are both robust and highly automated — helping us hold the right buffer at the right cost, catch drift before it becomes a shortage, and give every team a single, trustworthy view of how much room we have across the millions of databases we manage. WHAT YOU'LL BE RESPONSIBLE FOR - Help build and maintain the capacity plan that keeps Supabase's compute supply ahead of demand across regions and instance families - Support buffer policy by modeling headroom targets and their cost tradeoffs for review and sign-off - Build and maintain automation that turns the capacity plan into provisioned reality — reservation acquisition and top-up, fleet reconciliation, drift detection between committed and running capacity - Extend our infrastructure as code for capacity-relevant provisioning - Instrument capacity: build and maintain metrics for saturation, reservation coverage, idle buffer, forecast error, and provisioning latency - Build and tune capacity alerting so headroom, quota, and reservation issues surface months out rather than at the moment of impact - Support the demand gate — helping intake large customer commitments, launches, migrations, and new regions so they reach the plan before they reach the fleet - Contribute to mitigation projects: right-sizing, instance-family migrations, autoscaling improvements, workload consolidation - Help drive down compute cost per database through right-sizing, placement, and commitment coverage work - Participate in capacity incident response and post-incident follow-through YOU MIGHT BE A GOOD FIT IF YOU - Have 5+ years across infrastructure engineering, SRE, platform, or capacity engineering, ideally at SaaS or cloud infrastructure scale - Have production software engineering experience — you've owned and operated a service, not just a notebook. Comfortable in modern languages like TypeScript, Python, and Go - Are comfortable working against forecasts and assumptions that are incomplete, and can r",
-   "salaryText": "",
-   "lpa": null,
-   "inIndia": false,
-   "globalRemote": true,
-   "score": 133
   },
   {
    "title": "Distributed Systems Testing Software Engineer, Python / Go",
@@ -378,7 +316,7 @@
    "source": "Greenhouse",
    "board": "gitlab",
    "region": "Remote, United Kingdom",
-   "posted": "2026-12-21",
+   "posted": "2026-12-22",
    "tags": [
     "n/a"
    ],
@@ -580,7 +518,7 @@
    "source": "Greenhouse",
    "board": "gitlab",
    "region": "Remote, United Kingdom",
-   "posted": "2026-12-21",
+   "posted": "2026-12-22",
    "tags": [
     "n/a"
    ],
@@ -679,7 +617,7 @@
    "source": "Greenhouse",
    "board": "gitlab",
    "region": "Remote, United Kingdom",
-   "posted": "2026-12-21",
+   "posted": "2026-12-22",
    "tags": [
     "n/a"
    ],
@@ -752,13 +690,35 @@
    "score": 88
   },
   {
+   "title": "Junior Software Engineer",
+   "company": "Rezifi",
+   "url": "https://himalayas.app/companies/rezifi/jobs/junior-software-engineer?utm_source=api",
+   "source": "Himalayas",
+   "board": "",
+   "region": "United States",
+   "posted": "2026-12-23",
+   "tags": [
+    "Software-Engineer",
+    "Developer",
+    "Software-Developer",
+    "Frontend-Engineer"
+   ],
+   "snippet": "A junior full stack role on a live product: build features in Rezifi's React app, Node API and Postgres database, all in one TypeScript codebase.",
+   "full": "A junior full stack role on a live product: build features in Rezifi's React app, Node API and Postgres database, all in one TypeScript codebase.",
+   "salaryText": "USD 100k–120k",
+   "lpa": 105.6,
+   "inIndia": false,
+   "globalRemote": false,
+   "score": 86
+  },
+  {
    "title": "Backend Engineer, Trusted Agentic Development",
    "company": "GitLab",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8935315002",
    "source": "Greenhouse",
    "board": "gitlab",
    "region": "Remote, Poland",
-   "posted": "2026-12-21",
+   "posted": "2026-12-22",
    "tags": [
     "n/a"
    ],
@@ -777,7 +737,7 @@
    "source": "Greenhouse",
    "board": "gitlab",
    "region": "Remote, Israel",
-   "posted": "2026-12-21",
+   "posted": "2026-12-22",
    "tags": [
     "n/a"
    ],
@@ -796,7 +756,7 @@
    "source": "Greenhouse",
    "board": "gitlab",
    "region": "Remote, Poland",
-   "posted": "2026-12-21",
+   "posted": "2026-12-22",
    "tags": [
     "n/a"
    ],
@@ -826,25 +786,6 @@
    "inIndia": false,
    "globalRemote": true,
    "score": 85
-  },
-  {
-   "title": "Machine Learning Infrastructure Engineer, Safeguards Research",
-   "company": "Anthropic",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5364804008",
-   "source": "Greenhouse",
-   "board": "anthropic",
-   "region": "San Francisco, CA | New York City, NY",
-   "posted": "2026-12-10",
-   "tags": [
-    "On-Site"
-   ],
-   "snippet": "div class= content-intro h2 strong About Anthropic /strong /h2 p Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing gr",
-   "full": "div class= content-intro h2 strong About Anthropic /strong /h2 p Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. /p /div h2 strong About the role /strong /h2 p Anthropic s Safeguards team builds the systems that detect and mitigate misuse of our AI models, from individual policy violations to sophisticated, coordinated attacks. A growing part of that work depends on lightweight detection methods trained on model internals, which let us identify harmful behavior cheaply and at scale. This work feeds directly into Anthropic s Responsible Scaling Policy commitments. /p p We re looking for an engineer to own the infrastructure behind that research. This is the tooling our researchers rely on to run experiments, train detection methods, and select detections for launch. It sits between research and production: researchers depend on it for fast iteration, and our detection systems depend on it for reliable, correct results as our models continue to change. /p p Running machine learning workloads at our scale often requires solving novel systems problems. You ll identify those problems and build the abstractions, pipelines, and tooling that keep the research loop fast as requirements shift underneath you. Strong candidates will have a track record of solving large-scale systems and data problems and will be excited to grow deep machine learning expertise alongside it. /p h2 strong Key responsibilities /strong /h2 ul li Build and scale the infrastructure and data pipelines behind Safeguards machine learning research /li li Own the training, evaluation, and scoring workflows researchers use, with a focus on cutting the time between an idea and a result /li li Design tooling and interfaces, including libraries and command line tools, that researchers can use directly without needing to understand the systems underneath /li li Build correctness and sanity checking into the stack, so results stay trustworthy as models and workloads evolve /li li Take the highest-value research workflows from experiments to reliable, production-grade jobs /li li Improve the throughput, cost, and reliability of large-scale inference and scoring workloads /li li Partner closely with researchers and engineers across Safeguards to understand their workflows, anticipate how their needs will change, and design for that ahead of time /li /ul h2 strong Minimum qualifications /strong /h2 ul li Strong software engineering fundamentals and hands-on coding ability, with proficiency in Python /li li Experience building and operating data-intensive or distributed systems in production /li li Experience building tooling or infrastructure that other engineers or researchers use as a dependency /li li Comfort working across",
-   "salaryText": "",
-   "lpa": null,
-   "inIndia": false,
-   "globalRemote": false,
-   "score": 84
   },
   {
    "title": "Software Engineer I, Backend (Edge Traffic)   ",
@@ -904,6 +845,54 @@
    "inIndia": false,
    "globalRemote": true,
    "score": 83
+  },
+  {
+   "title": "Node.js Engineer",
+   "company": "Rezifi",
+   "url": "https://himalayas.app/companies/rezifi/jobs/node-js-engineer?utm_source=api",
+   "source": "Himalayas",
+   "board": "",
+   "region": "United States",
+   "posted": "2026-12-23",
+   "tags": [
+    "Node.Js-Engineer",
+    "NodeJS-Developer",
+    "Node.Js-Engineering",
+    "Node-Developer",
+    "Backend-Engineer",
+    "Software-Engineer"
+   ],
+   "snippet": "Run the Node. js systems behind Rezifi: the API, the crawler that gathers jobs from company careers sites, job ranking and the resume pipeline.",
+   "full": "Run the Node. js systems behind Rezifi: the API, the crawler that gathers jobs from company careers sites, job ranking and the resume pipeline.",
+   "salaryText": "USD 150k–180k",
+   "lpa": 158.4,
+   "inIndia": false,
+   "globalRemote": false,
+   "score": 82
+  },
+  {
+   "title": "Junior Backend Developer",
+   "company": "Rezifi",
+   "url": "https://himalayas.app/companies/rezifi/jobs/junior-backend-developer?utm_source=api",
+   "source": "Himalayas",
+   "board": "",
+   "region": "United States",
+   "posted": "2026-12-23",
+   "tags": [
+    "Backend-Engineer",
+    "Junior-Backend-Software-Engineer",
+    "Backend-Web-Developer",
+    "Java-Backend-Developer",
+    "Fintech-Backend-Developer",
+    "Java-Backend-Engineer"
+   ],
+   "snippet": "A junior backend role under a live product: build Rezifi's Node API, help run the crawler that gathers jobs, and work on the resume pipeline.",
+   "full": "A junior backend role under a live product: build Rezifi's Node API, help run the crawler that gathers jobs, and work on the resume pipeline.",
+   "salaryText": "USD 100k–120k",
+   "lpa": 105.6,
+   "inIndia": false,
+   "globalRemote": false,
+   "score": 82
   },
   {
    "title": "Backend Software Engineer - Response Ops (Application Experience)",
@@ -989,6 +978,27 @@
    "score": 82
   },
   {
+   "title": "FinOps Data Engineer ",
+   "company": "supabase",
+   "url": "https://jobs.ashbyhq.com/supabase/73ddf93b-fe0c-455d-ba27-cdde0d3fb94f",
+   "source": "Ashby",
+   "board": "supabase",
+   "region": "Remote, Global",
+   "posted": "2026-10-14",
+   "tags": [
+    "Engineering",
+    "FinOps",
+    "FullTime"
+   ],
+   "snippet": "About the Role We're looking for a FinOps Data Engineer to help drive cost optimization and cloud financial governance across our AWS infrastructure and GCP footprint. You'll work cross-functionally with Engineering, Finance, and Product to find and ship savin",
+   "full": "About the Role We're looking for a FinOps Data Engineer to help drive cost optimization and cloud financial governance across our AWS infrastructure and GCP footprint. You'll work cross-functionally with Engineering, Finance, and Product to find and ship savings, build the tooling necessary to maximize efficiency of every dollar spent in the cloud, and cultivate a culture of cost awareness across engineering teams. This role owns the data side of that mission: the models, pipelines, and analysis that make cost, usage, and margin numbers trustworthy across the company. This is a hands-on engineering role, not an analyst seat. You'll do the schlep work other teams don't have time for, digging into a bucket's access pattern, writing the dbt model or Python pipeline that ships the fix, building the cost-vs-revenue mart that answers a margin question once instead of every time, and chasing a number until it reconciles. Strong communication matters as much as technical depth, you'll regularly explain a savings case or a data model's implications to an engineering team, a finance stakeholder, and a leadership audience in the same week. What You'll Be Responsible For In this role, you'll: - Find and ship savings across AWS and GCP: Analyze billing, usage, and cost trends to identify opportunities, rightsizing, storage lifecycle policies, data transfer, and spot/auto-scaling. Take ideas from identification through to a realized dollar figure, not just a recommendation. - Build and maintain the FinOps data pipeline: Design and run the BigQuery/dbt models that turn raw billing and usage data (CUR, Storage Lens) into reconciled, trustworthy mart tables, the foundation everything else in FinOps is built on. - Build cost-vs-revenue and customer segmentation models: Model unit economics and margin by product line and customer segment, and extend coverage as new products and segments come online. - Apply data science to cost and usage data: Build forecasting models, detect anomalies statistically rather than by threshold alone, and quantify savings opportunities (e.g. storage lifecycle, request-cost patterns) with rigor a spreadsheet can't match. - Build and maintain cost attribution: Tagging policies, cost allocation, and chargeback/showback so engineering teams can see and own their own spend. This is foundational work other savings work depends on. - Automate cost governance: Build automated cost reporting, anomaly detection, and alerting. Write the scripts and infrastructure-as-code (Python, Terraform, Lambda) that enforce cost policy rather than relying on manual review. - Partner with engineering on architecture decisions: Bring cost into the room early, cost-efficiencies are cheaper to get right at design than to retrofit. - Work with Finance on forecasting and reporting: Support budget tracking and financial KPIs; build dashboards and self-serve analytics engineering and finance can both read. You Might Be a Good Fit If You - Have strong AWS expertise an",
+   "salaryText": "",
+   "lpa": null,
+   "inIndia": false,
+   "globalRemote": true,
+   "score": 79
+  },
+  {
    "title": "Software Engineer (L2)",
    "company": "Twilio",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8476924",
@@ -1052,6 +1062,30 @@
    "score": 76
   },
   {
+   "title": "Software Engineer 3, Atlas Agent Engine",
+   "company": "MongoDB",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8366703",
+   "source": "Greenhouse",
+   "board": "mongodb",
+   "region": "New York City",
+   "posted": "2026-12-22",
+   "tags": [
+    "10017300",
+    "D23140-Magenta",
+    "T10512-Magenta",
+    "North America",
+    "Professional - IC",
+    "Full-time"
+   ],
+   "snippet": "p Atlas Agent Engine is an agent development platform built on Atlas. It lets enterprises build, deploy, and govern AI agents in production on top of their real-time operational data. Many agents stall between demo and production because of gaps in memory, gov",
+   "full": "p Atlas Agent Engine is an agent development platform built on Atlas. It lets enterprises build, deploy, and govern AI agents in production on top of their real-time operational data. Many agents stall between demo and production because of gaps in memory, governance, and security. Agent Engine addresses these natively, as one foundation for execution, memory, and governance, instead of a stack of separate tools. /p p We are seeking a Software Engineer to join the Atlas Agent Engine team to build and scale the core of this platform. You will work on the developer CLI, SDKs, and distributed systems that run agents reliably at scale: the runtime, memory, retrieval, identity, and governance layers. You’ll take on challenging, high-visibility projects that improve the performance, scalability, and reliability of a new product. MongoDB engineering teams pride themselves on building high-quality software and living our cultural values every day. We value intellectual curiosity and honesty, and building together in an environment that prioritizes collaboration over competition. /p p We are looking to speak to candidates who are based in New York City for our hybrid working model. /p h3 strong Position Expectations /strong /h3 ul li Work closely with research, product management, product engineering, product design, peers as well as other teams within the company to implement the first version and future evolution of the service nbsp; /li li Design, build and deliver well-tested core pieces of the platform in collaboration with other vested parties /li li Contribute to shaping architecture, code reviews and development practices, developer experience as the teams and product grow nbsp; /li li Mentor fellow engineers and assume ownership and accountability of projects /li /ul h3 strong Qualifications /strong /h3 ul li Strong background in building core components for high scale compute and data distributed systems /li li 3+ years experience of building distributed systems, and/or foundational cloud services at scale and an interest in working with Go, Python, and Typescript /li li Proven success in designing, writing, testing, debugging, performance tuning, possessing a strong grip on the foundational materials of computer science and maintaining distributed and/or highly concurrent software systems in large, long-lived code bases /li li Track record of identifying problems, implementing solutions and delivering complex projects in distributed systems or databases /li li Good verbal and written technical communication skills, desire to collaborate with colleagues /li li Bonus: Experience with AI frameworks and tools, open standards such as MCP, A2A, multi-tenant security, enterprise authentication and identity management. /li li Eager to learn, with a strong technical background /li /ul h3 About MongoDB /h3 p MongoDB is built for change, empowering our customers and our people to innovate at the speed of the market. We have redefined the data platform for",
+   "salaryText": "",
+   "lpa": null,
+   "inIndia": false,
+   "globalRemote": false,
+   "score": 70
+  },
+  {
    "title": "Software Engineer, Enterprise AI",
    "company": "Scale AI",
    "url": "https://job-boards.greenhouse.io/scaleai/jobs/4513943005",
@@ -1064,30 +1098,6 @@
    ],
    "snippet": "p Scale GP (Scale Generative AI Platform) is an enterprise-grade Generative AI platform that provides APIs for knowledge retrieval, inference, evaluation, and more. We are looking for a strong engineer to join our team and help us build and scale our product i",
    "full": "p Scale GP (Scale Generative AI Platform) is an enterprise-grade Generative AI platform that provides APIs for knowledge retrieval, inference, evaluation, and more. We are looking for a strong engineer to join our team and help us build and scale our product in a fast-paced environment. The ideal candidate will have a strong understanding of software engineering principles and practices, as well as experience with large-scale distributed systems. You will be responsible for owning large new areas within our product, working across backend, frontend, and interacting with LLMs and ML models. You will solve hard engineering problems in scalability and reliability. /p p strong You will: /strong /p ul li Own large new areas within our product /li li Work across backend, frontend, and interacting with LLMs and ML models /li li Deliver experiments at a high velocity and level of quality to engage our customers /li li Work across the entire product lifecycle from conceptualization through production /li li Be able, and willing, to multi-task and learn new technologies quickly /li /ul p strong Ideally you d have: /strong /p ul li 4+ years of full-time engineering experience, post-graduation /li li Experience scaling products at hyper growth startups /li li Experience tinkering with or productizing LLMs, vector databases, and the other latest AI technologies /li li Proficient in Python or Javascript/Typescript, and SQL /li li Experience with Kubernetes /li li Experience with major cloud providers (AWS, Azure, GCP) /li /ul p Scale is known for its talent density, but it’s not just about raw intelligence. It’s about being a great teammate, caring deeply about the work, and driving real impact. We want to hire people who take pride in what they build and are energized to collaborate with like-minded peers. /p div class= content-pay-transparency div class= pay-input div class= description p em Compensation packages at Scale for eligible roles include base salary, equity, and benefits. The range displayed on each job posting reflects the minimum and maximum target for new hire salaries for the position and may be inclusive of several career levels at Scale; it will be determined during the interview process based on work location and additional factors, including job-related skills, experience, qualifications, interview performance, and relevant education or training. Scale employees in eligible roles are also granted equity based compensation, subject to Board of Director approval. Your recruiter can share more about the specific salary range for your preferred location during the hiring process, and confirm whether the hired role will be eligible for equity grant. You ll also receive benefits including, but not limited to: comprehensive health, dental and vision coverage, retirement benefits, a learning and development stipend, and generous PTO. Additionally, this role may be eligible for additional benefits such as a commuter stipend. /em /p /div div class= ",
-   "salaryText": "",
-   "lpa": null,
-   "inIndia": false,
-   "globalRemote": false,
-   "score": 70
-  },
-  {
-   "title": "Software Engineer 3, Atlas Agent Engine",
-   "company": "MongoDB",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8366703",
-   "source": "Greenhouse",
-   "board": "mongodb",
-   "region": "New York City",
-   "posted": "2026-12-18",
-   "tags": [
-    "10017300",
-    "D23140-Magenta",
-    "T10512-Magenta",
-    "North America",
-    "Professional - IC",
-    "Full-time"
-   ],
-   "snippet": "p Atlas Agent Engine is an agent development platform built on Atlas. It lets enterprises build, deploy, and govern AI agents in production on top of their real-time operational data. Many agents stall between demo and production because of gaps in memory, gov",
-   "full": "p Atlas Agent Engine is an agent development platform built on Atlas. It lets enterprises build, deploy, and govern AI agents in production on top of their real-time operational data. Many agents stall between demo and production because of gaps in memory, governance, and security. Agent Engine addresses these natively, as one foundation for execution, memory, and governance, instead of a stack of separate tools. /p p We are seeking a Software Engineer to join the Atlas Agent Engine team to build and scale the core of this platform. You will work on the developer CLI, SDKs, and distributed systems that run agents reliably at scale: the runtime, memory, retrieval, identity, and governance layers. You’ll take on challenging, high-visibility projects that improve the performance, scalability, and reliability of a new product. MongoDB engineering teams pride themselves on building high-quality software and living our cultural values every day. We value intellectual curiosity and honesty, and building together in an environment that prioritizes collaboration over competition. /p p We are looking to speak to candidates who are based in New York City for our hybrid working model. /p h3 strong Position Expectations /strong /h3 ul li Work closely with research, product management, product engineering, product design, peers as well as other teams within the company to implement the first version and future evolution of the service nbsp; /li li Design, build and deliver well-tested core pieces of the platform in collaboration with other vested parties /li li Contribute to shaping architecture, code reviews and development practices, developer experience as the teams and product grow nbsp; /li li Mentor fellow engineers and assume ownership and accountability of projects /li /ul h3 strong Qualifications /strong /h3 ul li Strong background in building core components for high scale compute and data distributed systems /li li 3+ years experience of building distributed systems, and/or foundational cloud services at scale and an interest in working with Go, Python, and Typescript /li li Proven success in designing, writing, testing, debugging, performance tuning, possessing a strong grip on the foundational materials of computer science and maintaining distributed and/or highly concurrent software systems in large, long-lived code bases /li li Track record of identifying problems, implementing solutions and delivering complex projects in distributed systems or databases /li li Good verbal and written technical communication skills, desire to collaborate with colleagues /li li Bonus: Experience with AI frameworks and tools, open standards such as MCP, A2A, multi-tenant security, enterprise authentication and identity management. /li li Eager to learn, with a strong technical background /li /ul h3 About MongoDB /h3 p MongoDB is built for change, empowering our customers and our people to innovate at the speed of the market. We have redefined the data platform for",
    "salaryText": "",
    "lpa": null,
    "inIndia": false,
@@ -1232,6 +1242,27 @@
    "score": 69
   },
   {
+   "title": "Cloud and Platform Engineer",
+   "company": "SwissPeak Partners GmbH",
+   "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/cloud-and-platform-engineer-zurich-360577",
+   "source": "Arbeitnow",
+   "board": "",
+   "region": "Zurich, Zürich, Switzerland",
+   "posted": "2026-12-23",
+   "tags": [
+    "Infrastructure & DevOps",
+    "Experienced",
+    "contract"
+   ],
+   "snippet": "For a renowned Swiss bank in Zurich, we are looking for an experienced cloud and platform engineer. You will provision and run platform services as code, depending on the team, with a focus on Entra ID automation, a data platform on Azure or a Kafka platform o",
+   "full": "For a renowned Swiss bank in Zurich, we are looking for an experienced cloud and platform engineer. You will provision and run platform services as code, depending on the team, with a focus on Entra ID automation, a data platform on Azure or a Kafka platform on Kubernetes. Your tasks Provision platform services with in",
+   "salaryText": "",
+   "lpa": null,
+   "inIndia": false,
+   "globalRemote": false,
+   "score": 68
+  },
+  {
    "title": "Software Engineer — Engineering Systems, Continuous Integration",
    "company": "snowflake",
    "url": "https://jobs.ashbyhq.com/snowflake/588be0e2-889d-4324-a72a-48fc0b1d9594",
@@ -1335,6 +1366,30 @@
    "inIndia": false,
    "globalRemote": false,
    "score": 68
+  },
+  {
+   "title": "Software Engineer",
+   "company": "Rezifi",
+   "url": "https://himalayas.app/companies/rezifi/jobs/software-engineer?utm_source=api",
+   "source": "Himalayas",
+   "board": "",
+   "region": "United States",
+   "posted": "2026-12-23",
+   "tags": [
+    "Software-Engineer",
+    "Software-Engineer-Developer",
+    "Software-Developer",
+    "IT-Software-Engineer",
+    "Software-Engineer-C++",
+    "Engineering-Software-Developer"
+   ],
+   "snippet": "Build Rezifi from the database to the screen: the React app job seekers open every day, the Node API and the Postgres beneath it, all in TypeScript.",
+   "full": "Build Rezifi from the database to the screen: the React app job seekers open every day, the Node API and the Postgres beneath it, all in TypeScript.",
+   "salaryText": "USD 150k–180k",
+   "lpa": 158.4,
+   "inIndia": false,
+   "globalRemote": false,
+   "score": 66
   },
   {
    "title": "Senio Software Engineer",
@@ -1565,7 +1620,7 @@
    "source": "Greenhouse",
    "board": "mongodb",
    "region": "New York City",
-   "posted": "2026-12-18",
+   "posted": "2026-12-22",
    "tags": [
     "10017168",
     "D23030-Observability & Adoption Engineering",
@@ -1581,6 +1636,54 @@
    "inIndia": false,
    "globalRemote": false,
    "score": 60
+  },
+  {
+   "title": "Software Engineer 2",
+   "company": "MongoDB",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=7613695",
+   "source": "Greenhouse",
+   "board": "mongodb",
+   "region": "Dublin",
+   "posted": "2026-12-22",
+   "tags": [
+    "N/A",
+    "D20000-Office of the CTO",
+    "T10084-Office of the CTO",
+    "EMEA",
+    "Professional - IC",
+    "Full-time"
+   ],
+   "snippet": "p We are seeking passionate and driven individuals with a strong foundation in computer science to join our team. In this role, you ll have the opportunity to design, build, and test software that enhances MongoDB products while solving complex technical chall",
+   "full": "p We are seeking passionate and driven individuals with a strong foundation in computer science to join our team. In this role, you ll have the opportunity to design, build, and test software that enhances MongoDB products while solving complex technical challenges. You’ll collaborate with cross-functional teams, balance innovation with delivery, and contribute to features that empower our global community of users. Join us in a supportive and inclusive environment that values your unique perspective and fuels your growth. /p p We are looking to speak to candidates who are based in Dublin for our hybrid working model. /p h3 strong What we are looking for in you /strong /h3 ul li In the process of receiving or having received a Bachelor’s or Master’s degree in Computer Science, Computer Engineering, or a related field /li li Recent graduates (including Summer 2026) or professionals with up to 18 months of experience. /li li Have a foundation in computer science theory, with competencies in data structures, algorithms, and software design /li li Proficient in one of our commonly used languages which include C++, Go, Ruby, Python, Java, Javascript, Node.js, or comparable high level programming languages /li li Experience writing and testing software whether as part of an internship, in a personal project, in a coding competition, or for research /li /ul h3 strong What you ll find at MongoDB /strong /h3 ul li Writing and testing software in commonly used high level programming languages, such as C++, Go, Ruby, Python, Java, Javascript, Node.js /li li Identifying, designing, testing, and supporting new features in MongoDB products, particularly utilizing competencies in data structures, algorithms, and software design /li li Leading software projects that help users maintain and understand their MongoDB deployments /li li Solving problems with context in mind, balancing the needs of the team with the desire to get to the bottom of issues /li li Maintaining a balance between delivering software and performing research and development /li li Working closely with cross functional teams to create end user features that deliver quality software to our clients /li li A fun community of fellow New Grads to attend social events, hangouts, and games nights /li li Membership within our Employee Resource Groups where you can gain mentorship and learning opportunities from employees with a shared background or common identity /li li A workplace culture where you are encouraged to bring your whole self to work - we believe that Embracing the Power of Differences is the best way to broaden our own perspectives and foster innovation /li /ul h3 strong About Us /strong /h3 p MongoDB is built for change, empowering our customers and our people to innovate at the speed of the market. We have redefined the data platform for the AI era, enabling builders to create, transform, and disrupt industries with software. MongoDB’s unified data platform, the most widely available,",
+   "salaryText": "",
+   "lpa": null,
+   "inIndia": false,
+   "globalRemote": false,
+   "score": 58
+  },
+  {
+   "title": "Software Engineer 3, Agentic Integrations",
+   "company": "MongoDB",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8348102",
+   "source": "Greenhouse",
+   "board": "mongodb",
+   "region": "New York City",
+   "posted": "2026-12-22",
+   "tags": [
+    "10010325",
+    "D22001-App Modernization ENG",
+    "T10339-Modernization ENG",
+    "North America",
+    "Professional - IC",
+    "Full-time"
+   ],
+   "snippet": "p MongoDB’s Application Modernization Platform (AMP) helps organizations modernize legacy applications and move their workloads and associated data from relational databases to MongoDB. Our customers need a dependable way to bring analysis, transformation, tes",
+   "full": "p MongoDB’s Application Modernization Platform (AMP) helps organizations modernize legacy applications and move their workloads and associated data from relational databases to MongoDB. Our customers need a dependable way to bring analysis, transformation, testing, and migration capabilities into their modernization workflows. /p p The Agentic Integrations team builds the interfaces that let AMP capabilities be discovered, invoked, and orchestrated from AI agents and development environments. We expose product services through consistent, well-specified tool and API surfaces, keep authentication and execution context correct across every boundary, and make each integration observable and safe to operate. Our work is what makes AMP usable from the assistants and coding agents our customers already run. /p p We are looking for a Software Engineer 3 to build and operate these integrations. You will design tool and API surfaces for AMP services, implement them end to end, and work with product and platform engineers so that they behave predictably when a model calls them. Your impact will be measured by how reliably agents and developers can invoke AMP capabilities, and by how much integration work your components remove for other teams. /p p We are looking to speak to candidates who are based in New York City for our hybrid working model. /p h3 What you will do /h3 ul li Design and implement agent and developer facing integrations for AMP services, including tool definitions, API clients, and the adapters between them /li li Define clear input and output contracts for each integration, including validation, error semantics, and behavior when a call is malformed or only partially succeeds /li li Propagate authentication, authorization, and tenant context across integration boundaries so that agent-invoked calls carry no more privilege than the user they act for /li li Build the instrumentation needed to observe agent-driven traffic, including structured logs, traces, latency and failure metrics, and actionable diagnostics /li li Write production-quality code and the unit, integration, and end-to-end tests that demonstrate correctness, including tests for nondeterministic model behavior /li li Diagnose failures that span service, tool, and model boundaries, and drive them to root cause /li li Contribute integrations to shared SDKs, command-line tools, and agent frameworks used by other teams /li li Collaborate with product managers, platform engineers, and partner teams on scoped initiatives, and break work into incremental deliverables /li li Participate in code reviews, design reviews, and technical discussions that raise the quality of the team’s work /li li Interview candidates and mentor engineers and interns /li /ul h3 What you bring /h3 p Required /p ul li At least four years of experience building and operating production software services /li li Proficiency in a backend language such as Python, Go, Java, or TypeScript, with the judgment to wo",
+   "salaryText": "",
+   "lpa": null,
+   "inIndia": false,
+   "globalRemote": false,
+   "score": 58
   },
   {
    "title": "Forward Deployed Engineer - full Stack",
@@ -1621,30 +1724,6 @@
    "score": 58
   },
   {
-   "title": "Software Engineer 3, Agentic Integrations",
-   "company": "MongoDB",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8406857",
-   "source": "Greenhouse",
-   "board": "mongodb",
-   "region": "Ontario",
-   "posted": "2026-12-18",
-   "tags": [
-    "10010325",
-    "D22001-App Modernization ENG",
-    "T10339-Modernization ENG",
-    "North America",
-    "Professional - IC",
-    "Full-time"
-   ],
-   "snippet": "p MongoDB’s Application Modernization Platform (AMP) helps organizations modernize legacy applications and move their workloads and associated data from relational databases to MongoDB. Our customers need a dependable way to bring analysis, transformation, tes",
-   "full": "p MongoDB’s Application Modernization Platform (AMP) helps organizations modernize legacy applications and move their workloads and associated data from relational databases to MongoDB. Our customers need a dependable way to bring analysis, transformation, testing, and migration capabilities into their modernization workflows. /p p The Agentic Integrations team builds the interfaces that let AMP capabilities be discovered, invoked, and orchestrated from AI agents and development environments. We expose product services through consistent, well-specified tool and API surfaces, keep authentication and execution context correct across every boundary, and make each integration observable and safe to operate. Our work is what makes AMP usable from the assistants and coding agents our customers already run. /p p We are looking for a Software Engineer 3 to build and operate these integrations. You will design tool and API surfaces for AMP services, implement them end to end, and work with product and platform engineers so that they behave predictably when a model calls them. Your impact will be measured by how reliably agents and developers can invoke AMP capabilities, and by how much integration work your components remove for other teams. /p p This role will be based remotely in Canada. nbsp; /p h3 What you will do /h3 ul li Design and implement agent and developer facing integrations for AMP services, including tool definitions, API clients, and the adapters between them /li li Define clear input and output contracts for each integration, including validation, error semantics, and behavior when a call is malformed or only partially succeeds /li li Propagate authentication, authorization, and tenant context across integration boundaries so that agent-invoked calls carry no more privilege than the user they act for /li li Build the instrumentation needed to observe agent-driven traffic, including structured logs, traces, latency and failure metrics, and actionable diagnostics /li li Write production-quality code and the unit, integration, and end-to-end tests that demonstrate correctness, including tests for nondeterministic model behavior /li li Diagnose failures that span service, tool, and model boundaries, and drive them to root cause /li li Contribute integrations to shared SDKs, command-line tools, and agent frameworks used by other teams /li li Collaborate with product managers, platform engineers, and partner teams on scoped initiatives, and break work into incremental deliverables /li li Participate in code reviews, design reviews, and technical discussions that raise the quality of the team’s work /li li Interview candidates and mentor engineers and interns /li /ul h3 What you bring /h3 p Required /p ul li At least four years of experience building and operating production software services /li li Proficiency in a backend language such as Python, Go, Java, or TypeScript, with the judgment to work effectively in more than one /li li Experience",
-   "salaryText": "",
-   "lpa": null,
-   "inIndia": false,
-   "globalRemote": false,
-   "score": 58
-  },
-  {
    "title": "Software Engineer I, Session Replay - Product Engineering",
    "company": "amplitude",
    "url": "https://jobs.ashbyhq.com/amplitude/7b701a7d-c084-4688-9952-ae69981ab9bc",
@@ -1659,30 +1738,6 @@
    ],
    "snippet": "Amplitude is the leading AI analytics platform, helping over 5,200 customers—including Atlassian, Burger King, NBCUniversal, and Square—build better products and digital experiences. With powerful AI Agents embedded across our platform, teams can analyze, test",
    "full": "Amplitude is the leading AI analytics platform, helping over 5,200 customers—including Atlassian, Burger King, NBCUniversal, and Square—build better products and digital experiences. With powerful AI Agents embedded across our platform, teams can analyze, test, and optimize user experiences faster than ever. Ranked #1 across multiple categories in G2’s Winter 2026 Report, Amplitude is the best-in-class solution for product, data, and marketing teams. Learn more at amplitude.com http://amplitude.com. As an organization, we deliver for our customers by living our values. We operate from a place of humility, take ownership of problems and successes, approach challenges with a growth mindset, and put our customers at the center of everything we do. ABOUT THE ROLE We’re looking for an early-career software engineer to help build and improve the Session Replay product. You’ll work closely with experienced engineers, product managers, and designers on customer-facing features across the replay player, session list, timelines, search, and AI-powered experiences. This role is a strong opportunity to learn how reliable, high-scale product experiences are built while contributing to technology that helps companies understand and improve their products. WHAT YOU’LL DO - Break down product and technical problems into small, testable tasks. - Build and ship improvements to the replay player, session list, timelines, filters, and navigation. - Improve loading performance, playback fidelity, empty states, and error recovery. - Contribute to replay search, summaries, moments, and AI-assisted investigation workflows. - Help expose meaningful replay moments with precise timestamps and links back to the original evidence. - Write readable, maintainable, and well-tested code. - Investigate customer issues, reproduce bugs, and verify fixes. - Participate in code reviews, technical discussions, testing, and team rituals. - Learn from feedback and gradually take ownership of larger features. WHAT WE’RE LOOKING FOR - Early-career software engineering experience through internships, co-ops, school projects, or equivalent experience. - Experience programming in at least one modern language. - Familiarity with web development, backend services, or data systems. - Ability to learn quickly and ask for help when blocked. - Care for quality, usability, and customer outcomes. - Clear communication and a collaborative approach. - A degree in computer science, engineering, or a related field, or equivalent practical experience. HELPFUL EXPERIENCE - React, TypeScript, Python, or Java. - Browser instrumentation, rrweb, web performance, or developer tools. - Search, embeddings, LLM applications, or AI agents. - Event-based data systems, timelines, or high-volume applications. WHY SESSION REPLAY Session Replay is becoming a core source of ground truth for Amplitude’s analytics and AI products. You’ll help make replay data easier to capture, faster to explore, more reliable to interpre",
-   "salaryText": "",
-   "lpa": null,
-   "inIndia": false,
-   "globalRemote": false,
-   "score": 58
-  },
-  {
-   "title": "Software Engineer 2",
-   "company": "MongoDB",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=7613695",
-   "source": "Greenhouse",
-   "board": "mongodb",
-   "region": "Dublin",
-   "posted": "2026-12-08",
-   "tags": [
-    "N/A",
-    "D20000-Office of the CTO",
-    "T10084-Office of the CTO",
-    "EMEA",
-    "Professional - IC",
-    "Full-time"
-   ],
-   "snippet": "p We are seeking passionate and driven individuals with a strong foundation in computer science to join our team. In this role, you ll have the opportunity to design, build, and test software that enhances MongoDB products while solving complex technical chall",
-   "full": "p We are seeking passionate and driven individuals with a strong foundation in computer science to join our team. In this role, you ll have the opportunity to design, build, and test software that enhances MongoDB products while solving complex technical challenges. You’ll collaborate with cross-functional teams, balance innovation with delivery, and contribute to features that empower our global community of users. Join us in a supportive and inclusive environment that values your unique perspective and fuels your growth. /p p We are looking to speak to candidates who are based in Dublin for our hybrid working model. /p h3 strong What we are looking for in you /strong /h3 ul li In the process of receiving or having received a Bachelor’s or Master’s degree in Computer Science, Computer Engineering, or a related field /li li Recent graduates (including Summer 2026) or professionals with up to 18 months of experience. /li li Have a foundation in computer science theory, with competencies in data structures, algorithms, and software design /li li Proficient in one of our commonly used languages which include C++, Go, Ruby, Python, Java, Javascript, Node.js, or comparable high level programming languages /li li Experience writing and testing software whether as part of an internship, in a personal project, in a coding competition, or for research /li /ul h3 strong What you ll find at MongoDB /strong /h3 ul li Writing and testing software in commonly used high level programming languages, such as C++, Go, Ruby, Python, Java, Javascript, Node.js /li li Identifying, designing, testing, and supporting new features in MongoDB products, particularly utilizing competencies in data structures, algorithms, and software design /li li Leading software projects that help users maintain and understand their MongoDB deployments /li li Solving problems with context in mind, balancing the needs of the team with the desire to get to the bottom of issues /li li Maintaining a balance between delivering software and performing research and development /li li Working closely with cross functional teams to create end user features that deliver quality software to our clients /li li A fun community of fellow New Grads to attend social events, hangouts, and games nights /li li Membership within our Employee Resource Groups where you can gain mentorship and learning opportunities from employees with a shared background or common identity /li li A workplace culture where you are encouraged to bring your whole self to work - we believe that Embracing the Power of Differences is the best way to broaden our own perspectives and foster innovation /li /ul h3 strong About Us /strong /h3 p MongoDB is built for change, empowering our customers and our people to innovate at the speed of the market. We have redefined the data platform for the AI era, enabling builders to create, transform, and disrupt industries with software. MongoDB’s unified data platform, the most widely available,",
    "salaryText": "",
    "lpa": null,
    "inIndia": false,
@@ -1791,7 +1846,7 @@
    "source": "Greenhouse",
    "board": "twilio",
    "region": "Remote - United Kingdom",
-   "posted": "2026-12-21",
+   "posted": "2026-12-22",
    "tags": [
     "TP3EG5163-1"
    ],
@@ -1804,18 +1859,37 @@
    "score": 57
   },
   {
-   "title": "Software Engineer (DevOps Observability)",
+   "title": "Software Engineer, (P2)",
    "company": "Twilio",
-   "url": "https://job-boards.greenhouse.io/twilio/jobs/8108771",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8131089",
    "source": "Greenhouse",
    "board": "twilio",
-   "region": "Remote - Ireland",
-   "posted": "2026-12-18",
+   "region": "Remote - US",
+   "posted": "2026-12-22",
    "tags": [
-    "TP3EG5103-1"
+    "TP2EG5102-1"
    ],
    "snippet": "div class= content-intro p strong Who we are nbsp; /strong /p p At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to a class= c-link href= https://customers.twilio.com/ target= _blank data",
-   "full": "div class= content-intro p strong Who we are nbsp; /strong /p p At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to a class= c-link href= https://customers.twilio.com/ target= _blank data-stringify-link= https://customers.twilio.com/ data-sk= tooltip_parent nbsp;hundreds of thousands of businesses nbsp; /a and empower millions of developers worldwide to craft personalized customer experiences. /p p Our dedication to a class= c-link href= https://www.twilio.com/en-us/blog/open-work target= _blank data-stringify-link= https://www.twilio.com/en-us/blog/open-work data-sk= tooltip_parent remote-first work /a , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands. br span style= color: rgb(255, 255, 255); . /span /p p strong Hiring and how we work /strong /p p We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions! nbsp; /p p Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings. br span style= color: rgb(255, 255, 255); . /span strong /strong /p /div p strong See yourself at Twilio nbsp; /strong /p p Join the team as Twilio s next Software Engineer on our platform engineering observability team. /p p strong About the job /strong /p p This position is needed to help our platform engineering observability team. Twilio is undergoing a large-scale observability transformation—and you can help shape the foundation. Observability is a strategic pillar and a key enabler for faster incident response, deeper customer-centric insights, and more cost-effective platform operations. /p p As a Software Engineer on the Platform Observability team, you’ll play a critical role in re-architecting how telemetry flows and is utilized through Twilio—making it structured, accessible, affordable, and actionable. Over the next 3 years, Twilio is rebuilding nearly every component of our observability platform, from data collection to real-time analytics. You will drive core initiatives that shift Twilio from fragmented tooling and wasteful data sprawl to a unified, OpenTelemetry-first observability stack built for scale. /p p You’ll lead technically and strategically—designing platform components, influencing org-wide architectural decisions, mentoring engineers, and engaging directly with teams across Platform Engineering and R amp;D /p p strong Responsibilities /strong /p p In this role, you’ll: /p ul li Lead the end-to-end architecture and delivery of key observability platform components, with a focus on reliability, s",
+   "full": "div class= content-intro p strong Who we are nbsp; /strong /p p At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to a class= c-link href= https://customers.twilio.com/ target= _blank data-stringify-link= https://customers.twilio.com/ data-sk= tooltip_parent nbsp;hundreds of thousands of businesses nbsp; /a and empower millions of developers worldwide to craft personalized customer experiences. /p p Our dedication to a class= c-link href= https://www.twilio.com/en-us/blog/open-work target= _blank data-stringify-link= https://www.twilio.com/en-us/blog/open-work data-sk= tooltip_parent remote-first work /a , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands. br span style= color: rgb(255, 255, 255); . /span /p p strong Hiring and how we work /strong /p p We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions! nbsp; /p p Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings. br span style= color: rgb(255, 255, 255); . /span strong /strong /p /div p strong See yourself at Twilio /strong /p p Join the team as Twilio s next Software Engineer for Stytch, where you ll shape the next generation of identity products. /p p strong About the job /strong /p p This position is needed to help build and scale Stytch’s core product as we bring Stytch capabilities to Twilio’s full customer base, delivering secure, developer-first identity experiences. /p p Join the Stytch team at Twilio to shape the next generation of identity products. You’ll build backend systems that power authentication, authorization, and emerging agentic and non-human identity use cases. You’ll partner closely with product and engineering leadershp to design and deliver high-impact, customer-facing features, and evolve our platform for Twilio scale. This is a rare chance to operate like a startup within Twilio: you’ll work in a high-ownership environment with startup speed, backed by Twilio’s reach and scale. /p p strong Responsibilities /strong /p p In this role, you’ll: /p ul li Build backend product capabilities for Stytch’s identity platform on Twilio—shipping new API surfaces and core authentication flows, including agentic and non-human identity use cases. /li li Partner with Product and Engineering leadership to set direction, translate customer needs into product capabilities, and deliver high-impact roadmap features. /li li Collaborate across Twilio and Stytch teams to align on architecture, integrate platform capabilities, and ",
+   "salaryText": "",
+   "lpa": null,
+   "inIndia": false,
+   "globalRemote": true,
+   "score": 57
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Samsara",
+   "url": "https://www.samsara.com/company/careers/roles/7922530?gh_jid=7922530",
+   "source": "Greenhouse",
+   "board": "samsara",
+   "region": "Remote - US",
+   "posted": "2026-12-22",
+   "tags": [
+    "Software"
+   ],
+   "snippet": "div class= content-intro p span style= font-family: arial, helvetica, sans-serif; strong Who we are /strong /span /p p span style= font-weight: 300; font-family: arial, helvetica, sans-serif; Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Clou",
+   "full": "div class= content-intro p span style= font-family: arial, helvetica, sans-serif; strong Who we are /strong /span /p p span style= font-weight: 300; font-family: arial, helvetica, sans-serif; Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more than 40% of global GDP, these industries are the infrastructure of our planet, including agriculture, construction, field services, transportation, and manufacturing — and we are excited to help digitally transform their operations at scale. /span /p p span style= font-weight: 300; font-family: arial, helvetica, sans-serif; Working at Samsara means you’ll help define the future of physical operations and be on a team that’s shaping an exciting array of product solutions, including Video-Based Safety, Vehicle Telematics, Apps and Driver Workflows, and Equipment Monitoring. As part of a recently public company, you’ll have the autonomy and support to make an impact as we build for the long term. /span /p /div p strong About the role: /strong /p p Samsara is seeking a Data Engineer to join our Data team, comprising both Data Scientists, Data Analysts, and Data Engineers. nbsp; Our team is at the forefront of enhancing data analysis efficiency and effectiveness. Our data engineers develop and maintain data pipelines integral to our analytics data model. /p p As a Data Engineer, your primary responsibility will be designing and maintaining data pipelines, primarily utilizing SparkSQL and Pyspark, within our central data lake. These pipelines are crucial for ingesting and transforming source data from our IOT devices and software products into our core data model, facilitating statistical analysis, model training, and dashboard creation. /p p This role is open to candidates residing in the US except the San Francisco Bay Metro Area, NYC Metro Area, and Washington, D.C. Metro Area. Relocation assistance will not be provided for this role. /p p strong You should apply if: /strong /p ul li strong You want to impact the industries that run our world: /strong The software, firmware, and hardware you build will result in real-world impact – helping to keep the lights on, get food into grocery stores, and most importantly, ensure workers return home safely. /li li strong You are a life-long learner: /strong We have ambitious goals. Every Samsarian has a growth mindset as we work with a wide range of technologies, challenges, and customers that push us to learn on the go. /li li strong You believe customers are more than a number: /strong Samsara engineers enjoy a rare closeness to the end user and you will have the opportunity to participate in customer interviews, colla",
    "salaryText": "",
    "lpa": null,
    "inIndia": false,
@@ -1916,52 +1990,13 @@
    "score": 57
   },
   {
-   "title": "Software Engineer, Runtimes ",
-   "company": "Vercel",
-   "url": "https://job-boards.greenhouse.io/vercel/jobs/6150691004",
-   "source": "Greenhouse",
-   "board": "vercel",
-   "region": "Hybrid - San Francisco",
-   "posted": "2026-12-15",
-   "tags": [
-    "Engineering"
-   ],
-   "snippet": "div class= content-intro h2 About Vercel: /h2 p span data-sheets-root= 1 Vercel is the agentic infrastructure company, freeing people and agents to ship what s next. For more than a decade we ve helped builders move from idea to production with speed, security",
-   "full": "div class= content-intro h2 About Vercel: /h2 p span data-sheets-root= 1 Vercel is the agentic infrastructure company, freeing people and agents to ship what s next. For more than a decade we ve helped builders move from idea to production with speed, security, and exceptional developer experience. /span /p p span data-sheets-root= 1 Now we re scaling our products for both agents and people to ship and run software, built in the open and trusted by OpenAI, PayPal, Ramp, Supreme, and millions of developers worldwide. /span /p /div h2 About the role /h2 p Our work spans the path from source code to a running process: tooling that understands an application’s structure, packages its dependencies, and runs it on Vercel, plus language runtimes, SDKs, private service-to-service communication, and production observability. Much of it is making existing applications run efficiently without asking developers to rework them, whether that means taming large dependency sets, cutting cold starts, precompiling Python bytecode at build time, or serving a framework’s static assets straight from the CDN. /p p Next, we’re bringing first-class support to Go and Rust, from builds and packaging to runtime integration and SDKs, and improving observability so developers can see how their services connect and where requests spend their time. You’ll work across these layers, following problems from a developer’s application down to how it builds and executes. /p p This is a hybrid role with 3 in-office days per week in San Francisco. /p h2 What you will do: /h2 ul li Build and maintain backend services and infrastructure using Python and Rust. /li li Improve serverless Python execution, including dependency management, runtime behavior, startup performance, and resource efficiency. /li li Design distributed systems that support reliable deployment and execution of customer applications and AI workloads. /li li Develop cloud infrastructure and deployment automation using Infrastructure as Code. /li li Investigate performance bottlenecks and production issues across services, runtimes, and infrastructure. /li li Partner with engineering and product teams to turn developer needs into reliable platform capabilities. /li li Own the services you ship, including monitoring, incident response, and participation in an on-call rotation. /li /ul h2 What you need: /h2 ul li 3+ years of experience designing, building, and operating backend systems in production at scale. /li li Experience shipping and operating backend software in production, with strong Python skills and practical experience with Rust. /li li Hands-on experience with cloud infrastructure, such as AWS, and an understanding of compute, networking, storage, and service deployment. /li li Familiarity with distributed systems, concurrency, asynchronous execution, and the tradeoffs involved in building reliable services. /li li Experience with containers, CI/CD, and infrastructure automation tools such as Terraform or Clo",
-   "salaryText": "",
-   "lpa": null,
-   "inIndia": false,
-   "globalRemote": false,
-   "score": 56
-  },
-  {
-   "title": "Site Reliability Engineer - Platform Reliability",
-   "company": "Elastic",
-   "url": "https://jobs.elastic.co/jobs?gh_jid=8232039&gh_jid=8232039",
-   "source": "Greenhouse",
-   "board": "elastic",
-   "region": "United Kingdom",
-   "posted": "2026-12-08",
-   "tags": [
-    "2026-09-03",
-    "Mid-Senior Level"
-   ],
-   "snippet": "div class= content-intro p Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of",
-   "full": "div class= content-intro p Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data — securing and protecting private information more effectively — Elastic’s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI. /p /div p /p div class= public-DraftStyleDefault-block public-DraftStyleDefault-ltr data-offset-key= fd2rk-0-0 strong span data-offset-key= fd2rk-0-0 span data-text= true What Is the Role /span /span /strong /div div class= public-DraftStyleDefault-block public-DraftStyleDefault-ltr data-offset-key= fd2rk-0-0 nbsp; /div div class= p data-block= true data-editor= 59q5f data-offset-key= 2fumc-0-0 div class= public-DraftStyleDefault-block public-DraftStyleDefault-ltr data-offset-key= 2fumc-0-0 span data-offset-key= 2fumc-0-0 span data-text= true Platform Infrastructure provides the infrastructure, tooling, processes and services that more than a thousand Elastic engineers /span /span span id= popover-trigger-:r2f: class= chakra-text css-8zk7oi span data-offset-key= 2fumc-1-0 span data-text= true depend /span /span /span span data-offset-key= 2fumc-2-0 span data-text= true on. We are about 110 people across ten teams in three groups: Core Infrastructure, Reliability Engineering, and Engineering Productivity amp; Developer Experience. /span /span span id= popover-trigger-:r2h: class= chakra-text css-bcri66 span data-offset-key= 2fumc-3-0 span data-text= true We run the multi-cloud platform underneath Elastic Cloud Hosted and Serverless, the shared Kubernetes platform other Elastic teams build on, the observability estate that shows Cloud engineers what production is doing, and the release path the whole Elastic Stack ships through. /span /span /span /div div class= public-DraftStyleDefault-block public-DraftStyleDefault-ltr data-offset-key= 2fumc-0-0 nbsp; /div /div div class= p data-block= true data-editor= 59q5f data-offset-key= 9q6tt-0-0 div class= public-DraftStyleDefault-block public-DraftStyleDefault-ltr data-offset-key= 9q6tt-0-0 span data-offset-key= 9q6tt-0-0 span data-text= true As an SRE here, you take an engineering approach to the reliability of distributed systems that run across multiple cloud providers and regions. You write the Go, Python, and Terraform that replaces manual work, you carry the on-call rotation for what your team runs, and you work with engineers developing Cloud-Hosted and Serverless solutions to close the gaps you find. /span /span /div /div div class= p data-block= true data-editor= 59q5f data-offset-key= 5mrbf-0-0 div class= public-DraftStyleDefault-block public-DraftS",
-   "salaryText": "",
-   "lpa": null,
-   "inIndia": false,
-   "globalRemote": false,
-   "score": 56
-  },
-  {
    "title": "Software Engineer 3, Database Integration and Observability",
    "company": "MongoDB",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8371679",
    "source": "Greenhouse",
    "board": "mongodb",
    "region": "Cork, Ireland; Dublin, Ireland",
-   "posted": "2026-12-08",
+   "posted": "2026-12-22",
    "tags": [
     "10006971",
     "D22102-Database Interfaces and Architecture",
@@ -1972,30 +2007,6 @@
    ],
    "snippet": "p At MongoDB we are transforming industries and empowering developers to build amazing apps that people use every day. Join the Database Integration amp; Observability team and be at the forefront of innovation and creativity. /p p We are looking to speak to c",
    "full": "p At MongoDB we are transforming industries and empowering developers to build amazing apps that people use every day. Join the Database Integration amp; Observability team and be at the forefront of innovation and creativity. /p p We are looking to speak to candidates who are based in Dublin or Cork for our hybrid working model. /p p As a Software Engineer 3 on the Database Integration amp; Observability team, you will contribute to core initiatives across three key areas, with an initial focus on Change Streams: /p ul li Ecosystem Integrations: Seamlessly connect the MongoDB database with key ecosystem products, including Search, Vector Search, Atlas Stream Processing, and Atlas Data Federation /li li Change Data Capture amp; Streaming: Enhance and scale our Change Streams product, enabling real-time event tracking and data synchronization across downstream systems /li li Database Observability: Build advanced diagnostics, query shape statistics, logging systems, and process-level metrics to deliver deep operational insights /li /ul p Our core services are built primarily in modern C++, though prior professional C++ experience is not required if you possess strong systems programming fundamentals. Our testing and automation infrastructure utilizes JavaScript and Python. /p h3 Candidate Profile /h3 ul li 3+ years of experience in data intensive environments /li li Hands-on experience building industrial-strength software /li li Solid computer science fundamentals, with strong competencies in data structures, algorithms, concurrency, and software design/architecture /li li Experience with large code bases /li li B.Sc in Computer Science or similar field, or equivalent practical experience /li li Experience with C++ and developing database systems is a plus; prior professional C++ experience is not required /li li Strong interest in database internals and distributed systems architecture; experience with observability tooling is a plus /li /ul h3 Position Expectations /h3 ul li Enhance and scale our Change Streams product, enabling real-time event tracking and data synchronization across downstream systems /li li Identify, design, implement, test, and support new features related to Change Streams performance and robustness, diagnostics for performance problems, and integration with other products and tools /li li Contribute to ecosystem integrations and database observability initiatives, connecting the MongoDB query engine with key ecosystem products and building diagnostics, query shape statistics, logging, and process-level metrics /li li Work with other engineers to coordinate seamless changes in a feature-rich, large code base /li li Write clean, maintainable, and high-performance C++ code while actively participating in code reviews and design discussions /li li Collaborate cross-functionally with product and engineering peers to deliver robust engineering solutions /li li Contribute to a world-renowned open source database software project",
-   "salaryText": "",
-   "lpa": null,
-   "inIndia": false,
-   "globalRemote": false,
-   "score": 56
-  },
-  {
-   "title": "Software Engineer 3, Server Programmability",
-   "company": "MongoDB",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8249278",
-   "source": "Greenhouse",
-   "board": "mongodb",
-   "region": "Dublin, Ireland",
-   "posted": "2026-12-08",
-   "tags": [
-    "10014108",
-    "D22102-Database Interfaces and Architecture",
-    "T10342-Server Programmability",
-    "EMEA",
-    "Professional - IC",
-    "Full-time"
-   ],
-   "snippet": "p The Server Programmability team is focused on programming velocity and safety in the core MongoDB Server. We own low-level libraries, runtimes, and tools that allow internal MongoDB developers to develop features in C++ and Rust quickly and safely. /p p We a",
-   "full": "p The Server Programmability team is focused on programming velocity and safety in the core MongoDB Server. We own low-level libraries, runtimes, and tools that allow internal MongoDB developers to develop features in C++ and Rust quickly and safely. /p p We are an agile and small team looking for an experienced engineer to join us. We are looking for someone who is excited about operating systems, development tools, programming languages and low-level C++ libraries. nbsp; /p p We are looking to speak to candidates who are based in Dublin for our hybrid working model. /p h3 Candidate Profile /h3 ul li 3+ years of experience in Systems programming in C++ or other low-level programming languages /li li Hands-on experience with building production-level code. Experience in C++ is required /li li Passionate about delivering and deploying a product with cross-team stakeholders /li li Solid computer science fundamentals, with strong competencies in data structures, algorithms, and software design/architecture /li li Passion for learning new things in the domains of software engineering, distributed systems, and performance /li li Solid verbal and written communication skills and highly motivated to collaborate with colleagues /li /ul h3 Position Expectations /h3 ul li Understand and improve the current functionality of the MongoDB Server’s Programmability features /li li Lead medium sized projects related to the team’s charter /li li Collaborate with colleagues at all stages of project lifecycle (ideation, requirements gathering, design, execution, and delivery) /li li Own our a href= https://www.mongodb.com/company/leadership-principles leadership principles /a , and exemplify them in your work /li li Continue to learn and be curious in growing your career! /li li Write production-ready code in C++ /li li Write unit tests and integration tests in C++, Javascript, and Python to demonstrate application correctness /li li Investigate the performance characteristics of the server and write performance regression tests /li li Interview candidates for software engineering positions /li li Handle customer escalations /li li Collaborate with stakeholders and engineering teams across the company to jointly work on large initiatives /li /ul h3 Success Measures /h3 ul li In the first month, you will have understood the high level architecture of MongoDB and fixed a few bugs /li li In three months, you will have contributed to the development of a project slated for the next major release of MongoDB, and diagnosed and fixed a few customer or testing-reported issues /li li In six months, you will have taken on code review responsibilities and are involved in reviewing the design for new features /li li In twelve months, you will be leading the development of a new feature and helping to mentor new engineers on the team /li /ul h3 About MongoDB /h3 p MongoDB is built for change, empowering our customers and our people to innovate at the speed of the market. We have",
    "salaryText": "",
    "lpa": null,
    "inIndia": false,

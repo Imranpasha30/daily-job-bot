@@ -1,31 +1,13 @@
 {
- "generated": "2026-12-22T10:36:15.109Z",
+ "generated": "2026-12-23T10:36:40.094Z",
  "usdInr": 88,
  "counts": {
-  "pool": 3066,
-  "passed": 93,
+  "pool": 3149,
+  "passed": 92,
   "dubai": 0,
-  "india": 14
+  "india": 11
  },
  "jobs": [
-  {
-   "title": "Customer Threat Advisor - Intern (Offensive)",
-   "company": "CloudSEK",
-   "url": "https://job-boards.greenhouse.io/cloudsek/jobs/6272366004",
-   "source": "Greenhouse",
-   "board": "cloudsek",
-   "region": "Bengaluru, Karnataka, India",
-   "posted": "2026-11-27",
-   "tags": [],
-   "snippet": "div class= content-intro p span style= font-family: arial, helvetica, sans-serif; font-size: 12pt; strong WHO ARE WE? /strong /span /p p span style= font-weight: 400; font-family: arial, helvetica, sans-serif; font-size: 12pt; We are a bunch of super enthusias",
-   "full": "div class= content-intro p span style= font-family: arial, helvetica, sans-serif; font-size: 12pt; strong WHO ARE WE? /strong /span /p p span style= font-weight: 400; font-family: arial, helvetica, sans-serif; font-size: 12pt; We are a bunch of super enthusiastic, passionate, and highly driven people, working to achieve a common goal! We believe that work and the workplace should be joyful and always buzzing with energy! /span /p p span style= font-family: arial, helvetica, sans-serif; font-size: 12pt; a href= https://cloudsek.com/ strong CloudSEK /strong strong , /strong /a span style= font-weight: 400; one of India’s most trusted Cyber security product companies, is on a mission to build the world’s fastest and most reliable AI technology that identifies and resolves digital threats in real-time. /span span style= font-weight: 400; The central proposition is leveraging Artificial Intelligence and Machine Learning to create a quick and reliable analysis and alert system that provides rapid detection across multiple internet sources, precise threat analysis, and prompt resolution with minimal human intervention. /span /span /p p span style= font-weight: 400; font-family: arial, helvetica, sans-serif; font-size: 12pt; Founded in 2015, headquartered at Singapore, we are proud to say that we’ve grown at a frenetic pace and have been able to achieve some accolades along the way, including: /span /p p span style= font-family: arial, helvetica, sans-serif; font-size: 12pt; strong CloudSEK’s Product Suite: /strong /span /p ul li style= font-family: arial, helvetica, sans-serif; font-size: 12pt; span style= font-family: arial, helvetica, sans-serif; font-size: 12pt; span style= font-weight: 400; CloudSEK /span strong XVigil /strong span style= font-weight: 400; constantly maps a customer’s digital assets, identifies threats and enriches them with cyber intelligence, and then provides workflows to manage and remediate all identified threats including takedown support. /span /span /li li style= font-family: arial, helvetica, sans-serif; font-size: 12pt; span style= font-family: arial, helvetica, sans-serif; font-size: 12pt; span style= font-weight: 400; A powerful Attack Surface Monitoring /span strong style= font-weight: 400; /strong span style= font-weight: 400; tool that gives visibility and intelligence on customers’ attack surfaces. CloudSEK s /span span style= font-weight: 400; strong BeVigil /strong /span span style= font-weight: 400; uses a combination of Mobile, Web, Network and Encryption Scanners to map and protect known and unknown assets. /span /span /li li style= font-family: arial, helvetica, sans-serif; font-size: 12pt; span style= font-family: arial, helvetica, sans-serif; font-size: 12pt; CloudSEK’s Contextual AI strong SVigil /strong identifies software supply chain risks by monitoring Software, Cloud Services, and third-party dependencies. /span /li li style= font-family: arial, helvetica, sans-serif; font-size: 12pt; span style= font-f",
-   "salaryText": "",
-   "lpa": null,
-   "inIndia": true,
-   "inDubai": false,
-   "globalRemote": false,
-   "score": 130
-  },
   {
    "title": "Threat Analyst 3",
    "company": "sophos",
@@ -156,24 +138,6 @@
    "score": 105
   },
   {
-   "title": "Threat Researcher - 1",
-   "company": "CloudSEK",
-   "url": "https://job-boards.greenhouse.io/cloudsek/jobs/6264006004",
-   "source": "Greenhouse",
-   "board": "cloudsek",
-   "region": "Bengaluru, Karnataka, India",
-   "posted": "2026-11-24",
-   "tags": [],
-   "snippet": "div class= content-intro p span style= font-family: arial, helvetica, sans-serif; font-size: 12pt; strong WHO ARE WE? /strong /span /p p span style= font-weight: 400; font-family: arial, helvetica, sans-serif; font-size: 12pt; We are a bunch of super enthusias",
-   "full": "div class= content-intro p span style= font-family: arial, helvetica, sans-serif; font-size: 12pt; strong WHO ARE WE? /strong /span /p p span style= font-weight: 400; font-family: arial, helvetica, sans-serif; font-size: 12pt; We are a bunch of super enthusiastic, passionate, and highly driven people, working to achieve a common goal! We believe that work and the workplace should be joyful and always buzzing with energy! /span /p p span style= font-family: arial, helvetica, sans-serif; font-size: 12pt; a href= https://cloudsek.com/ strong CloudSEK /strong strong , /strong /a span style= font-weight: 400; one of India’s most trusted Cyber security product companies, is on a mission to build the world’s fastest and most reliable AI technology that identifies and resolves digital threats in real-time. /span span style= font-weight: 400; The central proposition is leveraging Artificial Intelligence and Machine Learning to create a quick and reliable analysis and alert system that provides rapid detection across multiple internet sources, precise threat analysis, and prompt resolution with minimal human intervention. /span /span /p p span style= font-weight: 400; font-family: arial, helvetica, sans-serif; font-size: 12pt; Founded in 2015, headquartered at Singapore, we are proud to say that we’ve grown at a frenetic pace and have been able to achieve some accolades along the way, including: /span /p p span style= font-family: arial, helvetica, sans-serif; font-size: 12pt; strong CloudSEK’s Product Suite: /strong /span /p ul li style= font-family: arial, helvetica, sans-serif; font-size: 12pt; span style= font-family: arial, helvetica, sans-serif; font-size: 12pt; span style= font-weight: 400; CloudSEK /span strong XVigil /strong span style= font-weight: 400; constantly maps a customer’s digital assets, identifies threats and enriches them with cyber intelligence, and then provides workflows to manage and remediate all identified threats including takedown support. /span /span /li li style= font-family: arial, helvetica, sans-serif; font-size: 12pt; span style= font-family: arial, helvetica, sans-serif; font-size: 12pt; span style= font-weight: 400; A powerful Attack Surface Monitoring /span strong style= font-weight: 400; /strong span style= font-weight: 400; tool that gives visibility and intelligence on customers’ attack surfaces. CloudSEK s /span span style= font-weight: 400; strong BeVigil /strong /span span style= font-weight: 400; uses a combination of Mobile, Web, Network and Encryption Scanners to map and protect known and unknown assets. /span /span /li li style= font-family: arial, helvetica, sans-serif; font-size: 12pt; span style= font-family: arial, helvetica, sans-serif; font-size: 12pt; CloudSEK’s Contextual AI strong SVigil /strong identifies software supply chain risks by monitoring Software, Cloud Services, and third-party dependencies. /span /li li style= font-family: arial, helvetica, sans-serif; font-size: 12pt; span style= font-f",
-   "salaryText": "",
-   "lpa": null,
-   "inIndia": true,
-   "inDubai": false,
-   "globalRemote": false,
-   "score": 105
-  },
-  {
    "title": "Threat Researcher II (AEV)",
    "company": "safe",
    "url": "https://jobs.lever.co/safe/ab5a5f19-aee7-43e9-873b-6d7bc972cb23",
@@ -208,24 +172,6 @@
    ],
    "snippet": "Most boards and executives are currently flying blind when it comes to cyber risk. They are guessing. At Safe, we’ve built an AI-driven engine that finally gives the C-Suite a clear, quantified, and real-time view of their security posture. We don’t just provi",
    "full": "Most boards and executives are currently flying blind when it comes to cyber risk. They are guessing. At Safe, we’ve built an AI-driven engine that finally gives the C-Suite a clear, quantified, and real-time view of their security posture. We don’t just provide data; we provide certainty. We are a $170M Series C-funded category leader. We don’t play in the mid-market; we operate at the highest levels of global enterprise. Today, we are proud to serve 10% of the Fortune 500, protecting global icons such as Apple, Netflix, AT&T, Verizon, and Victoria’s Secret. As we scale toward our next chapter, we are looking for high-performers who want to do the best work of their careers at the intersection of AI and Cybersecurity. The Culture Memo: Our Operating System Safe is not a typical corporate environment. We are a high-intensity, mission-driven team. We value builders who want to define a category and work alongside people who are equally committed to excellence. Extreme Ownership: We don’t do \"not my job.\" We hire people who see a gap and own the solution from start to finish. The Elite Standard: We serve the most sophisticated companies on the planet. Our work must be bulletproof. Whether it’s a line of code or a sales deck, we aim for Tier-1 quality every time. Methodology & Rigor: We don’t wing it. From Force Management and MEDDICC in sales to data-driven sprints in engineering, we rely on proven frameworks to stay disciplined and predictable. Radical Candor: We move too fast for politics or sugar-coating. We value direct, honest feedback that helps us find the right answer quickly. The Series C Hustle: We have the stability of a well-funded leader but the heart of a startup. The Perks & Ownership: We want our team to feel like owners because they are owners. We trust our people to manage their results and their time. Meaningful Equity: Every \"Safestar\" is a shareholder. You aren’t just an employee; you are a partner in our success. Unlimited Leaves: We don’t believe in clock-watching. We offer unlimited leave because we trust you to take the time you need to recharge while staying committed to the mission. Comprehensive Benefits: We provide top-tier medical insurance and wellness benefits to ensure you and your family are well cared for. Career Trajectory: We are growing aggressively. For high-performers, the path for advancement moves at the speed of your ambition.",
-   "salaryText": "",
-   "lpa": null,
-   "inIndia": true,
-   "inDubai": false,
-   "globalRemote": false,
-   "score": 105
-  },
-  {
-   "title": "Customer Threat Advisor (Offensive)",
-   "company": "CloudSEK",
-   "url": "https://job-boards.greenhouse.io/cloudsek/jobs/6108743004",
-   "source": "Greenhouse",
-   "board": "cloudsek",
-   "region": "Bengaluru, Karnataka, India",
-   "posted": "2026-09-09",
-   "tags": [],
-   "snippet": "div class= content-intro p span style= font-family: arial, helvetica, sans-serif; font-size: 12pt; strong WHO ARE WE? /strong /span /p p span style= font-weight: 400; font-family: arial, helvetica, sans-serif; font-size: 12pt; We are a bunch of super enthusias",
-   "full": "div class= content-intro p span style= font-family: arial, helvetica, sans-serif; font-size: 12pt; strong WHO ARE WE? /strong /span /p p span style= font-weight: 400; font-family: arial, helvetica, sans-serif; font-size: 12pt; We are a bunch of super enthusiastic, passionate, and highly driven people, working to achieve a common goal! We believe that work and the workplace should be joyful and always buzzing with energy! /span /p p span style= font-family: arial, helvetica, sans-serif; font-size: 12pt; a href= https://cloudsek.com/ strong CloudSEK /strong strong , /strong /a span style= font-weight: 400; one of India’s most trusted Cyber security product companies, is on a mission to build the world’s fastest and most reliable AI technology that identifies and resolves digital threats in real-time. /span span style= font-weight: 400; The central proposition is leveraging Artificial Intelligence and Machine Learning to create a quick and reliable analysis and alert system that provides rapid detection across multiple internet sources, precise threat analysis, and prompt resolution with minimal human intervention. /span /span /p p span style= font-weight: 400; font-family: arial, helvetica, sans-serif; font-size: 12pt; Founded in 2015, headquartered at Singapore, we are proud to say that we’ve grown at a frenetic pace and have been able to achieve some accolades along the way, including: /span /p p span style= font-family: arial, helvetica, sans-serif; font-size: 12pt; strong CloudSEK’s Product Suite: /strong /span /p ul li style= font-family: arial, helvetica, sans-serif; font-size: 12pt; span style= font-family: arial, helvetica, sans-serif; font-size: 12pt; span style= font-weight: 400; CloudSEK /span strong XVigil /strong span style= font-weight: 400; constantly maps a customer’s digital assets, identifies threats and enriches them with cyber intelligence, and then provides workflows to manage and remediate all identified threats including takedown support. /span /span /li li style= font-family: arial, helvetica, sans-serif; font-size: 12pt; span style= font-family: arial, helvetica, sans-serif; font-size: 12pt; span style= font-weight: 400; A powerful Attack Surface Monitoring /span strong style= font-weight: 400; /strong span style= font-weight: 400; tool that gives visibility and intelligence on customers’ attack surfaces. CloudSEK s /span span style= font-weight: 400; strong BeVigil /strong /span span style= font-weight: 400; uses a combination of Mobile, Web, Network and Encryption Scanners to map and protect known and unknown assets. /span /span /li li style= font-family: arial, helvetica, sans-serif; font-size: 12pt; span style= font-family: arial, helvetica, sans-serif; font-size: 12pt; CloudSEK’s Contextual AI strong SVigil /strong identifies software supply chain risks by monitoring Software, Cloud Services, and third-party dependencies. /span /li li style= font-family: arial, helvetica, sans-serif; font-size: 12pt; span style= font-f",
    "salaryText": "",
    "lpa": null,
    "inIndia": true,
@@ -369,7 +315,7 @@
    "source": "Greenhouse",
    "board": "gitlab",
    "region": "Remote, Israel; Remote, Poland; Remote, United Kingdom",
-   "posted": "2026-12-21",
+   "posted": "2026-12-22",
    "tags": [
     "n/a"
    ],
@@ -396,7 +342,7 @@
     "FullTime"
    ],
    "snippet": "We’re building the AI-driven future of customer success, from retention to growth! We’re building the AI-driven future of customer success, from retention to growth! Gainsight is the AI-powered retention engine behind the world’s most customer-centric companie",
-   "full": "We’re building the AI-driven future of customer success, from retention to growth! We’re building the AI-driven future of customer success, from retention to growth! Gainsight is the AI-powered retention engine behind the world’s most customer-centric companies. The Gainsight CustomerOS platform orchestrates the customer journey from onboarding to outcomes to advocacy. More than 2,000 companies trust Gainsight’s applications and AI agents to drive learning, adoption, community connection, and success for their customers. To explore how our suite of solutions is shaping the future of customer success, check out the link https://www.gainsight.com. About This Role: We’re looking for an independently contracted full-time Offensive Security Engineer to join our Security team collaborating closely with the Manager, Offensive Security. This is a remote role based in Mexico, and employment will be managed through our Employer of Record. In this role, you’ll play a key role in turning offensive security findings into clear, actionable risk for the business by performing network and application penetration tests and running social engineering campaigns. This is a great opportunity for someone who thrives in a high performing growth environment and enjoys working cross-functionally with teams like engineering, IT, legal and product. The ideal candidate brings strong skills in red teaming and offensive security operations, programming and scripting, and clear technical communication. What You’ll Do: - Perform network and application penetration tests against Gainsight’s products, APIs, cloud environments, and infrastructure - Plan and run social engineering campaigns, including phishing, vishing, and smishing, to measure and strengthen our human attack surface - Recognize and safely utilize attacker tools, tactics, and procedures, chaining individual weaknesses into realistic attack paths - Build custom tooling, exploits, and automation that extend the team’s capabilities - Draft, present, and effectively communicate findings, their associated risk, and proposed recommendations to both technical and executive audiences - Partner with engineering on remediation, validate fixes through retesting, and share findings with detection and response teams to strengthen defenses This is not a complete list of responsibilities, and the scope of the role may evolve with the needs of the team and business. This role may require occasional travel (up to 10%) for team meetings, training, or company events. What We’re Looking For: - 3+ years of hands-on, full-time experience in red teaming and offensive security operation and a bachelor’s degree, or equivalent combination of education and experience, required. - Fluent in English (written and spoken). - Solid hands-on experience in at least two of the following: - Cloud security across major IaaS and PaaS providers, including identity and access misconfigurations and cross-account attack paths - Web and API application secu",
+   "full": "We’re building the AI-driven future of customer success, from retention to growth! We’re building the AI-driven future of customer success, from retention to growth! Gainsight is the AI-powered retention engine behind the world’s most customer-centric companies. The Gainsight CustomerOS platform orchestrates the customer journey from onboarding to outcomes to advocacy. More than 2,000 companies trust Gainsight’s applications and AI agents to drive learning, adoption, community connection, and success for their customers. To explore how our suite of solutions is shaping the future of customer success, check out the link https://www.gainsight.com. About This Role: We’re looking for an independently contracted full-time Offensive Security Engineer to join our Security team collaborating closely with the Manager, Offensive Security. This is a hybrid role based in Mexico, and employment will be managed through our Employer of Record. In this role, you’ll play a key role in turning offensive security findings into clear, actionable risk for the business by performing network and application penetration tests and running social engineering campaigns. This is a great opportunity for someone who thrives in a high performing growth environment and enjoys working cross-functionally with teams like engineering, IT, legal and product. The ideal candidate brings strong skills in red teaming and offensive security operations, programming and scripting, and clear technical communication. What You’ll Do: - Perform network and application penetration tests against Gainsight’s products, APIs, cloud environments, and infrastructure - Plan and run social engineering campaigns, including phishing, vishing, and smishing, to measure and strengthen our human attack surface - Recognize and safely utilize attacker tools, tactics, and procedures, chaining individual weaknesses into realistic attack paths - Build custom tooling, exploits, and automation that extend the team’s capabilities - Draft, present, and effectively communicate findings, their associated risk, and proposed recommendations to both technical and executive audiences - Partner with engineering on remediation, validate fixes through retesting, and share findings with detection and response teams to strengthen defenses This is not a complete list of responsibilities, and the scope of the role may evolve with the needs of the team and business. This role may require occasional travel (up to 10%) for team meetings, training, or company events. What We’re Looking For: - 3+ years of hands-on, full-time experience in red teaming and offensive security operation and a bachelor’s degree, or equivalent combination of education and experience, required. - Fluent in English (written and spoken). - Solid hands-on experience in at least two of the following: - Cloud security across major IaaS and PaaS providers, including identity and access misconfigurations and cross-account attack paths - Web and API application secu",
    "salaryText": "",
    "lpa": null,
    "inIndia": false,
@@ -651,6 +597,24 @@
    "score": 80
   },
   {
+   "title": "Associate Threat Intelligence Analyst (Global Response)",
+   "company": "Recorded Future",
+   "url": "https://job-boards.greenhouse.io/recordedfuture/jobs/8997455002",
+   "source": "Greenhouse",
+   "board": "recordedfuture",
+   "region": "London, UK",
+   "posted": "2026-12-22",
+   "tags": [],
+   "snippet": "div class= content-intro p With 1,000+ intelligence professionals serving over 1,900 clients worldwide, Recorded Future is the world’s most advanced, and largest, intelligence company! /p /div h3 Associate Threat Intelligence Analyst: strong Global Response, I",
+   "full": "div class= content-intro p With 1,000+ intelligence professionals serving over 1,900 clients worldwide, Recorded Future is the world’s most advanced, and largest, intelligence company! /p /div h3 Associate Threat Intelligence Analyst: strong Global Response, Insikt Group, Recorded Future /strong /h3 p em London, UK /em /p p strong This role: /strong You will help identify, validate, and report on emerging cyber threats affecting organizations globally. Working with experienced analysts, you will research cyberattacks, data breaches, ransomware activity, and vulnerabilities using open-source intelligence (OSINT), the Recorded Future Operations Platform, and approved artificial intelligence (AI) tools. Your work will help customers and internal stakeholders understand regional developments and their significance. nbsp; /p p strong em Note: /em /strong em This role may require shift work to facilitate analytical coverage of weekends and off-hours. nbsp; /em /p p strong Who You ll Work With:: /strong You will join a globally distributed team of threat intelligence analysts. Experienced analysts and editors will support your development in source evaluations, regional research, and intelligence writing. nbsp; /p p strong What You ll Do: /strong /p ul li Monitor assigned sources for emerging threats affecting global markets, in line with team priorities. /li li Research reported incidents using company disclosures, official notices, security research, and other relevant sources. /li li Compare reporting across sources and languages where your skills permit, preserving the meaning of technical details and qualifications. /li li Draft daily intelligence reports that clearly explain the event, affected organizations, and material consequences. /li li Use internal tools to research relevant entities and indicators, document findings, and identify information gaps. /li li Contribute ideas for new automations or AI-assisted workflows to improve the speed and consistency of the team s production process, and share lessons learned/best practices broadly. /li li Ability to adapt to changing workloads and priorities, and support ad hoc reporting and research tasks as needed. /li /ul p strong What You’ll Bring (required): /strong /p ul li Foundational knowledge of cybersecurity concepts and knowledge. /li li Language fluency or professional proficiency in English and local language depending on geography (e.g. Mandarin, Cantonese, or Japanese) /li li Evidence of analytical thinking and careful source evaluation through employment, study, internships, or personal projects. /li li Ability to distinguish confirmed facts, threat actor claims, and analytical assessments. /li li Ability to work collaboratively with others in a globally distributed environment. /li li Regular, hands-on use of AI tools such as Claude or ChatGPT in your own research and writing, and the instinct to reach for them to speed up or automate a task. /li li Ability to write clear, specific AI p",
+   "salaryText": "",
+   "lpa": null,
+   "inIndia": false,
+   "inDubai": false,
+   "globalRemote": false,
+   "score": 75
+  },
+  {
    "title": "Security Engineer",
    "company": "Tenable, Inc.",
    "url": "https://job-boards.greenhouse.io/tenableinc/jobs/5508668008",
@@ -699,6 +663,24 @@
    "tags": [],
    "snippet": "div class= content-intro div span style= font-family: helvetica, arial, sans-serif; color: rgb(0, 0, 0); font-size: 12pt; strong About Glean: /strong /span /div div nbsp; /div div span style= font-size: 12pt; font-family: helvetica, arial, sans-serif; Glean is",
    "full": "div class= content-intro div span style= font-family: helvetica, arial, sans-serif; color: rgb(0, 0, 0); font-size: 12pt; strong About Glean: /strong /span /div div nbsp; /div div span style= font-size: 12pt; font-family: helvetica, arial, sans-serif; Glean is the Work AI platform that helps everyone work smarter with AI. What began as the industry’s most advanced enterprise search has evolved into a full-scale Work AI ecosystem, powering intelligent Search, an AI Assistant, and scalable AI agents on one secure, open platform. With over 100 enterprise SaaS connectors, flexible LLM choice, and robust APIs, Glean gives organizations the infrastructure to govern, scale, and customize AI across their entire business - without vendor lock-in or costly implementation cycles. /span /div div nbsp; /div div span style= font-size: 12pt; font-family: helvetica, arial, sans-serif; At its core, Glean is redefining how enterprises find, use, and act on knowledge. Its Enterprise Graph and Personal Knowledge Graph map the relationships between people, content, and activity, delivering deeply personalized, context-aware responses for every employee. This foundation powers Glean’s agentic capabilities - AI agents that automate real work across teams by accessing the industry’s broadest range of data: enterprise and world, structured and unstructured, historical and real-time. The result: measurable business impact through faster onboarding, hours of productivity gained each week, and smarter, safer decisions at every level. /span /div div nbsp; /div div span style= font-size: 12pt; font-family: helvetica, arial, sans-serif; Recognized by Fast Company as one of the World’s Most Innovative Companies (Top 10, 2025), by CNBC’s Disruptor 50, Bloomberg’s AI Startups to Watch (2026), Forbes AI 50, and Gartner’s Tech Innovators in Agentic AI, Glean continues to accelerate its global impact. With customers across 50+ industries and 1,000+ employees in more than 25 countries, we’re helping the world’s largest organizations make every employee AI-fluent, and turning the superintelligent enterprise from concept into reality. /span /div div nbsp; /div div span style= font-size: 12pt; font-family: helvetica, arial, sans-serif; If you’re excited to shape how the world works, you’ll help build systems used daily across Microsoft Teams, Zoom, ServiceNow, Zendesk, GitHub, and many more. You ll be deeply embedded where people get things done. You ll ship agentic capabilities on an open, extensible stack, with the craft and care required for enterprise trust, as we bring Work AI to every employee, in every company. /span /div /div div nbsp; /div div div span style= font-size: 12pt; strong About the Role: br /strong /span br span style= font-size: 12pt; Glean is seeking a talented security-focused software engineer to join our growing team. In this role, you will play a critical role in developing and maintaining the security foundation of our platform. You will be responsible for des",
+   "salaryText": "",
+   "lpa": null,
+   "inIndia": false,
+   "inDubai": false,
+   "globalRemote": true,
+   "score": 75
+  },
+  {
+   "title": "Software Engineer, Vulnerability Management",
+   "company": "Stripe",
+   "url": "https://stripe.com/jobs/search?gh_jid=8089353",
+   "source": "Greenhouse",
+   "board": "stripe",
+   "region": "US - Remote",
+   "posted": "2026-12-15",
+   "tags": [],
+   "snippet": "h2 Who we are /h2 h3 About Stripe /h3 p Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate ne",
+   "full": "h2 Who we are /h2 h3 About Stripe /h3 p Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career. /p h3 About the team /h3 p In this role, you would join Stripe s Vulnerability Management team, whose mission is to Surface vulnerabilities at scale across Stripe. Our vision is to create a culture of continuous excellence in managing vulnerabilities. We want to enhance customer trust by giving users context about threats and vulnerabilities affecting Stripe s systems. We aim to be a key partner in Stripe s risk management by providing visibility into vulnerabilities across Stripe s products and services. /p h2 What you’ll do /h2 p As a Software Engineer focused on Vulnerability Management at Stripe, you will use your software engineering expertise to find and prioritize vulnerabilities in our systems. Working closely with engineers across the company, you will drive the timely remediation of discovered vulnerabilities, playing a key role in Stripe s overall security and risk strategy. /p p In addition, you will continuously improve Stripe s security defenses by enhancing our vulnerability management processes and selecting effective scanning tools to uncover weaknesses. /p p Your core responsibilities as a Vulnerability Management Software Engineer will involve building data- and agent-backed systems to surface vulnerabilities across Stripe. In addition, you will coordinate fixes to prevent exploits that could impact Stripe or our users and serve as an advisor on security risks. All of this requires collaborating cross-functionally to advocate for practices that strengthen the safety of Stripe s systems and data. /p h3 Who you are /h3 p We’re looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement. /p h3 Responsibilities /h3 ul li Identify vulnerabilities using automated tools and triage them appropriately /li li Collaborate with other teams to drive remediation of vulnerabilities /li li Contribute to our overall security and risk management strategy /li li Continuously improve our security posture, processes, and tools /li /ul h3 Minimum requirements /h3 ul li 2+ years of industry software engineering experience (does not include internships or co-ops) /li li Software engineering experience within the security domain /li li Empathy, strong communication skills and a deep respect for the power of collaboration /li li Excellent problem-solving skills and attention to detai",
    "salaryText": "",
    "lpa": null,
    "inIndia": false,
@@ -875,6 +857,29 @@
    "score": 75
   },
   {
+   "title": "Information Security Analyst",
+   "company": "Celonis",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8198134003?gh_jid=8198134003",
+   "source": "Greenhouse",
+   "board": "celonis",
+   "region": "Pristina, Kosovo",
+   "posted": "2026-12-22",
+   "tags": [
+    "Regular - Unlimited",
+    "Celonis",
+    "English",
+    "N/A"
+   ],
+   "snippet": "div class= content-intro p Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can act",
+   "full": "div class= content-intro p Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI s operational blind spots into operational clarity. World s leading companies trust Celonis and its global ecosystem of partners to make their AI agents, people, systems, and processes work together, achieving transformational outcomes. We believe there s a massive opportunity to unlock global productivity and sustainability by giving AI the context to understand how every business process really works. Join our mission to make processes work for people, companies, and the planet. /p /div p strong The nbsp; Team: /strong /p p Our Global information security organization is responsible for security and trust. We manage security and compliance for Celonis. We continuously govern the security program of Celonis and maintain security certifications required by our customers. The Information Security team is looking for a new member in our Governance and Compliance team. /p p strong The Role: /strong /p p Celonis is looking for talented GRC security analyst to join us. You will collaborate with different departments to ensure compliance with regulations and industry standards. In order to be successful you will need to have strong communication, research skills, and attention to detail. In this role, you will have the opportunity to significantly contribute in maintaining a secure and compliant environment at Celonis, safeguarding against risks and ensuring adherence to legal and industry standards. /p p strong The work you’ll do: /strong /p ul li As GRC Information Security Analyst, you will support the planning and execution of our global information security and IT compliance initiatives and audits. nbsp; /li li Using your analytical skills, you will assist with monitoring of security measures performance and recommend security enhancements. nbsp; /li li You will support planning and successful implementation, documentation and scaling of our ongoing information security and compliance efforts. nbsp; /li li You will work with involved departments like Product amp; Engineering, IT, Procurement, Legal and HR and will assist in adjusting existing and creating new relevant processes to align company objectives with information security and compliance needs. nbsp; /li li In preparation for external audits, you will support monitoring, evidence collection, gap assessments and reviews as needed. /li /ul p strong The qualifications you need: /strong /p ul li 2+ years of working experience in a related role. nbsp; nbsp; /li li Proficient in information security fundamentals, including network security, encryption, and access controls. /li li Working knowledge of security principles and industry-standard frameworks (e.g., ISO 27001, SOC 2). /li li Ability to develop and main",
+   "salaryText": "",
+   "lpa": null,
+   "inIndia": false,
+   "inDubai": false,
+   "globalRemote": false,
+   "score": 65
+  },
+  {
    "title": "Associate Threat Intelligence Analyst",
    "company": "Recorded Future",
    "url": "https://job-boards.greenhouse.io/recordedfuture/jobs/8996313002",
@@ -887,6 +892,26 @@
    "full": "div class= content-intro p With 1,000+ intelligence professionals serving over 1,900 clients worldwide, Recorded Future is the world’s most advanced, and largest, intelligence company! /p /div h3 Associate Threat Intelligence Analyst: nbsp;New and Emerging Threats (NETs), Insikt Group, Recorded Future /h3 p em Tokyo, Japan /em /p p strong This Role: /strong As an Associate Threat Intelligence Analyst, you will be responsible for the research, analysis, and authorship of daily intelligence reports focused on an array of security topics such as data breaches, vulnerability disclosures, vulnerability exploitation campaigns, threat actor and malware campaigns, developments in adversary tactics, techniques, and procedures (TTPs), adversarial use of AI, and threats to mobile and cloud security. /p p This role sits within Recorded Future’s Insikt Group, specifically its New and Emerging Threats (NETs) team, which is responsible for providing customers with timely intelligence and detection guidance for novel and developing threats. nbsp; /p p strong em Note: /em /strong em This role may require shift work to facilitate analytical coverage of weekends and off-hours. nbsp; /em /p p strong Who You ll Work With: /strong You will join a globally distributed team of threat intelligence analysts, working closely with teams focused on malware analysis, network analysis, detection engineering, cybercrime, geopolitics, state-sponsored threats, and executive briefings. Experienced analysts and editors will support your development in source evaluations, regional research, and intelligence writing. nbsp; /p p strong What You’ll Do: nbsp; /strong /p ul li Research new adversary tactics, techniques, and procedures (TTPs) and indicators of compromise (IoCs) using open sources (public information such as security vendor reporting, social media, code repositories); closed sources (dark web and underground forums); and proprietary sources. nbsp; /li li Write daily intelligence reports detailing identified threat leads. These reports will include a combination of information from open-source reporting and your own analysis (i.e. code review, static malware analysis). /li li Using sandbox environments and static analysis tools, analyze malware samples associated with threat leads. /li li Partner with teams within Insikt Group to augment our collective understanding of emerging threats and vulnerabilities. /li li Collaborate on projects and ad hoc reporting across multiple research teams within Insikt Group and Recorded Future more broadly, with weekly content production and tight deadlines. /li li Help answer customer requests for information (RFIs) /li li Contribute ideas for new automations or AI-assisted workflows to improve the speed and consistency of the team s production process, and share lessons learned/best practices broadly. /li /ul p strong What You’ll Bring (Required): /strong /p ul li B.S. equivalent in computer science, information security, cybersecurity, d",
    "salaryText": "",
    "lpa": null,
+   "inIndia": false,
+   "inDubai": false,
+   "globalRemote": false,
+   "score": 65
+  },
+  {
+   "title": "Incident Response Analyst",
+   "company": "UV Cyber",
+   "url": "https://remoteOK.com/remote-jobs/remote-incident-response-analyst-uv-cyber-1139366",
+   "source": "RemoteOK",
+   "board": "",
+   "region": "US Only",
+   "posted": "2026-12-21",
+   "tags": [
+    "other"
+   ],
+   "snippet": "UltraVioletâs Threat Intelligence Detection Engineering (TIDE) team is looking for an experienced Incident Response Analyst to join and support our new Incident Response (IR) program. This individual will play a pivotal role in rapidly responding to and cont",
+   "full": "UltraVioletâs Threat Intelligence Detection Engineering (TIDE) team is looking for an experienced Incident Response Analyst to join and support our new Incident Response (IR) program. This individual will play a pivotal role in rapidly responding to and containing security incidents for our customers. Your primary re",
+   "salaryText": "USD 120k–140k",
+   "lpa": 123.2,
    "inIndia": false,
    "inDubai": false,
    "globalRemote": false,
@@ -1047,6 +1072,26 @@
    ],
    "snippet": "div class= content-intro h2 About Vercel: /h2 p span data-sheets-root= 1 Vercel is the agentic infrastructure company, freeing people and agents to ship what s next. For more than a decade we ve helped builders move from idea to production with speed, security",
    "full": "div class= content-intro h2 About Vercel: /h2 p span data-sheets-root= 1 Vercel is the agentic infrastructure company, freeing people and agents to ship what s next. For more than a decade we ve helped builders move from idea to production with speed, security, and exceptional developer experience. /span /p p span data-sheets-root= 1 Now we re scaling our products for both agents and people to ship and run software, built in the open and trusted by OpenAI, PayPal, Ramp, Supreme, and millions of developers worldwide. /span /p /div h2 strong About the role /strong /h2 p We are looking for a Governance, Risk and Compliance (GRC) Analyst who wants to build GRC with AI, and you do not need to be an engineer to do it. We encourage and equip you to use AI tooling to build automations for audit evidence and customer security questionnaires, alongside assessing AI tools and vendors and managing audits. This is a hybrid role based in San Francisco, New York City, or London, with three days a week in the office. /p h2 strong What you’ll do /strong /h2 ul li Assess AI tools and vendors against security, privacy, and compliance requirements, and run company compliance and ethics training /li li Maintain the internal controls behind ISO 27001, System and Organization Controls 2 (SOC 2), Health Insurance Portability and Accountability Act (HIPAA), and Payment Card Industry Data Security Standard (PCI DSS) compliance, and drive remediation to completion with documented progress /li li Use AI tooling to build automations that collect audit evidence, monitor controls, and draft security questionnaire responses, and report on controls maturity scores /li li Manage annual audit deliverables, write treatment plans, and track completion across teams /li li Answer customer compliance inquiries and maintain customer-facing security and compliance documentation /li /ul h2 strong What you need /strong /h2 ul li 3+ years supporting the audit lifecycle for SOC 2, ISO 27001, PCI DSS, or HIPAA in a cloud-based environment /li li Applied security or privacy controls to AI systems or AI vendors, such as model access, data handling, or third-party risk review /li li Built security policies and technical controls into the software development lifecycle (SDLC) with engineering partners /li li Led compliance projects across multiple business units and seniority levels /li /ul h2 strong Bonus if you /strong /h2 ul li Built an automation or internal tool, with code or AI coding tools, even outside an engineering role /li li Worked with AI governance frameworks such as ISO/IEC 42001 or the National Institute of Standards and Technology (NIST) AI Risk Management Framework /li li Hold a Certified Information Security Manager (CISM), Certified Information Systems Security Professional (CISSP), or Certified Compliance amp; Ethics Professional (CCEP) certification /li /ul p /p h2 strong Compensation amp; Benefits: /strong /h2 ul li Competitive compensation package, including equity. /li li",
+   "salaryText": "",
+   "lpa": null,
+   "inIndia": false,
+   "inDubai": false,
+   "globalRemote": false,
+   "score": 65
+  },
+  {
+   "title": "GRC Engineer II",
+   "company": "Brex",
+   "url": "https://www.brex.com/careers/8980161002?gh_jid=8980161002",
+   "source": "Greenhouse",
+   "board": "brex",
+   "region": "Seattle, Washington, United States",
+   "posted": "2026-12-09",
+   "tags": [
+    "Engineering"
+   ],
+   "snippet": "div class= content-intro p strong Why join us /strong /p p Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend managemen",
+   "full": "div class= content-intro p strong Why join us /strong /p p Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex’s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most. Tens of thousands of the world s best companies run on Brex, including DoorDash, Coinbase, Robinhood, Zoom, Plaid, Reddit, and SeatGeek. /p p Working at Brex allows you to push your limits, challenge the status quo, and collaborate with some of the brightest minds in the industry. We’re committed to building a diverse team and inclusive culture and believe your potential should only be limited by how big you can dream. We make this a reality by empowering you with the tools, resources, and support you need to grow your career. /p /div p strong Engineering at Brex /strong /p p Engineering at Brex is about building systems that scale with speed and intention. Our teams operate with high autonomy and deep collaboration, own outcomes end to end, and push for excellence from architecture to deployment. It’s an environment where engineering is a craft and builders grow by solving meaningful technical problems. /p p strong What you’ll do /strong /p p Brex’s Governance, Risk, and Compliance function is at an exciting and pivotal point in our maturity journey and we’re seeking a team member who can help bridge compliance expertise with technical execution. As a GRC Engineer II, you will support critical GRC processes that mitigate risk, keep us compliant, and build trust with our customers and partners. You ll evolve the technical foundation of our Trust program by automating security controls, building integrations between security tools and GRC platforms, and creating scalable processes that enable Brex to maintain compliance efficiently as we expand into new markets. You ll work at the intersection of security, engineering, and compliance — translating regulatory requirements into technical solutions and building automation that eliminates manual toil. /p p You ll leverage your understanding of SOC 2, PCI DSS, ISO 27001, AI governance frameworks, and others to both design controls for emerging compliance requirements and mature existing programs through automation and continuous monitoring. You’ll support Trust Assurance, Third Party Risk Management, and other Security Risk Management initiatives. Working with our Engineering, Infrastructure, and Product teams, you ll translate compliance frameworks into technical controls and build automated systems that help us achieve world-class security as Brex expands. /p p Your contributions will directly accelerate Brex s maturity. You ll design workf",
    "salaryText": "",
    "lpa": null,
    "inIndia": false,
@@ -1251,33 +1296,13 @@
    "score": 60
   },
   {
-   "title": "Intermediate Security Engineer, Security Incident Response Team (SIRT)",
-   "company": "GitLab",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8950027002",
-   "source": "Greenhouse",
-   "board": "gitlab",
-   "region": "Remote, United States",
-   "posted": "2026-12-21",
-   "tags": [
-    "n/a"
-   ],
-   "snippet": "div class= content-intro p GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformati",
-   "full": "div class= content-intro p GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. /p p The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. a href= https://www.youtube.com/watch?v=OuZIb5zszQI Co-create the future with us /a as we build technology that transforms how the world develops software. /p p * em Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab. /em /p /div p strong An overview of this role /strong /p p As an Intermediate Security Engineer on GitLab s Security Incident Response Team (SIRT), you will be on the frontline of protecting both GitLab.com and GitLab the company from security threats. This role operates on a compressed 4-day work schedule, with a full-time week s hours condensed into four longer working days. Shifts run either Sunday through Wednesday or Wednesday through Saturday to provide 24/7/365 security coverage. This role also supports our FedRAMP environment and requires U.S. citizenship and residency within the United States. /p p Your primary focus will be detecting and responding to security incidents during your scheduled shifts. You ll work extensively with our incident response automation tools to investigate, analyze, and resolve security events. You ll also use AI to build security tooling and automation, helping to improve our detection and response capabilities. /p p In this role, you ll develop expertise using our security infrastructure to monitor for threats, analyze potential incidents, and coordinate response efforts across teams. This position is ideal for someone who wants to grow their incident response skills while working within GitLab s established security framework. You ll learn to think both tactically and strategically about security, while getting hands-on experience handling real-world incidents. /p p Successful Security Engineers thrive in high-pressure environments, remaining calm while following prepared runbook",
-   "salaryText": "",
-   "lpa": null,
-   "inIndia": false,
-   "inDubai": false,
-   "globalRemote": false,
-   "score": 55
-  },
-  {
    "title": "Threat Detection Analyst (Japanese Speaking Required)",
    "company": "Fastly",
    "url": "https://www.fastly.com/about/jobs/apply?gh_jid=8284458",
    "source": "Greenhouse",
    "board": "fastly",
    "region": "Australia (Remote)",
-   "posted": "2026-12-16",
+   "posted": "2026-12-22",
    "tags": [
     "APAC",
     "Kim Ogletree",
@@ -1381,28 +1406,6 @@
    ],
    "snippet": "The Security Team is responsible for providing key security capabilities covering application, cloud, and enterprise security, incident response, detection, and GRC. Our team is looking for experienced, hands-on security practitioners who will drive the adopti",
    "full": "The Security Team is responsible for providing key security capabilities covering application, cloud, and enterprise security, incident response, detection, and GRC. Our team is looking for experienced, hands-on security practitioners who will drive the adoption of modern security processes and tooling, with a focus on automation and backed up by data-driven decisions. Note: We are looking to hire for this role in the following locations: Australia, Singapore, Japan What you will do: - Secure cloud infrastructure supporting the ClickHouse products and services (AWS, GCP and Azure) - Collaborate with product and engineering teams to facilitate safe and secure use of public cloud infrastructure and resources - Develop and implement security systems (e.g. CSPM, infrastructure as code, secrets management) to secure and harden ClickHouse cloud infrastructure - Identify and respond to identified security issues, vulnerabilities, and incidents - Identify security gaps and vulnerabilities in ClickHouse assets - Develop processes, tooling and automation to scale security processes and mitigate risks to the business What you bring along: - Strong knowledge of and experience with multiple cloud service providers (AWS, GCP, Azure) - Experience securing large-scale customer-facing cloud infrastructures based on Kubernetes - Expertise in common cloud-based DevOps practices (e.g. CI/CD, infrastructure as code, secrets management) - Development and automation experience Bonus Points: - BS, MS, or PhD in Computer Science or related field - Previous contributions to open source projects - Security or cloud related certifications (AWS, GCP, Azure) #LI-JL1 PERKS - Flexible work environment - ClickHouse is a globally distributed company and remote-friendly. We currently operate in over 25 countries. - Healthcare - Employer contributions towards your healthcare. - Equity in the company - Every new eligible team member who joins our company receives equity. - Time off - Flexible time off in the US, generous entitlement in other countries. - A USD$500 Home office setup if you’re a remote employee. - Global Gatherings – We believe in the power of in-person connection and offer opportunities to engage with colleagues at company-wide offsites. CULTURE - WE ALL SHAPE IT As part of a rapidly scaling start-up, you will be instrumental in shaping our culture. Are you interested in finding out more about our culture? Learn more about our values here https://clickhouse.com/company/careers. Check out our blog posts https://clickhouse.com/blog or follow us on LinkedIn https://www.linkedin.com/company/clickhouseinc/life/0c1ee7f4-2129-488d-b413-e7f6270659fd/?viewAsMember=true to find out more about what’s happening at ClickHouse. EQUAL OPPORTUNITY & PRIVACY ClickHouse provides equal employment opportunities to all employees and applicants and prohibits discrimination and harassment of any type based on factors such as race, color, religion, age, sex, national origin, disability stat",
-   "salaryText": "",
-   "lpa": null,
-   "inIndia": false,
-   "inDubai": false,
-   "globalRemote": false,
-   "score": 55
-  },
-  {
-   "title": "Incident Response Engineer",
-   "company": "sophos",
-   "url": "https://jobs.ashbyhq.com/sophos/c2c81085-337a-44e8-825e-57d1e0634ddc",
-   "source": "Ashby",
-   "board": "sophos",
-   "region": "Japan",
-   "posted": "2026-11-05",
-   "tags": [
-    "Threat Intelligence & Cybersecurity",
-    "MDR and Security Operations",
-    "FullTime"
-   ],
-   "snippet": "Already a Sophos employee? Please visit our Internal Careers Site https://app.ashbyhq.com/internal/job-board to view and apply for opportunities. THE OPPORTUNITY Incident Response Consultants play a key role in supporting customers through cybersecurity incide",
-   "full": "Already a Sophos employee? Please visit our Internal Careers Site https://app.ashbyhq.com/internal/job-board to view and apply for opportunities. THE OPPORTUNITY Incident Response Consultants play a key role in supporting customers through cybersecurity incidents by coordinating the response between the customer, DFIR consultants, and other technical teams. This is a customer-facing role focused on incident coordination, communication, and ensuring that response activities progress effectively from initial engagement through to resolution. You will work closely with DFIR consultants who conduct the technical investigation, while helping customers understand what is happening, what information or actions are required, and what the next steps are. You do not need to be a digital forensics specialist. However, you will need a strong understanding of enterprise technology and cybersecurity concepts, combined with excellent communication, organisation, and stakeholder management skills. Previous experience supporting or coordinating cybersecurity incidents will be highly valued. What You Will Do - Act as a primary coordination point between customers and DFIR consultants during active cybersecurity incidents. - Coordinate and host incident scoping calls with customers to understand the incident, establish requirements, and support the engagement of the appropriate DFIR resources. - Coordinate incident response activities from initial engagement through investigation, remediation, and closure. - Work with DFIR consultants to understand investigation progress, priorities, dependencies, and customer requirements. - Maintain clear communication with customers throughout an incident, including investigation status, next steps, outstanding actions, and information requirements. - Coordinate meetings, incident updates, deliverables, and follow-up activities between customers and internal technical teams. - Help customers gather and provide the information, logs, system access, and technical context required by DFIR consultants. - Track actions, decisions, dependencies, and outstanding items throughout the incident lifecycle. - Identify potential delays, communication gaps, or blockers and work with the appropriate stakeholders to resolve or escalate them. - Translate technical investigation updates into clear, customer-appropriate language without changing the technical findings or conclusions of the investigation. - Translate incident reports, investigation updates, and other customer communications from English into Japanese when required, ensuring technical meaning and context are accurately maintained. - Support the preparation and delivery of customer updates, investigation reports, and incident debriefing sessions. - Coordinate with other cybersecurity teams, including Threat Intelligence, Technical Testing, Managed Detection and Response, and other relevant specialists when required. - Help ensure customers receive a consistent, professional, and well",
    "salaryText": "",
    "lpa": null,
    "inIndia": false,
@@ -1531,24 +1534,6 @@
    "score": 50
   },
   {
-   "title": "Software Engineer, Vulnerability Management",
-   "company": "Stripe",
-   "url": "https://stripe.com/jobs/search?gh_jid=8384567",
-   "source": "Greenhouse",
-   "board": "stripe",
-   "region": "na",
-   "posted": "2026-12-15",
-   "tags": [],
-   "snippet": "h2 strong Who we are /strong /h2 h3 strong About Stripe /strong /h3 p span style= font-weight: 400; Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use ",
-   "full": "h2 strong Who we are /strong /h2 h3 strong About Stripe /strong /h3 p span style= font-weight: 400; Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone s reach while doing the most important work of your career. /span /p h3 strong About the team /strong /h3 p In this role, you would join Stripe s Vulnerability Management team, whose mission is to Surface vulnerabilities at scale across Stripe. By joining our team, you will have an unprecedented opportunity to put the global economy within everyone’s reach, securely. /p p Our vision is to create a culture of continuous excellence in managing vulnerabilities. We want to enhance customer trust by giving users context about threats and vulnerabilities affecting Stripe s systems. We aim to be a key partner in Stripe s risk management by providing visibility into vulnerabilities across Stripe s products and services. /p h2 strong What you’ll do /strong /h2 p You’ll build the systems that identify and prioritize vulnerabilities across Stripe’s codebases, production infrastructure, and employee laptops. These collect software bills of materials (SBOMs) across tens of millions of lines of code, scan hundreds of thousands of hosts for package and kernel versions, and connect that inventory to known vulnerabilities (CVEs). /p p You’ll also build agentic systems to investigate emerging threats. For example, parsing breaking security news, identifying the technologies involved, and determining whether Stripe is affected. /p p Alongside this engineering work, you’ll help teams across Stripe understand their exposure, prioritize fixes, and drive remediation. The role combines building data pipelines and security automation with hands-on vulnerability analysis and security guidance for partner teams. /p p Since our systems interact with the entire Stripe codebase, you ll work in Go, Java, Ruby, and Python. The services we own are written in Go, so most of your hands-on work will be in Go. The typical balance of hands-on work is about 70% coding and 30% reasoning about security issues or providing guidance to partner teams. /p h3 strong Responsibilities /strong /h3 ul li Identify vulnerabilities using automated tools and triage them appropriately /li li Collaborate with other teams to drive remediation of vulnerabilities /li li Contribute to our overall security and risk management strategy /li li Continuously improve our security posture, processes, and tools /li /ul h2 strong Who you are /strong /h2 p span style= font-weight: 400; We re looking for someone who meets the minimum requirements to be considered for the role. If you me",
-   "salaryText": "",
-   "lpa": null,
-   "inIndia": false,
-   "inDubai": false,
-   "globalRemote": false,
-   "score": 50
-  },
-  {
    "title": "Security Engineer, Host Assurance",
    "company": "openai",
    "url": "https://jobs.ashbyhq.com/openai/c7ac8c42-5718-492b-9e6e-bb6a05ee917a",
@@ -1651,26 +1636,6 @@
    "full": "At Render, we’re building the modern cloud platform for developers creating AI-native, full-stack, multi-service applications. Our mission is to eliminate the tradeoff between the power of hyperscalers and the simplicity of developer-friendly platforms—so teams can ship fast, scale reliably, and focus on their product, not infrastructure. Unlike complex hyperscalers or ephemeral edge/serverless solutions, Render offers a developer-first experience with persistent compute, dynamic autoscaling, built-in orchestration, and observability, allowing teams to launch, scale, and manage real-world applications without writing infrastructure code or managing servers. Whether you're building LLM-powered applications, scalable SaaS products, or async processing pipelines, Render empowers teams to move fast and scale confidently from MVP to millions of users. Our platform is trusted by over 8.5 million developers worldwide and continues to grow rapidly. In February 2026, we raised an additional $100M in Series C financing, bringing our total funding to $260M, to accelerate our vision of making cloud infrastructure both powerful and intuitive—designed for the speed of modern AI development. We’re a diverse and talented team that values craft, velocity, and user experience. If you’re excited to help shape the future of the intelligent cloud and empower developers everywhere, we’d love to hear from you. APPLYING TO RENDER We're seeking candidates who possess high integrity, humility, and an insatiable drive to learn. Through reasoned discussions and continuous feedback, we strive to improve both individually and collectively. We foster an environment of mutual trust and respect, empowering effective debate to achieve the best outcomes for our customers and team. We especially encourage members of underrepresented groups in the tech community to apply and understand that not all successful candidates will meet each requirement listed. Our interview process is unique to each role, and we value the candidate experience just as much as our customer experience. We hope your conversations with us reflect a thoughtful process that is illuminative, enjoyable, and respectful of your time. ABOUT THE ROLE Render hosts applications for millions of developers, from solo builders to enterprises with strict security requirements. Our Application Security team keeps our product, and the internal apps we run, safe. It also builds the security features our customers use to keep their apps safe. We are an engineering team. We build patterns and guardrails so product teams move faster and safer, rather than adding review gates. This is not a role where you will run a scanner and file tickets. You'll build production features that ship to customers, and partner with other teams to build solutions for sign-in, secrets management and how AI agents access resources on Render. WHAT YOU'LL DO Keep Render's Applications Secure at Scale - Own code and dependency scanning and tune it to be ",
    "salaryText": "$170K – $290K • Offers Equity",
    "lpa": 255.2,
-   "inIndia": false,
-   "inDubai": false,
-   "globalRemote": false,
-   "score": 50
-  },
-  {
-   "title": "Security Engineer, Product Security",
-   "company": "Scale AI",
-   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4643029005",
-   "source": "Greenhouse",
-   "board": "scaleai",
-   "region": "New York, NY; San Francisco, CA; Seattle, WA; Washington, DC",
-   "posted": "2026-11-18",
-   "tags": [
-    "Engineering"
-   ],
-   "snippet": "p We are seeking a highly technical Security Engineer to join our Product Security team. This role is integral to ensuring the security and integrity of our products and services. You will conduct in-depth code reviews, implement security best practices, and i",
-   "full": "p We are seeking a highly technical Security Engineer to join our Product Security team. This role is integral to ensuring the security and integrity of our products and services. You will conduct in-depth code reviews, implement security best practices, and influence the overall security strategy. Your expertise in TypeScript, Python, AWS, CI/CD, SAST, DAST, and terraform orchestration will be crucial in identifying and mitigating potential security vulnerabilities. You will also structure complex problems, diagnose root causes independently, and clearly explain the mechanics and significance of security vulnerabilities, including their exploitability and potential impact. /p p nbsp; /p p You will: /p ul li Leverage broad product security expertise to build and maintain software tooling that secures every layer of the modern AI/ML software ecosystem. /li li Conduct in-depth code reviews to identify and remediate security vulnerabilities. /li li Evaluate and enhance the security of our product offerings, through RFC and service review. /li li Implement and maintain CI/CD pipelines with a strong focus on security. /li li Perform Static Application Security Testing (SAST) and Dynamic Application Security Testing (DAST) to identify vulnerabilities in production code. /li li Utilize terraform orchestration to ensure secure and efficient infrastructure management. /li li Guide engineering teams to build robust long-term solutions that consider security and privacy. nbsp; /li li Clearly explain the mechanics and significance of security vulnerabilities, including their exploitability and potential impact. /li li Influence the security strategy and direction of the team, advocating for best practices and continuous improvement. /li /ul p nbsp; /p p Ideally, you’d have: /p ul li Demonstrated ability to drive multi-month security initiatives independently, from problem definition through execution, without requiring significant direction. /li li Proven experience as a Security Engineer with a focus on product security. /li li Proficiency in NodeJS, TypeScript, Python, and/or Kubernetes. /li li Strong understanding of modern Javascript application design. /li li Production experience operating and securing AWS infrastructure at scale. /li li Hands-on experience with SAST and DAST tools and methodologies. /li li Familiarity with terraform orchestration for infrastructure management. /li li You can structure complex problems and diagnose root causes independently, providing actionable insights without requiring manager input. /li li Excellent communication skills, with the ability to clearly present technical concepts and their implications to both technical and non-technical stakeholders. /li li Demonstrated ability to influence security strategies and drive improvements within a team. /li li Relevant security certifications (e.g., CISSP, CEH, OSCP) are a plus. /li /ul div class= content-pay-transparency div class= pay-input div class= description p em Comp",
-   "salaryText": "",
-   "lpa": null,
    "inIndia": false,
    "inDubai": false,
    "globalRemote": false,
