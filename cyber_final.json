@@ -1,13 +1,31 @@
 {
- "generated": "2026-12-23T10:36:40.094Z",
+ "generated": "2026-12-24T10:48:03.727Z",
  "usdInr": 88,
  "counts": {
-  "pool": 3149,
-  "passed": 92,
+  "pool": 3059,
+  "passed": 95,
   "dubai": 0,
-  "india": 11
+  "india": 14
  },
  "jobs": [
+  {
+   "title": "Customer Threat Advisor - Intern (Offensive)",
+   "company": "CloudSEK",
+   "url": "https://job-boards.greenhouse.io/cloudsek/jobs/6272366004",
+   "source": "Greenhouse",
+   "board": "cloudsek",
+   "region": "Bengaluru, Karnataka, India",
+   "posted": "2026-11-27",
+   "tags": [],
+   "snippet": "div class= content-intro p span style= font-family: arial, helvetica, sans-serif; font-size: 12pt; strong WHO ARE WE? /strong /span /p p span style= font-weight: 400; font-family: arial, helvetica, sans-serif; font-size: 12pt; We are a bunch of super enthusias",
+   "full": "div class= content-intro p span style= font-family: arial, helvetica, sans-serif; font-size: 12pt; strong WHO ARE WE? /strong /span /p p span style= font-weight: 400; font-family: arial, helvetica, sans-serif; font-size: 12pt; We are a bunch of super enthusiastic, passionate, and highly driven people, working to achieve a common goal! We believe that work and the workplace should be joyful and always buzzing with energy! /span /p p span style= font-family: arial, helvetica, sans-serif; font-size: 12pt; a href= https://cloudsek.com/ strong CloudSEK /strong strong , /strong /a span style= font-weight: 400; one of India’s most trusted Cyber security product companies, is on a mission to build the world’s fastest and most reliable AI technology that identifies and resolves digital threats in real-time. /span span style= font-weight: 400; The central proposition is leveraging Artificial Intelligence and Machine Learning to create a quick and reliable analysis and alert system that provides rapid detection across multiple internet sources, precise threat analysis, and prompt resolution with minimal human intervention. /span /span /p p span style= font-weight: 400; font-family: arial, helvetica, sans-serif; font-size: 12pt; Founded in 2015, headquartered at Singapore, we are proud to say that we’ve grown at a frenetic pace and have been able to achieve some accolades along the way, including: /span /p p span style= font-family: arial, helvetica, sans-serif; font-size: 12pt; strong CloudSEK’s Product Suite: /strong /span /p ul li style= font-family: arial, helvetica, sans-serif; font-size: 12pt; span style= font-family: arial, helvetica, sans-serif; font-size: 12pt; span style= font-weight: 400; CloudSEK /span strong XVigil /strong span style= font-weight: 400; constantly maps a customer’s digital assets, identifies threats and enriches them with cyber intelligence, and then provides workflows to manage and remediate all identified threats including takedown support. /span /span /li li style= font-family: arial, helvetica, sans-serif; font-size: 12pt; span style= font-family: arial, helvetica, sans-serif; font-size: 12pt; span style= font-weight: 400; A powerful Attack Surface Monitoring /span strong style= font-weight: 400; /strong span style= font-weight: 400; tool that gives visibility and intelligence on customers’ attack surfaces. CloudSEK s /span span style= font-weight: 400; strong BeVigil /strong /span span style= font-weight: 400; uses a combination of Mobile, Web, Network and Encryption Scanners to map and protect known and unknown assets. /span /span /li li style= font-family: arial, helvetica, sans-serif; font-size: 12pt; span style= font-family: arial, helvetica, sans-serif; font-size: 12pt; CloudSEK’s Contextual AI strong SVigil /strong identifies software supply chain risks by monitoring Software, Cloud Services, and third-party dependencies. /span /li li style= font-family: arial, helvetica, sans-serif; font-size: 12pt; span style= font-f",
+   "salaryText": "",
+   "lpa": null,
+   "inIndia": true,
+   "inDubai": false,
+   "globalRemote": false,
+   "score": 130
+  },
   {
    "title": "Threat Analyst 3",
    "company": "sophos",
@@ -74,6 +92,28 @@
    "score": 130
   },
   {
+   "title": "Engineer, Product Security - 3",
+   "company": "Careers at Tide",
+   "url": "https://job-boards.greenhouse.io/tide/jobs/8216874003",
+   "source": "Greenhouse",
+   "board": "tide",
+   "region": "India, Delhi NCR",
+   "posted": "2026-12-24",
+   "tags": [
+    "Global (GL)",
+    "Tide Platform Technology & Servicing Private Limited",
+    "Permanent"
+   ],
+   "snippet": "div class= content-intro h3 strong A /strong strong BOUT TIDE /strong /h3 p At Tide, we help SMEs save time and money in the running of their businesses by not only offering business accounts and related finance and admin services, but also a comprehensive set",
+   "full": "div class= content-intro h3 strong A /strong strong BOUT TIDE /strong /h3 p At Tide, we help SMEs save time and money in the running of their businesses by not only offering business accounts and related finance and admin services, but also a comprehensive set of highly usable and connected administrative solutions, from invoicing to accounting. /p p Tide is transforming the small business banking market and now supports nearly 1 million SME members in the UK (16% market share) also live and growing in Germany and France. /p p Using advanced technology, all solutions are designed with SMEs in mind. With quick onboarding, low fees and innovative features, we thrive on making data driven decisions to serve our mission: to help SMEs save time and money so they can get back to doing what they love. /p p strong Tide facts: /strong /p ul li Tide is available for UK, German and French SMEs /li li Nearly 1 million members in the UK, with numbers growing in Germany and France nbsp; /li li Over $300 million raised in funding /li li We have offices in Central London, with a member support and technology centre in Sofia, Bulgaria, technology centres in Serbia, Romania, Lithuania and Hyderabad and offices in Gurugram, New Delhi, Berlin, Paris and Luxembourg /li /ul /div h2 strong About Tide /strong /h2 p At Tide, we are building a finance amp; admin platform designed to save small businesses time and money. We provide our members with business accounts and related banking services, but also a comprehensive set of connected administrative solutions from invoicing to accounting. /p p nbsp; /p p Launched in 2017, Tide is now the leading business financial platform in the UK with 900,000 SME members (15% market share) . Headquartered in London, Tide has over 3000 Tideans across the UK, Bulgaria, India, Serbia, Romania, Ukraine and Germany. nbsp; /p p Tide is rapidly growing, expanding into new markets and always looking for passionate and driven people. Join us in our mission to empower small businesses and help them save time and money. nbsp; nbsp; nbsp; /p h2 strong About the role /strong /h2 p The Tide Security Engineering team is made up of three core areas: Product Security, Threat Detection amp; Response, and Identity. /p p strong Product Security /strong (this role!) consists of application and cloud security experts. Their mission is to protect the products we build, covering everything from secure design reviews, secure code reviews to threat modelling and AI secure design review, ensuring security is embedded from the ground up. /p p strong Threat Detection amp; Response /strong focuses on protecting the company by building a robust detection and automation platform. We’re proactive in our defence, constantly hacking ourselves to improve our security posture and staying ahead of emerging threats. Our goal is to make Tide resilient against the ever-evolving threat landscape. /p p strong Identity /strong is responsible for managing Tide s staff identity p",
+   "salaryText": "",
+   "lpa": null,
+   "inIndia": true,
+   "inDubai": false,
+   "globalRemote": false,
+   "score": 105
+  },
+  {
    "title": "Threat Research Engineer",
    "company": "GitLab",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8867649002",
@@ -86,28 +126,6 @@
    ],
    "snippet": "div class= content-intro p GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformati",
    "full": "div class= content-intro p GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. /p p The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. a href= https://www.youtube.com/watch?v=OuZIb5zszQI Co-create the future with us /a as we build technology that transforms how the world develops software. /p p * em Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab. /em /p /div div id= message-list_1790846969.120739 div div div div div div div div div div div An overview of this role /div div br As an Threat Research Engineer at GitLab, you ll research emerging security threats and turn your findings into protection for GitLab customers. You ll investigate new attack surfaces, including AI coding agents, agent plugins, and package ecosystems, and build systems that help detect threats and improve vulnerability advisories. br This is a full-stack role: you ll take an idea from the first research question to a working proof of concept, deploy it, and analyze the results yourself. Artificial intelligence (AI) is central to how we work. You ll use AI tools daily and build agentic workflows for research, analysis, and detection. br br What you ll do /div ul li Research new attack surfaces and threat vectors, including AI coding agents, agent plugins, and package ecosystems. /li li Find and responsibly disclose vulnerabilities in open source projects and developer tools. /li li Analyze software supply chain incidents and events. /li li Build AI-powered workflows and agents that automate research, analysis, and detection. /li li Build and maintain the cloud-based systems behind our detection and advisory work. /li li Improve the quality and coverage of our vulnerability and malware advisories. /li li Write up your findings as blog posts and present them at conferences. /li li span data-sheets-root= 1 Take part in on-call or operational support where your team’s ownership model requires",
-   "salaryText": "",
-   "lpa": null,
-   "inIndia": true,
-   "inDubai": false,
-   "globalRemote": false,
-   "score": 105
-  },
-  {
-   "title": "Engineer, Product Security - 3",
-   "company": "Careers at Tide",
-   "url": "https://job-boards.greenhouse.io/tide/jobs/8216874003",
-   "source": "Greenhouse",
-   "board": "tide",
-   "region": "India, Delhi NCR",
-   "posted": "2026-12-15",
-   "tags": [
-    "Global (GL)",
-    "Tide Platform Technology & Servicing Private Limited",
-    "Permanent"
-   ],
-   "snippet": "div class= content-intro h3 strong A /strong strong BOUT TIDE /strong /h3 p At Tide, we help SMEs save time and money in the running of their businesses by not only offering business accounts and related finance and admin services, but also a comprehensive set",
-   "full": "div class= content-intro h3 strong A /strong strong BOUT TIDE /strong /h3 p At Tide, we help SMEs save time and money in the running of their businesses by not only offering business accounts and related finance and admin services, but also a comprehensive set of highly usable and connected administrative solutions, from invoicing to accounting. /p p Tide is transforming the small business banking market and now supports nearly 1 million SME members in the UK (16% market share) also live and growing in Germany and France. /p p Using advanced technology, all solutions are designed with SMEs in mind. With quick onboarding, low fees and innovative features, we thrive on making data driven decisions to serve our mission: to help SMEs save time and money so they can get back to doing what they love. /p p strong Tide facts: /strong /p ul li Tide is available for UK, German and French SMEs /li li Nearly 1 million members in the UK, with numbers growing in Germany and France nbsp; /li li Over $300 million raised in funding /li li We have offices in Central London, with a member support and technology centre in Sofia, Bulgaria, technology centres in Serbia, Romania, Lithuania and Hyderabad and offices in Gurugram, New Delhi, Berlin, Paris and Luxembourg /li /ul /div h2 strong About Tide /strong /h2 p At Tide, we are building a finance amp; admin platform designed to save small businesses time and money. We provide our members with business accounts and related banking services, but also a comprehensive set of connected administrative solutions from invoicing to accounting. /p p nbsp; /p p Launched in 2017, Tide is now the leading business financial platform in the UK with 900,000 SME members (15% market share) . Headquartered in London, Tide has over 3000 Tideans across the UK, Bulgaria, India, Serbia, Romania, Ukraine and Germany. nbsp; /p p Tide is rapidly growing, expanding into new markets and always looking for passionate and driven people. Join us in our mission to empower small businesses and help them save time and money. nbsp; nbsp; nbsp; /p h2 strong About the role /strong /h2 p The Tide Security Engineering team is made up of three core areas: Product Security, Threat Detection amp; Response, and Identity. /p p strong Product Security /strong (this role!) consists of application and cloud security experts. Their mission is to protect the products we build, covering everything from secure design reviews, secure code reviews to threat modelling and AI secure design review, ensuring security is embedded from the ground up. /p p strong Threat Detection amp; Response /strong focuses on protecting the company by building a robust detection and automation platform. We’re proactive in our defence, constantly hacking ourselves to improve our security posture and staying ahead of emerging threats. Our goal is to make Tide resilient against the ever-evolving threat landscape. /p p strong Identity /strong is responsible for managing Tide s staff identity p",
    "salaryText": "",
    "lpa": null,
    "inIndia": true,
@@ -130,6 +148,24 @@
    ],
    "snippet": "div class= content-intro p data-pm-slice= 1 1 [] Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattack",
    "full": "div class= content-intro p data-pm-slice= 1 1 [] Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform. /p p We believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler. /p /div p nbsp; /p p a style= display: block; overflow: hidden; position: relative; href= https://share.synthesia.io/c57d35c1-5686-4e34-bec6-bba734f90ab1 target= _blank br img style= width: 100%; display: block; max-width: 100%; src= https://image.synthesia.io/c57d35c1-5686-4e34-bec6-bba734f90ab1/thumbnail.gif alt= Software Developer /a /p p strong Role /strong nbsp; /p p We are looking for a Software Engineer to join our team. This is a Hybrid role in Bangalore/Mohali/Pune, reporting to the Sr. Manager, Security Research in the Engineering department. We are seeking a motivated Threat Researcher with 1 to 3 years of hands-on experience in Windows malware analysis and threat hunting to join our security research team. /p p strong What you’ll do (Role Expectations) /strong /p ul li Perform fast-paced triage and deep-dive technical analysis of modern Windows malware samples, droppers, and payloads. /li li Conduct thorough static analysis including PE structure inspection, import/export evaluation, entropy measurement, string extraction, packer identification, and preliminary YARA rule crafting. /li li Convert technical findings into high-fidelity detection artifacts, including YARA signatures, etc. /li li Develop hypothesis-driven threat hunting strategies based on observed adversary TTPs. /li li Design, test, and implement AI-assisted automation pipelines (e.g., auto-triage workflows, sandbox report summarizers, automated IOC extractors, and disassembly helper scripts). /li /ul p strong Who You Are (Success Profile) /strong /p ul li You thrive in ambiguity. You re comfortable building the path as you walk it. You thrive in a dynamic environment, seeing ambiguity not as a hindrance, but as the raw material to build something meaningful. /li li You act like an owner. Your passion for the mission fuels your bias for action. You operate with integrity beca",
+   "salaryText": "",
+   "lpa": null,
+   "inIndia": true,
+   "inDubai": false,
+   "globalRemote": false,
+   "score": 105
+  },
+  {
+   "title": "Threat Researcher - 1",
+   "company": "CloudSEK",
+   "url": "https://job-boards.greenhouse.io/cloudsek/jobs/6264006004",
+   "source": "Greenhouse",
+   "board": "cloudsek",
+   "region": "Bengaluru, Karnataka, India",
+   "posted": "2026-11-24",
+   "tags": [],
+   "snippet": "div class= content-intro p span style= font-family: arial, helvetica, sans-serif; font-size: 12pt; strong WHO ARE WE? /strong /span /p p span style= font-weight: 400; font-family: arial, helvetica, sans-serif; font-size: 12pt; We are a bunch of super enthusias",
+   "full": "div class= content-intro p span style= font-family: arial, helvetica, sans-serif; font-size: 12pt; strong WHO ARE WE? /strong /span /p p span style= font-weight: 400; font-family: arial, helvetica, sans-serif; font-size: 12pt; We are a bunch of super enthusiastic, passionate, and highly driven people, working to achieve a common goal! We believe that work and the workplace should be joyful and always buzzing with energy! /span /p p span style= font-family: arial, helvetica, sans-serif; font-size: 12pt; a href= https://cloudsek.com/ strong CloudSEK /strong strong , /strong /a span style= font-weight: 400; one of India’s most trusted Cyber security product companies, is on a mission to build the world’s fastest and most reliable AI technology that identifies and resolves digital threats in real-time. /span span style= font-weight: 400; The central proposition is leveraging Artificial Intelligence and Machine Learning to create a quick and reliable analysis and alert system that provides rapid detection across multiple internet sources, precise threat analysis, and prompt resolution with minimal human intervention. /span /span /p p span style= font-weight: 400; font-family: arial, helvetica, sans-serif; font-size: 12pt; Founded in 2015, headquartered at Singapore, we are proud to say that we’ve grown at a frenetic pace and have been able to achieve some accolades along the way, including: /span /p p span style= font-family: arial, helvetica, sans-serif; font-size: 12pt; strong CloudSEK’s Product Suite: /strong /span /p ul li style= font-family: arial, helvetica, sans-serif; font-size: 12pt; span style= font-family: arial, helvetica, sans-serif; font-size: 12pt; span style= font-weight: 400; CloudSEK /span strong XVigil /strong span style= font-weight: 400; constantly maps a customer’s digital assets, identifies threats and enriches them with cyber intelligence, and then provides workflows to manage and remediate all identified threats including takedown support. /span /span /li li style= font-family: arial, helvetica, sans-serif; font-size: 12pt; span style= font-family: arial, helvetica, sans-serif; font-size: 12pt; span style= font-weight: 400; A powerful Attack Surface Monitoring /span strong style= font-weight: 400; /strong span style= font-weight: 400; tool that gives visibility and intelligence on customers’ attack surfaces. CloudSEK s /span span style= font-weight: 400; strong BeVigil /strong /span span style= font-weight: 400; uses a combination of Mobile, Web, Network and Encryption Scanners to map and protect known and unknown assets. /span /span /li li style= font-family: arial, helvetica, sans-serif; font-size: 12pt; span style= font-family: arial, helvetica, sans-serif; font-size: 12pt; CloudSEK’s Contextual AI strong SVigil /strong identifies software supply chain risks by monitoring Software, Cloud Services, and third-party dependencies. /span /li li style= font-family: arial, helvetica, sans-serif; font-size: 12pt; span style= font-f",
    "salaryText": "",
    "lpa": null,
    "inIndia": true,
@@ -172,6 +208,24 @@
    ],
    "snippet": "Most boards and executives are currently flying blind when it comes to cyber risk. They are guessing. At Safe, we’ve built an AI-driven engine that finally gives the C-Suite a clear, quantified, and real-time view of their security posture. We don’t just provi",
    "full": "Most boards and executives are currently flying blind when it comes to cyber risk. They are guessing. At Safe, we’ve built an AI-driven engine that finally gives the C-Suite a clear, quantified, and real-time view of their security posture. We don’t just provide data; we provide certainty. We are a $170M Series C-funded category leader. We don’t play in the mid-market; we operate at the highest levels of global enterprise. Today, we are proud to serve 10% of the Fortune 500, protecting global icons such as Apple, Netflix, AT&T, Verizon, and Victoria’s Secret. As we scale toward our next chapter, we are looking for high-performers who want to do the best work of their careers at the intersection of AI and Cybersecurity. The Culture Memo: Our Operating System Safe is not a typical corporate environment. We are a high-intensity, mission-driven team. We value builders who want to define a category and work alongside people who are equally committed to excellence. Extreme Ownership: We don’t do \"not my job.\" We hire people who see a gap and own the solution from start to finish. The Elite Standard: We serve the most sophisticated companies on the planet. Our work must be bulletproof. Whether it’s a line of code or a sales deck, we aim for Tier-1 quality every time. Methodology & Rigor: We don’t wing it. From Force Management and MEDDICC in sales to data-driven sprints in engineering, we rely on proven frameworks to stay disciplined and predictable. Radical Candor: We move too fast for politics or sugar-coating. We value direct, honest feedback that helps us find the right answer quickly. The Series C Hustle: We have the stability of a well-funded leader but the heart of a startup. The Perks & Ownership: We want our team to feel like owners because they are owners. We trust our people to manage their results and their time. Meaningful Equity: Every \"Safestar\" is a shareholder. You aren’t just an employee; you are a partner in our success. Unlimited Leaves: We don’t believe in clock-watching. We offer unlimited leave because we trust you to take the time you need to recharge while staying committed to the mission. Comprehensive Benefits: We provide top-tier medical insurance and wellness benefits to ensure you and your family are well cared for. Career Trajectory: We are growing aggressively. For high-performers, the path for advancement moves at the speed of your ambition.",
+   "salaryText": "",
+   "lpa": null,
+   "inIndia": true,
+   "inDubai": false,
+   "globalRemote": false,
+   "score": 105
+  },
+  {
+   "title": "Customer Threat Advisor (Offensive)",
+   "company": "CloudSEK",
+   "url": "https://job-boards.greenhouse.io/cloudsek/jobs/6108743004",
+   "source": "Greenhouse",
+   "board": "cloudsek",
+   "region": "Bengaluru, Karnataka, India",
+   "posted": "2026-09-09",
+   "tags": [],
+   "snippet": "div class= content-intro p span style= font-family: arial, helvetica, sans-serif; font-size: 12pt; strong WHO ARE WE? /strong /span /p p span style= font-weight: 400; font-family: arial, helvetica, sans-serif; font-size: 12pt; We are a bunch of super enthusias",
+   "full": "div class= content-intro p span style= font-family: arial, helvetica, sans-serif; font-size: 12pt; strong WHO ARE WE? /strong /span /p p span style= font-weight: 400; font-family: arial, helvetica, sans-serif; font-size: 12pt; We are a bunch of super enthusiastic, passionate, and highly driven people, working to achieve a common goal! We believe that work and the workplace should be joyful and always buzzing with energy! /span /p p span style= font-family: arial, helvetica, sans-serif; font-size: 12pt; a href= https://cloudsek.com/ strong CloudSEK /strong strong , /strong /a span style= font-weight: 400; one of India’s most trusted Cyber security product companies, is on a mission to build the world’s fastest and most reliable AI technology that identifies and resolves digital threats in real-time. /span span style= font-weight: 400; The central proposition is leveraging Artificial Intelligence and Machine Learning to create a quick and reliable analysis and alert system that provides rapid detection across multiple internet sources, precise threat analysis, and prompt resolution with minimal human intervention. /span /span /p p span style= font-weight: 400; font-family: arial, helvetica, sans-serif; font-size: 12pt; Founded in 2015, headquartered at Singapore, we are proud to say that we’ve grown at a frenetic pace and have been able to achieve some accolades along the way, including: /span /p p span style= font-family: arial, helvetica, sans-serif; font-size: 12pt; strong CloudSEK’s Product Suite: /strong /span /p ul li style= font-family: arial, helvetica, sans-serif; font-size: 12pt; span style= font-family: arial, helvetica, sans-serif; font-size: 12pt; span style= font-weight: 400; CloudSEK /span strong XVigil /strong span style= font-weight: 400; constantly maps a customer’s digital assets, identifies threats and enriches them with cyber intelligence, and then provides workflows to manage and remediate all identified threats including takedown support. /span /span /li li style= font-family: arial, helvetica, sans-serif; font-size: 12pt; span style= font-family: arial, helvetica, sans-serif; font-size: 12pt; span style= font-weight: 400; A powerful Attack Surface Monitoring /span strong style= font-weight: 400; /strong span style= font-weight: 400; tool that gives visibility and intelligence on customers’ attack surfaces. CloudSEK s /span span style= font-weight: 400; strong BeVigil /strong /span span style= font-weight: 400; uses a combination of Mobile, Web, Network and Encryption Scanners to map and protect known and unknown assets. /span /span /li li style= font-family: arial, helvetica, sans-serif; font-size: 12pt; span style= font-family: arial, helvetica, sans-serif; font-size: 12pt; CloudSEK’s Contextual AI strong SVigil /strong identifies software supply chain risks by monitoring Software, Cloud Services, and third-party dependencies. /span /li li style= font-family: arial, helvetica, sans-serif; font-size: 12pt; span style= font-f",
    "salaryText": "",
    "lpa": null,
    "inIndia": true,
@@ -307,6 +361,28 @@
    "inDubai": false,
    "globalRemote": true,
    "score": 110
+  },
+  {
+   "title": "Cloud Security Operations Engineer",
+   "company": "gainsight",
+   "url": "https://jobs.ashbyhq.com/gainsight/19789742-ae30-4c1b-ab25-de0396e8299b",
+   "source": "Ashby",
+   "board": "gainsight",
+   "region": "MEX - Remote",
+   "posted": "2026-12-23",
+   "tags": [
+    "G&A",
+    "Security",
+    "FullTime"
+   ],
+   "snippet": "We’re building the AI-driven future of customer success, from retention to growth! We’re building the AI-driven future of customer success, from retention to growth! Gainsight is the AI-powered retention engine behind the world’s most customer-centric companie",
+   "full": "We’re building the AI-driven future of customer success, from retention to growth! We’re building the AI-driven future of customer success, from retention to growth! Gainsight is the AI-powered retention engine behind the world’s most customer-centric companies. The Gainsight CustomerOS platform orchestrates the customer journey from onboarding to outcomes to advocacy. More than 2,000 companies trust Gainsight’s applications and AI agents to drive learning, adoption, community connection, and success for their customers. To explore how our suite of solutions is shaping the future of customer success, check out the link https://www.gainsight.com. About This Role: We’re looking for a full-time Cloud Security Operations Engineer to join our Security team reporting to the Senior Manager, AI Response & Threat. This role is a remote role based in Mexico. In this role, you’ll play a key role in strengthening our cloud detection and response practice by defending multi-cloud environments, building cloud detection coverage, leading incident investigations, and developing the tooling and processes that make the team more effective. This is a great opportunity for someone who thrives in a complex enterprise environment and enjoys working cross-functionally with teams like engineering and technical and non-technical stakeholders. The ideal candidate brings strong skills in cloud security operations, incident response, and SIEM detection engineering. What You'll Do: - Triage and investigate alerts end-to-end across cloud-native tooling (GuardDuty, Sentinel, Security Command Center), determining severity and scope and closing with documented findings - Detect and respond to cloud-specific threats, including identity compromise, privilege escalation, access key and token abuse, misconfiguration exploitation, and data exfiltration from cloud storage - Build detections on cloud audit logs (CloudTrail, Azure Activity and Entra ID logs, GCP Cloud Audit Logs), network flow logs, and container and workload telemetry - Run proactive threat hunts using ATT&CK-aligned methods, including the Cloud and Containers matrices, to surface attacker activity that automated detection has missed - Build automation for cloud containment actions, such as credential revocation, instance isolation, and policy quarantine - Lead incident response from scoping and containment through post-incident review, performing forensics across cloud, host, network, and memory, and reporting clearly to technical and non-technical stakeholders - Build, tune, and maintain SIEM correlation rules and Sigma-based detection-as-code pipelines that reduce noise and improve signal quality - Own the health and reliability of the SecOps tooling estate, including SIEM, EDR, SOAR, and log ingestion pipelines, with responsibility for coverage, integration uptime, and vendor escalation - Participate in the on-call rotation, maintain operational runbooks, and contribute to red and purple team exercises This role ma",
+   "salaryText": "",
+   "lpa": null,
+   "inIndia": false,
+   "inDubai": false,
+   "globalRemote": true,
+   "score": 100
   },
   {
    "title": "Threat Research Engineer, Security Factory: Threat Research",
@@ -513,6 +589,26 @@
    "inDubai": false,
    "globalRemote": true,
    "score": 90
+  },
+  {
+   "title": "Implementation Engineer - Identity Threat Detection & Response (Remote, IND)",
+   "company": "CrowdStrike",
+   "url": "https://remoteOK.com/remote-jobs/remote-implementation-engineer-identity-threat-detection-response-remote-ind-crowdstrike-1139453",
+   "source": "RemoteOK",
+   "board": "",
+   "region": "Asia",
+   "posted": "2026-12-23",
+   "tags": [
+    "devops"
+   ],
+   "snippet": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâ",
+   "full": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale ",
+   "salaryText": "",
+   "lpa": null,
+   "inIndia": false,
+   "inDubai": false,
+   "globalRemote": true,
+   "score": 85
   },
   {
    "title": "Security Engineer, Infrastructure Security",
@@ -857,21 +953,18 @@
    "score": 75
   },
   {
-   "title": "Information Security Analyst",
-   "company": "Celonis",
-   "url": "https://job-boards.greenhouse.io/celonis/jobs/8198134003?gh_jid=8198134003",
-   "source": "Greenhouse",
-   "board": "celonis",
-   "region": "Pristina, Kosovo",
-   "posted": "2026-12-22",
+   "title": "Cyber Security Intern (contract)",
+   "company": "Labelbox",
+   "url": "https://jobicy.com/jobs/171046-cyber-security-intern-contract",
+   "source": "Jobicy",
+   "board": "",
+   "region": "USA",
+   "posted": "2026-12-24",
    "tags": [
-    "Regular - Unlimited",
-    "Celonis",
-    "English",
-    "N/A"
+    "Cybersecurity"
    ],
-   "snippet": "div class= content-intro p Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can act",
-   "full": "div class= content-intro p Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI s operational blind spots into operational clarity. World s leading companies trust Celonis and its global ecosystem of partners to make their AI agents, people, systems, and processes work together, achieving transformational outcomes. We believe there s a massive opportunity to unlock global productivity and sustainability by giving AI the context to understand how every business process really works. Join our mission to make processes work for people, companies, and the planet. /p /div p strong The nbsp; Team: /strong /p p Our Global information security organization is responsible for security and trust. We manage security and compliance for Celonis. We continuously govern the security program of Celonis and maintain security certifications required by our customers. The Information Security team is looking for a new member in our Governance and Compliance team. /p p strong The Role: /strong /p p Celonis is looking for talented GRC security analyst to join us. You will collaborate with different departments to ensure compliance with regulations and industry standards. In order to be successful you will need to have strong communication, research skills, and attention to detail. In this role, you will have the opportunity to significantly contribute in maintaining a secure and compliant environment at Celonis, safeguarding against risks and ensuring adherence to legal and industry standards. /p p strong The work you’ll do: /strong /p ul li As GRC Information Security Analyst, you will support the planning and execution of our global information security and IT compliance initiatives and audits. nbsp; /li li Using your analytical skills, you will assist with monitoring of security measures performance and recommend security enhancements. nbsp; /li li You will support planning and successful implementation, documentation and scaling of our ongoing information security and compliance efforts. nbsp; /li li You will work with involved departments like Product amp; Engineering, IT, Procurement, Legal and HR and will assist in adjusting existing and creating new relevant processes to align company objectives with information security and compliance needs. nbsp; /li li In preparation for external audits, you will support monitoring, evidence collection, gap assessments and reviews as needed. /li /ul p strong The qualifications you need: /strong /p ul li 2+ years of working experience in a related role. nbsp; nbsp; /li li Proficient in information security fundamentals, including network security, encryption, and access controls. /li li Working knowledge of security principles and industry-standard frameworks (e.g., ISO 27001, SOC 2). /li li Ability to develop and main",
+   "snippet": "Shape the Future of AI At Labelbox, we're building the critical infrastructure that powers breakthrough AI models at leading research labs and enterprises. Since 2018, we've been pioneering data-centric approaches that are fundamental to AI development, and ou",
+   "full": "Shape the Future of AI At Labelbox, we're building the critical infrastructure that powers breakthrough AI models at leading research labs and enterprises. Since 2018, we've been pioneering data-centric approaches that are fundamental to AI development, and our work becomes even more essential as AI capabilities expand",
    "salaryText": "",
    "lpa": null,
    "inIndia": false,
@@ -1080,26 +1173,6 @@
    "score": 65
   },
   {
-   "title": "GRC Engineer II",
-   "company": "Brex",
-   "url": "https://www.brex.com/careers/8980161002?gh_jid=8980161002",
-   "source": "Greenhouse",
-   "board": "brex",
-   "region": "Seattle, Washington, United States",
-   "posted": "2026-12-09",
-   "tags": [
-    "Engineering"
-   ],
-   "snippet": "div class= content-intro p strong Why join us /strong /p p Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend managemen",
-   "full": "div class= content-intro p strong Why join us /strong /p p Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex’s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most. Tens of thousands of the world s best companies run on Brex, including DoorDash, Coinbase, Robinhood, Zoom, Plaid, Reddit, and SeatGeek. /p p Working at Brex allows you to push your limits, challenge the status quo, and collaborate with some of the brightest minds in the industry. We’re committed to building a diverse team and inclusive culture and believe your potential should only be limited by how big you can dream. We make this a reality by empowering you with the tools, resources, and support you need to grow your career. /p /div p strong Engineering at Brex /strong /p p Engineering at Brex is about building systems that scale with speed and intention. Our teams operate with high autonomy and deep collaboration, own outcomes end to end, and push for excellence from architecture to deployment. It’s an environment where engineering is a craft and builders grow by solving meaningful technical problems. /p p strong What you’ll do /strong /p p Brex’s Governance, Risk, and Compliance function is at an exciting and pivotal point in our maturity journey and we’re seeking a team member who can help bridge compliance expertise with technical execution. As a GRC Engineer II, you will support critical GRC processes that mitigate risk, keep us compliant, and build trust with our customers and partners. You ll evolve the technical foundation of our Trust program by automating security controls, building integrations between security tools and GRC platforms, and creating scalable processes that enable Brex to maintain compliance efficiently as we expand into new markets. You ll work at the intersection of security, engineering, and compliance — translating regulatory requirements into technical solutions and building automation that eliminates manual toil. /p p You ll leverage your understanding of SOC 2, PCI DSS, ISO 27001, AI governance frameworks, and others to both design controls for emerging compliance requirements and mature existing programs through automation and continuous monitoring. You’ll support Trust Assurance, Third Party Risk Management, and other Security Risk Management initiatives. Working with our Engineering, Infrastructure, and Product teams, you ll translate compliance frameworks into technical controls and build automated systems that help us achieve world-class security as Brex expands. /p p Your contributions will directly accelerate Brex s maturity. You ll design workf",
-   "salaryText": "",
-   "lpa": null,
-   "inIndia": false,
-   "inDubai": false,
-   "globalRemote": false,
-   "score": 65
-  },
-  {
    "title": "Digital Forensics & Incident Response (DFIR) Intake & Triage Engineer",
    "company": "sophos",
    "url": "https://jobs.ashbyhq.com/sophos/b65ea67f-28fb-4fb8-a6c0-0a24536a3edb",
@@ -1298,10 +1371,10 @@
   {
    "title": "Threat Detection Analyst (Japanese Speaking Required)",
    "company": "Fastly",
-   "url": "https://www.fastly.com/about/jobs/apply?gh_jid=8284458",
+   "url": "https://www.fastly.com/about/jobs/apply?gh_jid=8284505",
    "source": "Greenhouse",
    "board": "fastly",
-   "region": "Australia (Remote)",
+   "region": "Singapore, Singapore",
    "posted": "2026-12-22",
    "tags": [
     "APAC",
@@ -1366,24 +1439,6 @@
    ],
    "snippet": "div class= content-intro h3 About Us /h3 p At Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world’s largest networks that powers millions of websites and other Internet properties for customers ranging from ",
    "full": "div class= content-intro h3 About Us /h3 p At Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world’s largest networks that powers millions of websites and other Internet properties for customers ranging from individual bloggers to SMBs to Fortune 500 companies. Cloudflare protects and accelerates any Internet application online without adding hardware, installing software, or changing a line of code. Internet properties powered by Cloudflare all have web traffic routed through its intelligent global network, which gets smarter with every request. As a result, they see significant improvement in performance and a decrease in spam and other attacks. Cloudflare was named to Entrepreneur Magazine’s Top Company Cultures list and ranked among the World’s Most Innovative Companies by Fast Company. /p p At Cloudflare, we’re not looking for people who wait for a polished roadmap; we’re looking for the builders who see the cracks in the Internet that everyone else has simply learned to live with. We value candidates who have the instinct to spot a normalized problem and the AI-native curiosity to create a solution using the latest tools. Our culture is built on iteration, leveraging AI to ship faster today to make it better tomorrow, while ensuring that every improvement, no matter how small, is shared across the team to lift everyone up. If you’re the type of person who values curiosity over bureaucracy, and that AI is a partner in solving tough problems to keep the Internet moving forward, you’ll fit right in. /p /div p strong Available Locations: nbsp; /strong Austin, TX /p h4 strong Role Summary /strong /h4 p As a Product Security Engineer, you will support security assessments and vulnerability operations for Cloudflare’s core software products. In this role, you will analyze system architecture, threat model new features, and ensure that product-related security findings are accurately triaged, routed to the correct engineering owners, and mitigated within our SLAs. /p p On any given day, you might conduct a deep-dive security review on a new feature design, triage a complex bug bounty submission, or work directly with engineering teams to resolve vulnerabilities from different sources like bug bounties, SAST, fuzzing and penetration tests. You will also work autonomously to identify areas where our manual processes slow down. You will write code and integrate AI/LLM solutions to automate initial triage and data enrichment, building tools that help the team handle security findings at scale. In short, your work will sit at the intersection of Product Security, Vulnerability Operations, and internal AI Tooling. Ideally, you nbsp;have experience in conducting academic/vulnerability research with a focus on systems security. /p p strong Responsibilities /strong /p ul li strong Implement AI Security Solutions: /strong Identify process bottlenecks and build AI-driven tools or scripts to help automate cod",
-   "salaryText": "",
-   "lpa": null,
-   "inIndia": false,
-   "inDubai": false,
-   "globalRemote": false,
-   "score": 55
-  },
-  {
-   "title": "Security Engineer",
-   "company": "Starburst",
-   "url": "https://job-boards.greenhouse.io/starburst/jobs/5119301008",
-   "source": "Greenhouse",
-   "board": "starburst",
-   "region": "Warsaw, Poland",
-   "posted": "2026-11-17",
-   "tags": [],
-   "snippet": "div class= content-intro h2 strong About Starburst /strong /h2 p Starburst delivers enterprise intelligence at scale by giving organizations secure, governed access to all their data, wherever it lives. Built for distributed data environments, Starburst helps ",
-   "full": "div class= content-intro h2 strong About Starburst /strong /h2 p Starburst delivers enterprise intelligence at scale by giving organizations secure, governed access to all their data, wherever it lives. Built for distributed data environments, Starburst helps enterprises power AI and analytics without the cost and complexity of traditional data consolidation. With open standards including Trino and Apache Iceberg, Starburst enables trusted access to complete enterprise context while helping organizations avoid vendor lock-in. Leading global enterprises trust Starburst to fuel AI, analytics, and enterprise intelligence. Learn more at a href= http://starburst.ai starburst.ai /a . /p /div h4 About the Role: /h4 p As a Security Engineer focused on Application and Product Security, you will play a key role in improving the security posture of our applications, services, and development ecosystem. You will work closely with engineering teams to integrate security into the software development lifecycle, build secure-by-default patterns, and ensure that products are resilient against modern threats. This role combines hands-on technical work, security engineering, and collaboration with developers to guide secure design and remediation. You will help implement security controls, perform assessments, and contribute to the continuous improvement of our security program. /p h4 As a Security Engineer at Starburst you will: /h4 ul li Integrate application security best practices into the development lifecycle by partnering with engineering teams and enabling automated security checks within CI/CD pipelines. /li li Support and maintain Application Security based tooling—including SAST, DAST, SCA, and secrets scanning—and help developers interpret and remediate findings. /li li Conduct secure code reviews, threat modeling sessions, and application architecture assessments to identify risks and propose mitigation strategies. /li li Develop and maintain security automation, guardrails, and reusable components. /li li Assist in defining and improving secure coding standards and application hardening practices. /li li Support monitoring and detection efforts by helping improve application-level logging, telemetry, and alerting. /li li Assist in incident response activities related to application vulnerabilities, including verification, triage, and remediation support. /li li Stay current on emerging threats, vulnerabilities, and best practices in application and product security. /li li Contribute to documentation including security requirements, guidelines, and remediation playbooks. /li li Participate in internal security reviews, compliance-driven assessments, and architectural walkthroughs. /li li Develop and help maintain existing application security tools, pipelines, and workflows. /li li Collaborate with engineering and product teams to ensure secure deployment and continuous improvement of applications. /li /ul h4 strong Some of the things we look for: /s",
    "salaryText": "",
    "lpa": null,
    "inIndia": false,
