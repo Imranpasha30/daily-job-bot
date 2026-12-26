@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-25T10:53:23.741Z",
+ "generated": "2026-12-26T10:24:14.515Z",
  "usdInr": 88,
  "counts": {
-  "pool": 9280,
-  "passed": 218,
+  "pool": 9288,
+  "passed": 220,
   "india": 14
  },
  "jobs": [
@@ -660,7 +660,7 @@
    "source": "Greenhouse",
    "board": "twilio",
    "region": "Remote - Estonia",
-   "posted": "2026-12-24",
+   "posted": "2026-12-25",
    "tags": [
     "TP2EG5102-1"
    ],
@@ -1163,7 +1163,7 @@
    "source": "Greenhouse",
    "board": "twilio",
    "region": "Remote - Ireland",
-   "posted": "2026-12-24",
+   "posted": "2026-12-25",
    "tags": [
     "TP2EG5102-1"
    ],
@@ -1756,7 +1756,7 @@
    "source": "Greenhouse",
    "board": "twilio",
    "region": "Remote - United Kingdom",
-   "posted": "2026-12-24",
+   "posted": "2026-12-25",
    "tags": [
     "TP3EG5163-1"
    ],
@@ -1775,7 +1775,7 @@
    "source": "Greenhouse",
    "board": "twilio",
    "region": "Remote - Ireland",
-   "posted": "2026-12-24",
+   "posted": "2026-12-25",
    "tags": [
     "TP3EG5103-1"
    ],
